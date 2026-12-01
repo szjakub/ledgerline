@@ -1,0 +1,97 @@
+{% extends 'base.html' %}
+{% block title %}Settings · Ledgerline renewals{% endblock %}
+{% block body %}
+{% if not allowed %}
+<div class="cd cdp">Settings are for the rule owner.
+  <form method="post" action="{{ url_for('choose') }}">
+    <input type="hidden" name="person" value="{{ owner.id }}">
+    <input type="hidden" name="next" value="{{ url_for('settings') }}">
+    <button class="lk">Switch to {{ owner.name }}</button>
+  </form> to see them.
+</div>
+{% else %}
+{% for category, message in get_flashed_messages(with_categories=true) %}
+<div class="{{ 'err' if category == 'error' else 'mu ok' }}" style="margin-bottom:8px">{{ message }}</div>
+{% endfor %}
+<div class="grid">
+  <div class="cd cdp">
+    <div class="nm">AI ticket reader</div>
+    <form method="post" action="{{ url_for('settings_ai') }}" class="row">
+      <label style="display:flex;gap:6px;align-items:center"><input type="checkbox" name="ai_on" value="1" {{ 'checked' if S.ai_on }}> On</label>
+      <button class="sm">Save</button>
+    </form>
+    <div class="mu" style="margin-top:6px">
+      {% if not S.ai_on %}Off. Only the phrase list and backstops run.{% endif %}
+      {{ 'API key set.' if key_set else 'No API key set.' }}
+      {% if saved %}Using precomputed results from ai_results.json.{% endif %}
+      {{ read_count }} tickets read, {{ unread }} in the renewal window not read.
+    </div>
+  </div>
+
+  <div class="cd cdp">
+    <div class="nm">Thresholds</div>
+    <form method="post" action="{{ url_for('settings_thresholds') }}">
+      {% for key, _, label in rule_rows %}
+      <div class="th"><label for="{{ key }}">{{ label }}</label>
+        {% if key == 'catch_up_date' %}<input id="{{ key }}" name="{{ key }}" type="date" value="{{ S[key] }}" style="height:28px">
+        {% else %}<input id="{{ key }}" name="{{ key }}" type="number" min="1" step="1" value="{{ S[key] }}" style="width:70px;height:28px">{% endif %}
+      </div>
+      {% endfor %}
+      <button class="sm" style="margin-top:6px">Save thresholds</button>
+    </form>
+  </div>
+
+  <div class="cd cdp">
+    <div class="nm">Data uploads</div>
+    <table class="src">
+      {% for key, (label, _) in sources.items() %}
+      <tr><td>{{ label }}</td><td class="{{ 'amber' if key in stale }}" style="text-align:right">as of {{ as_of[key]|short }}</td></tr>
+      {% endfor %}
+    </table>
+    {% if pending %}
+    <form method="post" action="{{ url_for('save_mapping') }}" class="pn" style="display:block">
+      <div class="mu">{{ pending.filename }} for {{ sources[pending.source][0] }}: match each missing column to a column in the file.</div>
+      {% for field in missing %}
+      <div class="th"><label for="map_{{ field }}">{{ field }}</label>
+        <select id="map_{{ field }}" name="map_{{ field }}"><option value="">Choose a column</option>
+          {% for col in unknown %}<option>{{ col }}</option>{% endfor %}</select></div>
+      {% endfor %}
+      <button class="sm" style="margin-top:6px">Save mapping and load</button>
+    </form>
+    {% endif %}
+    <form method="post" action="{{ url_for('upload') }}" enctype="multipart/form-data" style="display:block;margin-top:8px">
+      <div class="th"><label for="source">Source</label>
+        <select id="source" name="source">{% for key, (label, _) in sources.items() %}<option value="{{ key }}">{{ label }}</option>{% endfor %}</select></div>
+      <div class="th"><label for="as_of">Export as of</label><input id="as_of" name="as_of" type="date" value="{{ today }}"></div>
+      <div class="th"><label class="sr-only" for="file">CSV file</label><input id="file" name="file" type="file" accept=".csv,text/csv"></div>
+      <button class="sm" style="margin-top:6px">Upload export</button>
+    </form>
+  </div>
+
+  <div class="cd cdp">
+    <div class="nm">Rules file for the Google Sheet</div>
+    <div class="mu">Rules as of {{ rules_as_of|short }}</div>
+    <a class="btn sm" style="margin-top:8px" href="{{ url_for('rules_file') }}">Download</a>
+  </div>
+</div>
+
+<div class="cd cdp" style="margin-top:12px">
+  <div class="nm">Phrase list</div>
+  <div class="mu" style="margin-bottom:6px">Tickets containing any of these get a warning, even with AI switched off.</div>
+  {% for p in phrases %}
+  <span class="ch">{{ p.phrase }} <span class="mu">· {{ types[p.type] }}</span>
+    <form method="post" action="{{ url_for('remove_phrase') }}">
+      <input type="hidden" name="phrase" value="{{ p.phrase }}">
+      <button class="lk" aria-label="Remove {{ p.phrase }}">remove</button>
+    </form></span>
+  {% endfor %}
+  <form method="post" action="{{ url_for('add_phrase') }}" class="row" style="display:flex">
+    <label class="sr-only" for="phrase">New phrase</label>
+    <input id="phrase" name="phrase" type="text" placeholder="New phrase" style="flex:1;min-width:160px;height:32px">
+    <label class="sr-only" for="type">Type</label>
+    <select id="type" name="type" style="height:32px">{% for k, v in types.items() %}<option value="{{ k }}">{{ v }}</option>{% endfor %}</select>
+    <button class="sm">Add</button>
+  </form>
+</div>
+{% endif %}
+{% endblock %}

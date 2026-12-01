@@ -1,0 +1,188 @@
+{% extends 'base.html' %}
+{% block body %}
+<div class="layout">
+
+<div class="cd queue">
+  <form class="qf" method="get" action="{{ url_for('renewals') }}">
+    <label class="sr-only" for="am">Account manager</label>
+    <select id="am" name="am" style="flex:1;height:30px">
+      <option value="all" {{ 'selected' if am == 'all' }}>All</option>
+      {% for p in ams %}<option value="{{ p.id }}" {{ 'selected' if am == p.id }}>{{ p.name }}</option>{% endfor %}
+    </select>
+    <button class="sm">Show</button>
+    <span class="mu">{{ shown|length }}</span>
+  </form>
+  {% for key, _ in [('act', 0), ('behind', 0), ('ok', 0), ('done', 0)] if groups[key] %}
+  <div class="gh {{ 'act' if key == 'act' }}">{{ titles[key] }} · {{ groups[key]|length }}</div>
+  {% for x in groups[key] %}
+  <a id="q-{{ x.id }}" class="qr {{ 'sel' if a and x.id == a.id }} {{ 'red' if x.red }}"
+     href="{{ url_for('renewals', am=am, c=x.id) }}#q-{{ x.id }}">
+    <div class="nm">{{ x.name }}</div>
+    <div class="mu">{{ x.arr|usd_k }} · {{ x.renewal|short }} · <span class="{{ 'rd' if x.red }}">{{ x.reason }}</span></div>
+  </a>
+  {% endfor %}
+  {% endfor %}
+</div>
+
+{% if not a %}
+<div class="cd cdp mu">No renewals for this filter.</div>
+{% else %}
+<div class="cd cdp">
+  <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px">
+    <h1 style="font-size:16px;font-weight:500;margin:0">{{ a.name }}</h1>
+    <span class="mu">renews {{ a.renewal|short }} · {{ a.days }} days</span>
+  </div>
+  <div class="mu" title="Sources: contracts.csv, customers.csv">{{ a.plan }} · {{ a.seats }} seats · Data as of {{ data_as_of|short }}</div>
+
+  <form method="post" action="{{ url_for('set_status') }}" class="row">
+    <input type="hidden" name="next" value="{{ here }}">
+    <input type="hidden" name="customer_id" value="{{ a.id }}">
+    <label class="mu" for="status">Status</label>
+    <select id="status" name="status" style="height:30px">
+      {% for s in statuses %}<option {{ 'selected' if s == a.status }}>{{ s }}</option>{% endfor %}
+    </select>
+    <button class="sm">Set</button>
+    <span class="mu">{% if a.status_by %}Set by {{ a.status_by }}, {{ a.status_on|short }}{% endif %}</span>
+  </form>
+
+  {% for category, message in get_flashed_messages(with_categories=true) if not category.startswith('minutes') %}
+  <div class="mu ok" style="margin-top:6px">{{ message }}</div>
+  {% endfor %}
+
+  {% if stale %}
+  <div class="amb">{% for name, d, age in stale %}{{ name }} data is {{ age }} days old ({{ d|short }}){{ ', ' if not loop.last else '.' }}{% endfor %}
+    Don't chase any payment until a newer export is uploaded.</div>
+  {% endif %}
+
+  <div class="tiles">
+    <div class="tl" title="Source: customers.csv"><div class="mu">ARR</div><div class="big">{{ a.arr|usd }}</div></div>
+    <div class="tl" title="Source: usage_monthly.csv"><div class="mu">Seat use</div>
+      {% if a.usage %}
+      <div class="big {{ 'amber' if a.usage.low }}">{{ a.usage.pct }}%</div>
+      <div class="mu">{{ a.usage.active }} of {{ a.usage.licensed }} seats{% if a.usage.drop is not none and a.usage.drop > 0 %} · down {{ a.usage.drop }} points in 3 months{% endif %}</div>
+      {% else %}<div class="big">–</div><div class="mu">No usage data</div>{% endif %}
+    </div>
+    <div class="tl" title="Source: nps_responses.csv"><div class="mu">NPS</div>
+      {% if a.nps %}
+      <div class="big">{{ a.nps.score }}</div><div class="mu {{ 'amber' if a.nps.stale }}">{{ a.nps.on|long }}{{ ' · stale' if a.nps.stale }}</div>
+      {% else %}<div class="big">–</div><div class="mu">No response</div>{% endif %}
+    </div>
+  </div>
+
+  {% for w in a.warnings %}
+  <div class="wn" title="Source: tickets.csv">
+    <div class="wl">{{ w.label }}</div>
+    <div class="q">"{{ w.quote }}"</div>
+    {% if a.terms_sent %}<div class="mu">Renewal terms were already sent.</div>{% endif %}
+    <div class="row">
+      <form method="post" action="{{ url_for('dismiss') }}">
+        <input type="hidden" name="next" value="{{ here }}">
+        <input type="hidden" name="ticket_id" value="{{ w.ticket.ticket_id }}">
+        <input type="hidden" name="customer_id" value="{{ a.id }}">
+        <button class="sm">Not relevant</button>
+      </form>
+      <details><summary>Details</summary>
+        <div class="mu" style="margin-top:4px">Tagged {{ w.ticket.category or 'with no category' }}, {{ w.ticket.status }}. Found by {{ w.by }}.</div>
+      </details>
+    </div>
+  </div>
+  {% endfor %}
+
+  {% for line in a.fine %}
+  <div class="ln" title="Sources: ar_aging.csv, payments.csv"><span class="tag ok">✓</span><span class="grow">{{ line }}</span></div>
+  {% endfor %}
+  {% for p in a.problems %}
+  <div class="ln" title="{{ p.source }}"><span class="tag">{{ p.label }}</span><span class="grow">{{ p.text }}
+    {% if p.kind == 'hold' %}
+      {% if g.person.role == 'Finance' %}
+      <form method="post" action="{{ url_for('confirm_hold') }}">
+        <input type="hidden" name="next" value="{{ here }}">
+        <input type="hidden" name="invoice_id" value="{{ p.invoice }}">
+        <button class="sm">Confirm payment</button>
+      </form>
+      {% else %}<span class="mu">Waiting for Marcus Bell (finance) to confirm. Don't chase.</span>{% endif %}
+    {% endif %}</span></div>
+  {% endfor %}
+  {% if not a.problems %}
+  <div class="ln" title="Sources: ar_aging.csv, contacts.csv, tickets.csv"><span class="tag ok">✓</span><span class="grow">Invoices, contacts and tickets: no issues</span></div>
+  {% endif %}
+
+  <div class="ln" title="Sources: contracts.csv, pricing_and_packaging.md"><span>Offer: {{ a.offer }}</span></div>
+  {% if a.price_note %}<div class="mu" title="Sources: contracts.csv, pricing_and_packaging.md">{{ a.price_note }}</div>{% endif %}
+  {% if a.smaller %}
+  <details title="Sources: usage_monthly.csv, pricing_and_packaging.md"><summary>If they push back: smaller renewal</summary>
+    <div class="mu" style="margin-top:4px">{{ a.smaller }}</div>
+  </details>
+  {% endif %}
+
+  <details style="margin:10px 0" {{ 'open' if open == 'tickets' }}><summary>All tickets ({{ a.tickets|length }})</summary>
+    {% for t in a.tickets %}
+    <div class="ln tk" title="Source: tickets.csv">
+      <span class="grow"><span class="mu">{{ t.ticket_id }} · {{ t.created_at|short }}</span> {{ t.subject }}<br>
+        <span class="body">{{ t.body }}</span><br>
+        <span class="mu">{{ t.status }}{% if t.csat_rating is not none %} · rated {{ t.csat_rating }}{% endif %}</span></span>
+      {% if t.dismissed %}
+      <span class="mu" style="white-space:nowrap">Dismissed by {{ t.dismissed.by }}, {{ t.dismissed.on|short }} ·
+        <form method="post" action="{{ url_for('undo') }}">
+          <input type="hidden" name="next" value="{{ here }}">
+          <input type="hidden" name="ticket_id" value="{{ t.ticket_id }}">
+          <input type="hidden" name="customer_id" value="{{ a.id }}">
+          <button class="lk">Undo</button>
+        </form></span>
+      {% elif t.flagged %}<span class="mu">Flagged</span>{% endif %}
+    </div>
+    {% endfor %}
+  </details>
+
+  {% if a.enterprise %}
+  <div class="ln" title="Source: customers.csv"><span class="tag plain">Larger account</span><span class="grow">Book a call before sending terms.</span></div>
+  {% endif %}
+
+  <div class="acts">
+    <details name="action">
+      <summary class="btn pr">Draft email</summary>
+      <div class="pn">
+        <label class="sr-only" for="email">Renewal email</label>
+        <textarea id="email" rows="18">{{ email }}</textarea>
+        <div class="row">
+          <button type="button" class="sm" data-copy>Copy</button>
+          <span class="mu">Nothing is sent from the app. Edit it, then paste it into your email.</span>
+          <span class="mu cpm"></span>
+        </div>
+      </div>
+    </details>
+    <details name="action">
+      <summary class="btn">Hand to finance</summary>
+      <div class="pn">
+        <div class="fg">
+          <label>Seats<input type="number" min="1" value="{{ a.seats }}"></label>
+          <label>Plan<select>{% for p in plans %}<option {{ 'selected' if p == a.plan }}>{{ p }}</option>{% endfor %}</select></label>
+          <label>Annual price<input type="text" value="{{ a.annual|usd }}"></label>
+          <label>Billing contact<input type="text" value="{% if a.contact %}{{ a.contact.first_name }} {{ a.contact.last_name }} <{{ a.contact.email }}>{% endif %}"></label>
+        </div>
+        {% for p in a.left %}<div class="amber" style="margin-top:6px">Check the billing contact first: {{ p.first_name }} {{ p.last_name }} has left.</div>{% endfor %}
+        <div class="row"><button type="button" class="sm" data-copy>Copy</button><span class="mu cpm"></span></div>
+      </div>
+    </details>
+    <details name="action" {{ 'open' if open == 'minutes' }}>
+      <summary class="btn">Log minutes</summary>
+      <div class="pn">
+        <form method="post" action="{{ url_for('log_minutes') }}" class="row" style="margin:0">
+          <input type="hidden" name="next" value="{{ here }}">
+          <input type="hidden" name="customer_id" value="{{ a.id }}">
+          <label class="sr-only" for="minutes">Minutes</label>
+          <input id="minutes" name="minutes" type="number" min="1" step="1" placeholder="Minutes" style="width:90px;height:32px">
+          <label class="sr-only" for="kind">Type</label>
+          <select id="kind" name="kind" style="height:32px">{% for k in kinds %}<option>{{ k }}</option>{% endfor %}</select>
+          <button class="sm">Save</button>
+        </form>
+        {% for category, message in get_flashed_messages(with_categories=true) if category.startswith('minutes') %}
+        <div class="{{ 'err' if category == 'minutes-error' else 'mu' }}" style="margin-top:4px">{{ message }}</div>
+        {% endfor %}
+      </div>
+    </details>
+  </div>
+</div>
+{% endif %}
+</div>
+{% endblock %}

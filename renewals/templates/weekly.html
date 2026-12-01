@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block title %}Weekly · Ledgerline renewals{% endblock %}
+{% block body %}
+<div class="cd cdp">
+  <h1 style="font-size:14px;font-weight:500;margin:0">Week of {{ w.start|short }}</h1>
+  <div class="tiles">
+    <div class="tl"><div class="mu">Team prep</div><div class="big">{{ '%.1f'|format(w.prep / 60) }} h</div>
+      <div class="mu {{ 'ok' if w.prep <= w.target * 60 else 'rd' }}">{{ 'under' if w.prep <= w.target * 60 else 'over' }} {{ w.target }} h target, rule upkeep included</div></div>
+    <div class="tl"><div class="mu">Rescue work</div><div class="big">{{ '%.1f'|format(w.rescue / 60) }} h</div><div class="mu">tracked separately</div></div>
+    <div class="tl"><div class="mu">Using the app</div><div class="big">{{ w.using }} of {{ w.ams }}</div><div class="mu">account managers</div></div>
+  </div>
+  <div class="gr" style="border-top:none"><span class="mu">Person</span><span class="mu">Accounts touched</span><span class="mu">Prep min</span><span class="mu">Rescue min</span><span class="mu">Not relevant</span></div>
+  {% for r in w.rows %}
+  <div class="gr">
+    <span class="{{ 'mu' if r.role != 'Account manager' }}">{{ r.name }}{% if r.role == 'Rule owner' %}, rule upkeep {{ r.upkeep }} min{% endif %}</span>
+    <span>{{ r.touched }}</span><span>{{ r.prep + r.upkeep }}</span><span>{{ r.rescue }}</span><span>{{ r.not_relevant }}</span>
+  </div>
+  {% endfor %}
+  <div style="margin-top:14px;font-weight:500">Week 1 report</div>
+  <div class="ln"><span class="grow">Catch-up renewals (behind schedule when logged)</span><span>{{ w.catch_up_minutes }} min</span></div>
+  <div class="ln tk"><span class="grow">New renewals</span><span>{{ w.new_minutes }} min</span></div>
+</div>
+{% endblock %}

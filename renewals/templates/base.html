@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Ledgerline renewals{% endblock %}</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body>
+<div id="app">
+{% if g.person %}
+<div class="top">
+  <a class="tab {{ 'on' if request.endpoint == 'renewals' }}" href="{{ url_for('renewals') }}">Renewals</a>
+  <a class="tab {{ 'on' if request.endpoint == 'weekly' }}" href="{{ url_for('weekly') }}">Weekly</a>
+  <a class="tab {{ 'on' if request.endpoint == 'settings' }}" href="{{ url_for('settings') }}">Settings</a>
+  <span style="margin-left:auto" class="mu">{{ g.person.name }} · {{ g.person.role }}</span>
+  <a class="lk" href="{{ url_for('choose') }}">Switch person</a>
+</div>
+{% endif %}
+{% block body %}{% endblock %}
+</div>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

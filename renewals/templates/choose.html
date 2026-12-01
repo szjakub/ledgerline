@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block title %}Choose who you are · Ledgerline renewals{% endblock %}
+{% block body %}
+<div style="max-width:520px;margin:40px auto">
+  <h1 style="font-size:20px;font-weight:500;margin:0">Choose who you are</h1>
+  <div class="mu" style="margin:4px 0 16px">For the demo. No password needed, and you can switch at any time.</div>
+  {% for p in people %}
+  <form method="post">
+    <input type="hidden" name="person" value="{{ p.id }}">
+    <button class="pick">
+      <span><span class="nm">{{ p.name }}</span><br><span class="mu">{{ p.role }} · {{ roles[p.role] }}</span></span>
+      <span class="mu">Open →</span>
+    </button>
+  </form>
+  {% endfor %}
+</div>
+{% endblock %}
