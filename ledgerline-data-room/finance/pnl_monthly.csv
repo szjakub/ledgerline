@@ -1,0 +1,967 @@
+month,section,line,amount
+2023-01,Revenue,Subscription revenue,498075
+2023-01,Revenue,Implementation services revenue,10000
+2023-01,Revenue,Total revenue,508075
+2023-01,Cost of revenue,Hosting and infrastructure,30360
+2023-01,Cost of revenue,Support and customer success payroll,71861
+2023-01,Cost of revenue,Payment processing fees,2916
+2023-01,Cost of revenue,Total cost of revenue,105136
+2023-01,Gross profit,Gross profit,402939
+2023-01,Operating expenses,Sales payroll,55192
+2023-01,Operating expenses,Sales commissions,6902
+2023-01,Operating expenses,Marketing payroll,23892
+2023-01,Operating expenses,Marketing programs,27019
+2023-01,Operating expenses,Product and engineering payroll,123163
+2023-01,Operating expenses,General and administrative payroll,74731
+2023-01,Operating expenses,Software and tools,16742
+2023-01,Operating expenses,Rent and office,11932
+2023-01,Operating expenses,Professional fees,10345
+2023-01,Operating expenses,Travel and entertainment,7271
+2023-01,Operating expenses,Bad debt expense,5520
+2023-01,Operating expenses,Total operating expenses,362709
+2023-01,EBITDA,EBITDA,40229
+2023-02,Revenue,Subscription revenue,506185
+2023-02,Revenue,Implementation services revenue,18500
+2023-02,Revenue,Total revenue,524685
+2023-02,Cost of revenue,Hosting and infrastructure,30214
+2023-02,Cost of revenue,Support and customer success payroll,71861
+2023-02,Cost of revenue,Payment processing fees,2725
+2023-02,Cost of revenue,Total cost of revenue,104800
+2023-02,Gross profit,Gross profit,419885
+2023-02,Operating expenses,Sales payroll,55192
+2023-02,Operating expenses,Sales commissions,10123
+2023-02,Operating expenses,Marketing payroll,23892
+2023-02,Operating expenses,Marketing programs,24372
+2023-02,Operating expenses,Product and engineering payroll,123163
+2023-02,Operating expenses,General and administrative payroll,74731
+2023-02,Operating expenses,Software and tools,16860
+2023-02,Operating expenses,Rent and office,12016
+2023-02,Operating expenses,Professional fees,7145
+2023-02,Operating expenses,Travel and entertainment,8744
+2023-02,Operating expenses,Bad debt expense,2540
+2023-02,Operating expenses,Total operating expenses,358778
+2023-02,EBITDA,EBITDA,61107
+2023-03,Revenue,Subscription revenue,514790
+2023-03,Revenue,Implementation services revenue,15500
+2023-03,Revenue,Total revenue,530290
+2023-03,Cost of revenue,Hosting and infrastructure,32946
+2023-03,Cost of revenue,Support and customer success payroll,71861
+2023-03,Cost of revenue,Payment processing fees,2989
+2023-03,Cost of revenue,Total cost of revenue,107796
+2023-03,Gross profit,Gross profit,422494
+2023-03,Operating expenses,Sales payroll,55192
+2023-03,Operating expenses,Sales commissions,9514
+2023-03,Operating expenses,Marketing payroll,30744
+2023-03,Operating expenses,Marketing programs,50971
+2023-03,Operating expenses,Product and engineering payroll,123163
+2023-03,Operating expenses,General and administrative payroll,74731
+2023-03,Operating expenses,Software and tools,16978
+2023-03,Operating expenses,Rent and office,12099
+2023-03,Operating expenses,Professional fees,41464
+2023-03,Operating expenses,Travel and entertainment,7531
+2023-03,Operating expenses,Bad debt expense,495
+2023-03,Operating expenses,Total operating expenses,422882
+2023-03,EBITDA,EBITDA,-388
+2023-04,Revenue,Subscription revenue,514415
+2023-04,Revenue,Implementation services revenue,5000
+2023-04,Revenue,Total revenue,519415
+2023-04,Cost of revenue,Hosting and infrastructure,30487
+2023-04,Cost of revenue,Support and customer success payroll,71861
+2023-04,Cost of revenue,Payment processing fees,2933
+2023-04,Cost of revenue,Total cost of revenue,105281
+2023-04,Gross profit,Gross profit,414134
+2023-04,Operating expenses,Sales payroll,55192
+2023-04,Operating expenses,Sales commissions,4008
+2023-04,Operating expenses,Marketing payroll,30744
+2023-04,Operating expenses,Marketing programs,26619
+2023-04,Operating expenses,Product and engineering payroll,123163
+2023-04,Operating expenses,General and administrative payroll,74731
+2023-04,Operating expenses,Software and tools,18764
+2023-04,Operating expenses,Rent and office,12183
+2023-04,Operating expenses,Professional fees,7179
+2023-04,Operating expenses,Travel and entertainment,8220
+2023-04,Operating expenses,Bad debt expense,2700
+2023-04,Operating expenses,Total operating expenses,363504
+2023-04,EBITDA,EBITDA,50631
+2023-05,Revenue,Subscription revenue,519000
+2023-05,Revenue,Implementation services revenue,5000
+2023-05,Revenue,Total revenue,524000
+2023-05,Cost of revenue,Hosting and infrastructure,31825
+2023-05,Cost of revenue,Support and customer success payroll,71861
+2023-05,Cost of revenue,Payment processing fees,2905
+2023-05,Cost of revenue,Total cost of revenue,106590
+2023-05,Gross profit,Gross profit,417410
+2023-05,Operating expenses,Sales payroll,55192
+2023-05,Operating expenses,Sales commissions,4402
+2023-05,Operating expenses,Marketing payroll,30744
+2023-05,Operating expenses,Marketing programs,29789
+2023-05,Operating expenses,Product and engineering payroll,136128
+2023-05,Operating expenses,General and administrative payroll,74731
+2023-05,Operating expenses,Software and tools,18891
+2023-05,Operating expenses,Rent and office,12267
+2023-05,Operating expenses,Professional fees,5235
+2023-05,Operating expenses,Travel and entertainment,10703
+2023-05,Operating expenses,Bad debt expense,1305
+2023-05,Operating expenses,Total operating expenses,379387
+2023-05,EBITDA,EBITDA,38023
+2023-06,Revenue,Subscription revenue,527120
+2023-06,Revenue,Implementation services revenue,13000
+2023-06,Revenue,Total revenue,540120
+2023-06,Cost of revenue,Hosting and infrastructure,34444
+2023-06,Cost of revenue,Support and customer success payroll,71861
+2023-06,Cost of revenue,Payment processing fees,2973
+2023-06,Cost of revenue,Total cost of revenue,109277
+2023-06,Gross profit,Gross profit,430843
+2023-06,Operating expenses,Sales payroll,55192
+2023-06,Operating expenses,Sales commissions,10642
+2023-06,Operating expenses,Marketing payroll,30744
+2023-06,Operating expenses,Marketing programs,54525
+2023-06,Operating expenses,Product and engineering payroll,136128
+2023-06,Operating expenses,General and administrative payroll,74731
+2023-06,Operating expenses,Software and tools,21185
+2023-06,Operating expenses,Rent and office,12351
+2023-06,Operating expenses,Professional fees,5270
+2023-06,Operating expenses,Travel and entertainment,8801
+2023-06,Operating expenses,Bad debt expense,1620
+2023-06,Operating expenses,Total operating expenses,411189
+2023-06,EBITDA,EBITDA,19654
+2023-07,Revenue,Subscription revenue,527905
+2023-07,Revenue,Implementation services revenue,2500
+2023-07,Revenue,Total revenue,530405
+2023-07,Cost of revenue,Hosting and infrastructure,34396
+2023-07,Cost of revenue,Support and customer success payroll,71861
+2023-07,Cost of revenue,Payment processing fees,2041
+2023-07,Cost of revenue,Total cost of revenue,108298
+2023-07,Gross profit,Gross profit,422107
+2023-07,Operating expenses,Sales payroll,55192
+2023-07,Operating expenses,Sales commissions,5179
+2023-07,Operating expenses,Marketing payroll,30744
+2023-07,Operating expenses,Marketing programs,30225
+2023-07,Operating expenses,Product and engineering payroll,136128
+2023-07,Operating expenses,General and administrative payroll,74731
+2023-07,Operating expenses,Software and tools,21330
+2023-07,Operating expenses,Rent and office,12435
+2023-07,Operating expenses,Professional fees,5307
+2023-07,Operating expenses,Travel and entertainment,7303
+2023-07,Operating expenses,Bad debt expense,3485
+2023-07,Operating expenses,Total operating expenses,382059
+2023-07,EBITDA,EBITDA,40048
+2023-08,Revenue,Subscription revenue,529780
+2023-08,Revenue,Implementation services revenue,5000
+2023-08,Revenue,Total revenue,534780
+2023-08,Cost of revenue,Hosting and infrastructure,33119
+2023-08,Cost of revenue,Support and customer success payroll,71861
+2023-08,Cost of revenue,Payment processing fees,3559
+2023-08,Cost of revenue,Total cost of revenue,108538
+2023-08,Gross profit,Gross profit,426242
+2023-08,Operating expenses,Sales payroll,55192
+2023-08,Operating expenses,Sales commissions,5798
+2023-08,Operating expenses,Marketing payroll,30744
+2023-08,Operating expenses,Marketing programs,26801
+2023-08,Operating expenses,Product and engineering payroll,136128
+2023-08,Operating expenses,General and administrative payroll,74731
+2023-08,Operating expenses,Software and tools,21472
+2023-08,Operating expenses,Rent and office,12518
+2023-08,Operating expenses,Professional fees,7156
+2023-08,Operating expenses,Travel and entertainment,6820
+2023-08,Operating expenses,Bad debt expense,1690
+2023-08,Operating expenses,Total operating expenses,379051
+2023-08,EBITDA,EBITDA,47191
+2023-09,Revenue,Subscription revenue,536485
+2023-09,Revenue,Implementation services revenue,15500
+2023-09,Revenue,Total revenue,551985
+2023-09,Cost of revenue,Hosting and infrastructure,33624
+2023-09,Cost of revenue,Support and customer success payroll,71861
+2023-09,Cost of revenue,Payment processing fees,3386
+2023-09,Cost of revenue,Total cost of revenue,108870
+2023-09,Gross profit,Gross profit,443115
+2023-09,Operating expenses,Sales payroll,62415
+2023-09,Operating expenses,Sales commissions,9000
+2023-09,Operating expenses,Marketing payroll,30744
+2023-09,Operating expenses,Marketing programs,55592
+2023-09,Operating expenses,Product and engineering payroll,136128
+2023-09,Operating expenses,General and administrative payroll,74731
+2023-09,Operating expenses,Software and tools,21616
+2023-09,Operating expenses,Rent and office,12602
+2023-09,Operating expenses,Professional fees,16415
+2023-09,Operating expenses,Travel and entertainment,9344
+2023-09,Operating expenses,Bad debt expense,1485
+2023-09,Operating expenses,Total operating expenses,430072
+2023-09,EBITDA,EBITDA,13043
+2023-10,Revenue,Subscription revenue,544840
+2023-10,Revenue,Implementation services revenue,13000
+2023-10,Revenue,Total revenue,557840
+2023-10,Cost of revenue,Hosting and infrastructure,34393
+2023-10,Cost of revenue,Support and customer success payroll,71861
+2023-10,Cost of revenue,Payment processing fees,3394
+2023-10,Cost of revenue,Total cost of revenue,109648
+2023-10,Gross profit,Gross profit,448192
+2023-10,Operating expenses,Sales payroll,62415
+2023-10,Operating expenses,Sales commissions,9384
+2023-10,Operating expenses,Marketing payroll,30744
+2023-10,Operating expenses,Marketing programs,27794
+2023-10,Operating expenses,Product and engineering payroll,147240
+2023-10,Operating expenses,General and administrative payroll,74731
+2023-10,Operating expenses,Software and tools,21758
+2023-10,Operating expenses,Rent and office,12685
+2023-10,Operating expenses,Professional fees,14440
+2023-10,Operating expenses,Travel and entertainment,11385
+2023-10,Operating expenses,Bad debt expense,2855
+2023-10,Operating expenses,Total operating expenses,415432
+2023-10,EBITDA,EBITDA,32761
+2023-11,Revenue,Subscription revenue,558345
+2023-11,Revenue,Implementation services revenue,18500
+2023-11,Revenue,Total revenue,576845
+2023-11,Cost of revenue,Hosting and infrastructure,33841
+2023-11,Cost of revenue,Support and customer success payroll,71861
+2023-11,Cost of revenue,Payment processing fees,3844
+2023-11,Cost of revenue,Total cost of revenue,109545
+2023-11,Gross profit,Gross profit,467300
+2023-11,Operating expenses,Sales payroll,62415
+2023-11,Operating expenses,Sales commissions,12965
+2023-11,Operating expenses,Marketing payroll,30744
+2023-11,Operating expenses,Marketing programs,61774
+2023-11,Operating expenses,Product and engineering payroll,147240
+2023-11,Operating expenses,General and administrative payroll,74731
+2023-11,Operating expenses,Software and tools,21903
+2023-11,Operating expenses,Rent and office,12769
+2023-11,Operating expenses,Professional fees,18174
+2023-11,Operating expenses,Travel and entertainment,10443
+2023-11,Operating expenses,Bad debt expense,2385
+2023-11,Operating expenses,Total operating expenses,455543
+2023-11,EBITDA,EBITDA,11756
+2023-12,Revenue,Subscription revenue,563360
+2023-12,Revenue,Implementation services revenue,7500
+2023-12,Revenue,Total revenue,570860
+2023-12,Cost of revenue,Hosting and infrastructure,33782
+2023-12,Cost of revenue,Support and customer success payroll,71861
+2023-12,Cost of revenue,Payment processing fees,3014
+2023-12,Cost of revenue,Total cost of revenue,108656
+2023-12,Gross profit,Gross profit,462204
+2023-12,Operating expenses,Sales payroll,62415
+2023-12,Operating expenses,Sales commissions,6178
+2023-12,Operating expenses,Marketing payroll,30744
+2023-12,Operating expenses,Marketing programs,29810
+2023-12,Operating expenses,Product and engineering payroll,147240
+2023-12,Operating expenses,General and administrative payroll,74731
+2023-12,Operating expenses,Software and tools,22048
+2023-12,Operating expenses,Rent and office,12853
+2023-12,Operating expenses,Professional fees,16590
+2023-12,Operating expenses,Travel and entertainment,5715
+2023-12,Operating expenses,Bad debt expense,1860
+2023-12,Operating expenses,Total operating expenses,410184
+2023-12,EBITDA,EBITDA,52020
+2024-01,Revenue,Subscription revenue,565425
+2024-01,Revenue,Implementation services revenue,5000
+2024-01,Revenue,Total revenue,570425
+2024-01,Cost of revenue,Hosting and infrastructure,34866
+2024-01,Cost of revenue,Support and customer success payroll,82440
+2024-01,Cost of revenue,Payment processing fees,3126
+2024-01,Cost of revenue,Total cost of revenue,120431
+2024-01,Gross profit,Gross profit,449994
+2024-01,Operating expenses,Sales payroll,64912
+2024-01,Operating expenses,Sales commissions,6168
+2024-01,Operating expenses,Marketing payroll,31974
+2024-01,Operating expenses,Marketing programs,31057
+2024-01,Operating expenses,Product and engineering payroll,153130
+2024-01,Operating expenses,General and administrative payroll,77721
+2024-01,Operating expenses,Software and tools,24168
+2024-01,Operating expenses,Rent and office,12937
+2024-01,Operating expenses,Professional fees,5521
+2024-01,Operating expenses,Travel and entertainment,9988
+2024-01,Operating expenses,Bad debt expense,810
+2024-01,Operating expenses,Total operating expenses,418385
+2024-01,EBITDA,EBITDA,31609
+2024-02,Revenue,Subscription revenue,565465
+2024-02,Revenue,Implementation services revenue,13000
+2024-02,Revenue,Total revenue,578465
+2024-02,Cost of revenue,Hosting and infrastructure,36395
+2024-02,Cost of revenue,Support and customer success payroll,82440
+2024-02,Cost of revenue,Payment processing fees,3116
+2024-02,Cost of revenue,Total cost of revenue,121950
+2024-02,Gross profit,Gross profit,456515
+2024-02,Operating expenses,Sales payroll,64912
+2024-02,Operating expenses,Sales commissions,9096
+2024-02,Operating expenses,Marketing payroll,31974
+2024-02,Operating expenses,Marketing programs,29977
+2024-02,Operating expenses,Product and engineering payroll,153130
+2024-02,Operating expenses,General and administrative payroll,77721
+2024-02,Operating expenses,Software and tools,25236
+2024-02,Operating expenses,Rent and office,13021
+2024-02,Operating expenses,Professional fees,14661
+2024-02,Operating expenses,Travel and entertainment,10380
+2024-02,Operating expenses,Bad debt expense,4285
+2024-02,Operating expenses,Total operating expenses,434392
+2024-02,EBITDA,EBITDA,22123
+2024-03,Revenue,Subscription revenue,567615
+2024-03,Revenue,Implementation services revenue,2500
+2024-03,Revenue,Total revenue,570115
+2024-03,Cost of revenue,Hosting and infrastructure,36023
+2024-03,Cost of revenue,Support and customer success payroll,82440
+2024-03,Cost of revenue,Payment processing fees,3424
+2024-03,Cost of revenue,Total cost of revenue,121886
+2024-03,Gross profit,Gross profit,448229
+2024-03,Operating expenses,Sales payroll,64912
+2024-03,Operating expenses,Sales commissions,3058
+2024-03,Operating expenses,Marketing payroll,31974
+2024-03,Operating expenses,Marketing programs,62232
+2024-03,Operating expenses,Product and engineering payroll,153130
+2024-03,Operating expenses,General and administrative payroll,86196
+2024-03,Operating expenses,Software and tools,25399
+2024-03,Operating expenses,Rent and office,13104
+2024-03,Operating expenses,Professional fees,47579
+2024-03,Operating expenses,Travel and entertainment,11631
+2024-03,Operating expenses,Bad debt expense,0
+2024-03,Operating expenses,Total operating expenses,499214
+2024-03,EBITDA,EBITDA,-50985
+2024-04,Revenue,Subscription revenue,576040
+2024-04,Revenue,Implementation services revenue,12500
+2024-04,Revenue,Total revenue,588540
+2024-04,Cost of revenue,Hosting and infrastructure,37038
+2024-04,Cost of revenue,Support and customer success payroll,82440
+2024-04,Cost of revenue,Payment processing fees,3324
+2024-04,Cost of revenue,Total cost of revenue,122801
+2024-04,Gross profit,Gross profit,465739
+2024-04,Operating expenses,Sales payroll,64912
+2024-04,Operating expenses,Sales commissions,8741
+2024-04,Operating expenses,Marketing payroll,31974
+2024-04,Operating expenses,Marketing programs,27280
+2024-04,Operating expenses,Product and engineering payroll,153130
+2024-04,Operating expenses,General and administrative payroll,86196
+2024-04,Operating expenses,Software and tools,25562
+2024-04,Operating expenses,Rent and office,13188
+2024-04,Operating expenses,Professional fees,16643
+2024-04,Operating expenses,Travel and entertainment,7341
+2024-04,Operating expenses,Bad debt expense,1295
+2024-04,Operating expenses,Total operating expenses,436261
+2024-04,EBITDA,EBITDA,29478
+2024-05,Revenue,Subscription revenue,583525
+2024-05,Revenue,Implementation services revenue,13000
+2024-05,Revenue,Total revenue,596525
+2024-05,Cost of revenue,Hosting and infrastructure,38019
+2024-05,Cost of revenue,Support and customer success payroll,82440
+2024-05,Cost of revenue,Payment processing fees,3037
+2024-05,Cost of revenue,Total cost of revenue,123496
+2024-05,Gross profit,Gross profit,473029
+2024-05,Operating expenses,Sales payroll,64912
+2024-05,Operating expenses,Sales commissions,8093
+2024-05,Operating expenses,Marketing payroll,31974
+2024-05,Operating expenses,Marketing programs,27492
+2024-05,Operating expenses,Product and engineering payroll,167383
+2024-05,Operating expenses,General and administrative payroll,86196
+2024-05,Operating expenses,Software and tools,25725
+2024-05,Operating expenses,Rent and office,13272
+2024-05,Operating expenses,Professional fees,5663
+2024-05,Operating expenses,Travel and entertainment,10513
+2024-05,Operating expenses,Bad debt expense,585
+2024-05,Operating expenses,Total operating expenses,441807
+2024-05,EBITDA,EBITDA,31222
+2024-06,Revenue,Subscription revenue,588840
+2024-06,Revenue,Implementation services revenue,7500
+2024-06,Revenue,Total revenue,596340
+2024-06,Cost of revenue,Hosting and infrastructure,36535
+2024-06,Cost of revenue,Support and customer success payroll,82440
+2024-06,Cost of revenue,Payment processing fees,2921
+2024-06,Cost of revenue,Total cost of revenue,121896
+2024-06,Gross profit,Gross profit,474444
+2024-06,Operating expenses,Sales payroll,64912
+2024-06,Operating expenses,Sales commissions,7560
+2024-06,Operating expenses,Marketing payroll,39294
+2024-06,Operating expenses,Marketing programs,65399
+2024-06,Operating expenses,Product and engineering payroll,167383
+2024-06,Operating expenses,General and administrative payroll,86196
+2024-06,Operating expenses,Software and tools,25885
+2024-06,Operating expenses,Rent and office,13355
+2024-06,Operating expenses,Professional fees,25645
+2024-06,Operating expenses,Travel and entertainment,10359
+2024-06,Operating expenses,Bad debt expense,1670
+2024-06,Operating expenses,Total operating expenses,507657
+2024-06,EBITDA,EBITDA,-33213
+2024-07,Revenue,Subscription revenue,589460
+2024-07,Revenue,Implementation services revenue,5000
+2024-07,Revenue,Total revenue,594460
+2024-07,Cost of revenue,Hosting and infrastructure,36990
+2024-07,Cost of revenue,Support and customer success payroll,82440
+2024-07,Cost of revenue,Payment processing fees,2309
+2024-07,Cost of revenue,Total cost of revenue,121739
+2024-07,Gross profit,Gross profit,472721
+2024-07,Operating expenses,Sales payroll,64912
+2024-07,Operating expenses,Sales commissions,7579
+2024-07,Operating expenses,Marketing payroll,39294
+2024-07,Operating expenses,Marketing programs,31776
+2024-07,Operating expenses,Product and engineering payroll,167383
+2024-07,Operating expenses,General and administrative payroll,86196
+2024-07,Operating expenses,Software and tools,26047
+2024-07,Operating expenses,Rent and office,13439
+2024-07,Operating expenses,Professional fees,8063
+2024-07,Operating expenses,Travel and entertainment,9280
+2024-07,Operating expenses,Bad debt expense,2860
+2024-07,Operating expenses,Total operating expenses,456828
+2024-07,EBITDA,EBITDA,15893
+2024-08,Revenue,Subscription revenue,593870
+2024-08,Revenue,Implementation services revenue,7500
+2024-08,Revenue,Total revenue,601370
+2024-08,Cost of revenue,Hosting and infrastructure,37008
+2024-08,Cost of revenue,Support and customer success payroll,82440
+2024-08,Cost of revenue,Payment processing fees,2867
+2024-08,Cost of revenue,Total cost of revenue,122314
+2024-08,Gross profit,Gross profit,479056
+2024-08,Operating expenses,Sales payroll,64912
+2024-08,Operating expenses,Sales commissions,7680
+2024-08,Operating expenses,Marketing payroll,39294
+2024-08,Operating expenses,Marketing programs,31733
+2024-08,Operating expenses,Product and engineering payroll,156404
+2024-08,Operating expenses,General and administrative payroll,86196
+2024-08,Operating expenses,Software and tools,26210
+2024-08,Operating expenses,Rent and office,13523
+2024-08,Operating expenses,Professional fees,14515
+2024-08,Operating expenses,Travel and entertainment,7089
+2024-08,Operating expenses,Bad debt expense,1885
+2024-08,Operating expenses,Total operating expenses,449440
+2024-08,EBITDA,EBITDA,29616
+2024-09,Revenue,Subscription revenue,597705
+2024-09,Revenue,Implementation services revenue,7500
+2024-09,Revenue,Total revenue,605205
+2024-09,Cost of revenue,Hosting and infrastructure,36475
+2024-09,Cost of revenue,Support and customer success payroll,87448
+2024-09,Cost of revenue,Payment processing fees,4054
+2024-09,Cost of revenue,Total cost of revenue,127977
+2024-09,Gross profit,Gross profit,477228
+2024-09,Operating expenses,Sales payroll,64912
+2024-09,Operating expenses,Sales commissions,5702
+2024-09,Operating expenses,Marketing payroll,39294
+2024-09,Operating expenses,Marketing programs,62959
+2024-09,Operating expenses,Product and engineering payroll,167768
+2024-09,Operating expenses,General and administrative payroll,86196
+2024-09,Operating expenses,Software and tools,26374
+2024-09,Operating expenses,Rent and office,13607
+2024-09,Operating expenses,Professional fees,5806
+2024-09,Operating expenses,Travel and entertainment,6445
+2024-09,Operating expenses,Bad debt expense,1955
+2024-09,Operating expenses,Total operating expenses,481018
+2024-09,EBITDA,EBITDA,-3790
+2024-10,Revenue,Subscription revenue,604075
+2024-10,Revenue,Implementation services revenue,13000
+2024-10,Revenue,Total revenue,617075
+2024-10,Cost of revenue,Hosting and infrastructure,37166
+2024-10,Cost of revenue,Support and customer success payroll,80128
+2024-10,Cost of revenue,Payment processing fees,3295
+2024-10,Cost of revenue,Total cost of revenue,120589
+2024-10,Gross profit,Gross profit,496486
+2024-10,Operating expenses,Sales payroll,64912
+2024-10,Operating expenses,Sales commissions,10450
+2024-10,Operating expenses,Marketing payroll,39294
+2024-10,Operating expenses,Marketing programs,29525
+2024-10,Operating expenses,Product and engineering payroll,167768
+2024-10,Operating expenses,General and administrative payroll,86196
+2024-10,Operating expenses,Software and tools,24441
+2024-10,Operating expenses,Rent and office,13691
+2024-10,Operating expenses,Professional fees,13033
+2024-10,Operating expenses,Travel and entertainment,9131
+2024-10,Operating expenses,Bad debt expense,2365
+2024-10,Operating expenses,Total operating expenses,460805
+2024-10,EBITDA,EBITDA,35681
+2024-11,Revenue,Subscription revenue,609300
+2024-11,Revenue,Implementation services revenue,13000
+2024-11,Revenue,Total revenue,622300
+2024-11,Cost of revenue,Hosting and infrastructure,37740
+2024-11,Cost of revenue,Support and customer success payroll,87833
+2024-11,Cost of revenue,Payment processing fees,3364
+2024-11,Cost of revenue,Total cost of revenue,128937
+2024-11,Gross profit,Gross profit,493363
+2024-11,Operating expenses,Sales payroll,64912
+2024-11,Operating expenses,Sales commissions,7507
+2024-11,Operating expenses,Marketing payroll,39294
+2024-11,Operating expenses,Marketing programs,56438
+2024-11,Operating expenses,Product and engineering payroll,167768
+2024-11,Operating expenses,General and administrative payroll,86196
+2024-11,Operating expenses,Software and tools,24591
+2024-11,Operating expenses,Rent and office,13774
+2024-11,Operating expenses,Professional fees,5878
+2024-11,Operating expenses,Travel and entertainment,8777
+2024-11,Operating expenses,Bad debt expense,1735
+2024-11,Operating expenses,Total operating expenses,476869
+2024-11,EBITDA,EBITDA,16494
+2024-12,Revenue,Subscription revenue,611575
+2024-12,Revenue,Implementation services revenue,15500
+2024-12,Revenue,Total revenue,627075
+2024-12,Cost of revenue,Hosting and infrastructure,37276
+2024-12,Cost of revenue,Support and customer success payroll,87833
+2024-12,Cost of revenue,Payment processing fees,3120
+2024-12,Cost of revenue,Total cost of revenue,128229
+2024-12,Gross profit,Gross profit,498846
+2024-12,Operating expenses,Sales payroll,64912
+2024-12,Operating expenses,Sales commissions,9048
+2024-12,Operating expenses,Marketing payroll,39294
+2024-12,Operating expenses,Marketing programs,31540
+2024-12,Operating expenses,Product and engineering payroll,154093
+2024-12,Operating expenses,General and administrative payroll,86196
+2024-12,Operating expenses,Software and tools,24742
+2024-12,Operating expenses,Rent and office,13858
+2024-12,Operating expenses,Professional fees,5914
+2024-12,Operating expenses,Travel and entertainment,8462
+2024-12,Operating expenses,Bad debt expense,3075
+2024-12,Operating expenses,Total operating expenses,441132
+2024-12,EBITDA,EBITDA,57714
+2025-01,Revenue,Subscription revenue,619782
+2025-01,Revenue,Implementation services revenue,7500
+2025-01,Revenue,Total revenue,627282
+2025-01,Cost of revenue,Hosting and infrastructure,36551
+2025-01,Cost of revenue,Support and customer success payroll,91346
+2025-01,Cost of revenue,Payment processing fees,4048
+2025-01,Cost of revenue,Total cost of revenue,131945
+2025-01,Gross profit,Gross profit,495337
+2025-01,Operating expenses,Sales payroll,67508
+2025-01,Operating expenses,Sales commissions,8427
+2025-01,Operating expenses,Marketing payroll,40865
+2025-01,Operating expenses,Marketing programs,31191
+2025-01,Operating expenses,Product and engineering payroll,174880
+2025-01,Operating expenses,General and administrative payroll,89643
+2025-01,Operating expenses,Software and tools,24890
+2025-01,Operating expenses,Rent and office,13941
+2025-01,Operating expenses,Professional fees,20138
+2025-01,Operating expenses,Travel and entertainment,8393
+2025-01,Operating expenses,Bad debt expense,6515
+2025-01,Operating expenses,Total operating expenses,486392
+2025-01,EBITDA,EBITDA,8945
+2025-02,Revenue,Subscription revenue,629517
+2025-02,Revenue,Implementation services revenue,12500
+2025-02,Revenue,Total revenue,642017
+2025-02,Cost of revenue,Hosting and infrastructure,37159
+2025-02,Cost of revenue,Support and customer success payroll,91346
+2025-02,Cost of revenue,Payment processing fees,3414
+2025-02,Cost of revenue,Total cost of revenue,131919
+2025-02,Gross profit,Gross profit,510098
+2025-02,Operating expenses,Sales payroll,67508
+2025-02,Operating expenses,Sales commissions,10594
+2025-02,Operating expenses,Marketing payroll,40865
+2025-02,Operating expenses,Marketing programs,33254
+2025-02,Operating expenses,Product and engineering payroll,185697
+2025-02,Operating expenses,General and administrative payroll,89643
+2025-02,Operating expenses,Software and tools,25040
+2025-02,Operating expenses,Rent and office,14025
+2025-02,Operating expenses,Professional fees,5986
+2025-02,Operating expenses,Travel and entertainment,11385
+2025-02,Operating expenses,Bad debt expense,0
+2025-02,Operating expenses,Total operating expenses,483998
+2025-02,EBITDA,EBITDA,26100
+2025-03,Revenue,Subscription revenue,633106
+2025-03,Revenue,Implementation services revenue,2500
+2025-03,Revenue,Total revenue,635606
+2025-03,Cost of revenue,Hosting and infrastructure,38108
+2025-03,Cost of revenue,Support and customer success payroll,91346
+2025-03,Cost of revenue,Payment processing fees,3535
+2025-03,Cost of revenue,Total cost of revenue,132989
+2025-03,Gross profit,Gross profit,502617
+2025-03,Operating expenses,Sales payroll,67508
+2025-03,Operating expenses,Sales commissions,5829
+2025-03,Operating expenses,Marketing payroll,40865
+2025-03,Operating expenses,Marketing programs,62201
+2025-03,Operating expenses,Product and engineering payroll,185697
+2025-03,Operating expenses,General and administrative payroll,89643
+2025-03,Operating expenses,Software and tools,25189
+2025-03,Operating expenses,Rent and office,14109
+2025-03,Operating expenses,Professional fees,48875
+2025-03,Operating expenses,Travel and entertainment,8526
+2025-03,Operating expenses,Bad debt expense,630
+2025-03,Operating expenses,Total operating expenses,549073
+2025-03,EBITDA,EBITDA,-46456
+2025-04,Revenue,Subscription revenue,631217
+2025-04,Revenue,Implementation services revenue,13000
+2025-04,Revenue,Total revenue,644217
+2025-04,Cost of revenue,Hosting and infrastructure,38241
+2025-04,Cost of revenue,Support and customer success payroll,97957
+2025-04,Cost of revenue,Payment processing fees,3475
+2025-04,Cost of revenue,Total cost of revenue,139673
+2025-04,Gross profit,Gross profit,504544
+2025-04,Operating expenses,Sales payroll,67508
+2025-04,Operating expenses,Sales commissions,7933
+2025-04,Operating expenses,Marketing payroll,40865
+2025-04,Operating expenses,Marketing programs,30657
+2025-04,Operating expenses,Product and engineering payroll,185697
+2025-04,Operating expenses,General and administrative payroll,89643
+2025-04,Operating expenses,Software and tools,25341
+2025-04,Operating expenses,Rent and office,14193
+2025-04,Operating expenses,Professional fees,9836
+2025-04,Operating expenses,Travel and entertainment,11112
+2025-04,Operating expenses,Bad debt expense,3380
+2025-04,Operating expenses,Total operating expenses,486166
+2025-04,EBITDA,EBITDA,18378
+2025-05,Revenue,Subscription revenue,643034
+2025-05,Revenue,Implementation services revenue,13000
+2025-05,Revenue,Total revenue,656034
+2025-05,Cost of revenue,Hosting and infrastructure,37757
+2025-05,Cost of revenue,Support and customer success payroll,97957
+2025-05,Cost of revenue,Payment processing fees,3799
+2025-05,Cost of revenue,Total cost of revenue,139512
+2025-05,Gross profit,Gross profit,516522
+2025-05,Operating expenses,Sales payroll,67508
+2025-05,Operating expenses,Sales commissions,11447
+2025-05,Operating expenses,Marketing payroll,40865
+2025-05,Operating expenses,Marketing programs,32242
+2025-05,Operating expenses,Product and engineering payroll,185697
+2025-05,Operating expenses,General and administrative payroll,89643
+2025-05,Operating expenses,Software and tools,26854
+2025-05,Operating expenses,Rent and office,14277
+2025-05,Operating expenses,Professional fees,6092
+2025-05,Operating expenses,Travel and entertainment,9592
+2025-05,Operating expenses,Bad debt expense,5910
+2025-05,Operating expenses,Total operating expenses,490128
+2025-05,EBITDA,EBITDA,26394
+2025-06,Revenue,Subscription revenue,649639
+2025-06,Revenue,Implementation services revenue,10500
+2025-06,Revenue,Total revenue,660139
+2025-06,Cost of revenue,Hosting and infrastructure,40099
+2025-06,Cost of revenue,Support and customer success payroll,97957
+2025-06,Cost of revenue,Payment processing fees,3336
+2025-06,Cost of revenue,Total cost of revenue,141392
+2025-06,Gross profit,Gross profit,518747
+2025-06,Operating expenses,Sales payroll,67508
+2025-06,Operating expenses,Sales commissions,9389
+2025-06,Operating expenses,Marketing payroll,40865
+2025-06,Operating expenses,Marketing programs,64035
+2025-06,Operating expenses,Product and engineering payroll,185697
+2025-06,Operating expenses,General and administrative payroll,89643
+2025-06,Operating expenses,Software and tools,27010
+2025-06,Operating expenses,Rent and office,14360
+2025-06,Operating expenses,Professional fees,6129
+2025-06,Operating expenses,Travel and entertainment,9225
+2025-06,Operating expenses,Bad debt expense,4434
+2025-06,Operating expenses,Total operating expenses,518296
+2025-06,EBITDA,EBITDA,451
+2025-07,Revenue,Subscription revenue,657824
+2025-07,Revenue,Implementation services revenue,10500
+2025-07,Revenue,Total revenue,668324
+2025-07,Cost of revenue,Hosting and infrastructure,39669
+2025-07,Cost of revenue,Support and customer success payroll,97957
+2025-07,Cost of revenue,Payment processing fees,2620
+2025-07,Cost of revenue,Total cost of revenue,140246
+2025-07,Gross profit,Gross profit,528078
+2025-07,Operating expenses,Sales payroll,67508
+2025-07,Operating expenses,Sales commissions,10447
+2025-07,Operating expenses,Marketing payroll,40865
+2025-07,Operating expenses,Marketing programs,32275
+2025-07,Operating expenses,Product and engineering payroll,185697
+2025-07,Operating expenses,General and administrative payroll,89643
+2025-07,Operating expenses,Software and tools,25788
+2025-07,Operating expenses,Rent and office,14444
+2025-07,Operating expenses,Professional fees,14331
+2025-07,Operating expenses,Travel and entertainment,5243
+2025-07,Operating expenses,Bad debt expense,3314
+2025-07,Operating expenses,Total operating expenses,489556
+2025-07,EBITDA,EBITDA,38522
+2025-08,Revenue,Subscription revenue,659465
+2025-08,Revenue,Implementation services revenue,2500
+2025-08,Revenue,Total revenue,661965
+2025-08,Cost of revenue,Hosting and infrastructure,39524
+2025-08,Cost of revenue,Support and customer success payroll,91346
+2025-08,Cost of revenue,Payment processing fees,4122
+2025-08,Cost of revenue,Total cost of revenue,134992
+2025-08,Gross profit,Gross profit,526973
+2025-08,Operating expenses,Sales payroll,67508
+2025-08,Operating expenses,Sales commissions,7204
+2025-08,Operating expenses,Marketing payroll,40865
+2025-08,Operating expenses,Marketing programs,32496
+2025-08,Operating expenses,Product and engineering payroll,185697
+2025-08,Operating expenses,General and administrative payroll,95653
+2025-08,Operating expenses,Software and tools,25939
+2025-08,Operating expenses,Rent and office,14528
+2025-08,Operating expenses,Professional fees,6199
+2025-08,Operating expenses,Travel and entertainment,5457
+2025-08,Operating expenses,Bad debt expense,3565
+2025-08,Operating expenses,Total operating expenses,485111
+2025-08,EBITDA,EBITDA,41861
+2025-09,Revenue,Subscription revenue,665477
+2025-09,Revenue,Implementation services revenue,7500
+2025-09,Revenue,Total revenue,672977
+2025-09,Cost of revenue,Hosting and infrastructure,39774
+2025-09,Cost of revenue,Support and customer success payroll,98357
+2025-09,Cost of revenue,Payment processing fees,3155
+2025-09,Cost of revenue,Total cost of revenue,141287
+2025-09,Gross profit,Gross profit,531690
+2025-09,Operating expenses,Sales payroll,67508
+2025-09,Operating expenses,Sales commissions,8491
+2025-09,Operating expenses,Marketing payroll,40865
+2025-09,Operating expenses,Marketing programs,62504
+2025-09,Operating expenses,Product and engineering payroll,185697
+2025-09,Operating expenses,General and administrative payroll,95653
+2025-09,Operating expenses,Software and tools,26088
+2025-09,Operating expenses,Rent and office,14611
+2025-09,Operating expenses,Professional fees,6236
+2025-09,Operating expenses,Travel and entertainment,9780
+2025-09,Operating expenses,Bad debt expense,564
+2025-09,Operating expenses,Total operating expenses,517998
+2025-09,EBITDA,EBITDA,13693
+2025-10,Revenue,Subscription revenue,672160
+2025-10,Revenue,Implementation services revenue,10000
+2025-10,Revenue,Total revenue,682160
+2025-10,Cost of revenue,Hosting and infrastructure,40311
+2025-10,Cost of revenue,Support and customer success payroll,98357
+2025-10,Cost of revenue,Payment processing fees,4036
+2025-10,Cost of revenue,Total cost of revenue,142704
+2025-10,Gross profit,Gross profit,539456
+2025-10,Operating expenses,Sales payroll,67508
+2025-10,Operating expenses,Sales commissions,11187
+2025-10,Operating expenses,Marketing payroll,40865
+2025-10,Operating expenses,Marketing programs,33841
+2025-10,Operating expenses,Product and engineering payroll,185697
+2025-10,Operating expenses,General and administrative payroll,95653
+2025-10,Operating expenses,Software and tools,26236
+2025-10,Operating expenses,Rent and office,14695
+2025-10,Operating expenses,Professional fees,6271
+2025-10,Operating expenses,Travel and entertainment,11138
+2025-10,Operating expenses,Bad debt expense,6940
+2025-10,Operating expenses,Total operating expenses,500031
+2025-10,EBITDA,EBITDA,39424
+2025-11,Revenue,Subscription revenue,675222
+2025-11,Revenue,Implementation services revenue,5000
+2025-11,Revenue,Total revenue,680222
+2025-11,Cost of revenue,Hosting and infrastructure,42859
+2025-11,Cost of revenue,Support and customer success payroll,98357
+2025-11,Cost of revenue,Payment processing fees,3951
+2025-11,Cost of revenue,Total cost of revenue,145168
+2025-11,Gross profit,Gross profit,535054
+2025-11,Operating expenses,Sales payroll,67508
+2025-11,Operating expenses,Sales commissions,6889
+2025-11,Operating expenses,Marketing payroll,40865
+2025-11,Operating expenses,Marketing programs,60399
+2025-11,Operating expenses,Product and engineering payroll,185697
+2025-11,Operating expenses,General and administrative payroll,95653
+2025-11,Operating expenses,Software and tools,26385
+2025-11,Operating expenses,Rent and office,14779
+2025-11,Operating expenses,Professional fees,28443
+2025-11,Operating expenses,Travel and entertainment,11391
+2025-11,Operating expenses,Bad debt expense,4075
+2025-11,Operating expenses,Total operating expenses,542085
+2025-11,EBITDA,EBITDA,-7030
+2025-12,Revenue,Subscription revenue,681680
+2025-12,Revenue,Implementation services revenue,7500
+2025-12,Revenue,Total revenue,689180
+2025-12,Cost of revenue,Hosting and infrastructure,44198
+2025-12,Cost of revenue,Support and customer success payroll,93550
+2025-12,Cost of revenue,Payment processing fees,3774
+2025-12,Cost of revenue,Total cost of revenue,141522
+2025-12,Gross profit,Gross profit,547658
+2025-12,Operating expenses,Sales payroll,67508
+2025-12,Operating expenses,Sales commissions,9160
+2025-12,Operating expenses,Marketing payroll,40865
+2025-12,Operating expenses,Marketing programs,34368
+2025-12,Operating expenses,Product and engineering payroll,185697
+2025-12,Operating expenses,General and administrative payroll,95653
+2025-12,Operating expenses,Software and tools,26534
+2025-12,Operating expenses,Rent and office,14863
+2025-12,Operating expenses,Professional fees,16574
+2025-12,Operating expenses,Travel and entertainment,10811
+2025-12,Operating expenses,Bad debt expense,7053
+2025-12,Operating expenses,Total operating expenses,509087
+2025-12,EBITDA,EBITDA,38571
+2026-01,Revenue,Subscription revenue,684846
+2026-01,Revenue,Implementation services revenue,2500
+2026-01,Revenue,Total revenue,687346
+2026-01,Cost of revenue,Hosting and infrastructure,40965
+2026-01,Cost of revenue,Support and customer success payroll,102708
+2026-01,Cost of revenue,Payment processing fees,3610
+2026-01,Cost of revenue,Total cost of revenue,147283
+2026-01,Gross profit,Gross profit,540063
+2026-01,Operating expenses,Sales payroll,70208
+2026-01,Operating expenses,Sales commissions,4499
+2026-01,Operating expenses,Marketing payroll,42500
+2026-01,Operating expenses,Marketing programs,32232
+2026-01,Operating expenses,Product and engineering payroll,193125
+2026-01,Operating expenses,General and administrative payroll,99479
+2026-01,Operating expenses,Software and tools,26685
+2026-01,Operating expenses,Rent and office,14947
+2026-01,Operating expenses,Professional fees,13897
+2026-01,Operating expenses,Travel and entertainment,9807
+2026-01,Operating expenses,Bad debt expense,6429
+2026-01,Operating expenses,Total operating expenses,513808
+2026-01,EBITDA,EBITDA,26255
+2026-02,Revenue,Subscription revenue,685715
+2026-02,Revenue,Implementation services revenue,2500
+2026-02,Revenue,Total revenue,688215
+2026-02,Cost of revenue,Hosting and infrastructure,44510
+2026-02,Cost of revenue,Support and customer success payroll,102708
+2026-02,Cost of revenue,Payment processing fees,3215
+2026-02,Cost of revenue,Total cost of revenue,150433
+2026-02,Gross profit,Gross profit,537782
+2026-02,Operating expenses,Sales payroll,70208
+2026-02,Operating expenses,Sales commissions,3735
+2026-02,Operating expenses,Marketing payroll,42500
+2026-02,Operating expenses,Marketing programs,31973
+2026-02,Operating expenses,Product and engineering payroll,193125
+2026-02,Operating expenses,General and administrative payroll,99479
+2026-02,Operating expenses,Software and tools,26836
+2026-02,Operating expenses,Rent and office,15030
+2026-02,Operating expenses,Professional fees,6414
+2026-02,Operating expenses,Travel and entertainment,11652
+2026-02,Operating expenses,Bad debt expense,22102
+2026-02,Operating expenses,Total operating expenses,523055
+2026-02,EBITDA,EBITDA,14727
+2026-03,Revenue,Subscription revenue,690389
+2026-03,Revenue,Implementation services revenue,7500
+2026-03,Revenue,Total revenue,697889
+2026-03,Cost of revenue,Hosting and infrastructure,40773
+2026-03,Cost of revenue,Support and customer success payroll,102708
+2026-03,Cost of revenue,Payment processing fees,3992
+2026-03,Cost of revenue,Total cost of revenue,147473
+2026-03,Gross profit,Gross profit,550416
+2026-03,Operating expenses,Sales payroll,70208
+2026-03,Operating expenses,Sales commissions,6876
+2026-03,Operating expenses,Marketing payroll,42500
+2026-03,Operating expenses,Marketing programs,65443
+2026-03,Operating expenses,Product and engineering payroll,193125
+2026-03,Operating expenses,General and administrative payroll,99479
+2026-03,Operating expenses,Software and tools,26982
+2026-03,Operating expenses,Rent and office,15114
+2026-03,Operating expenses,Professional fees,61204
+2026-03,Operating expenses,Travel and entertainment,6576
+2026-03,Operating expenses,Bad debt expense,1269
+2026-03,Operating expenses,Total operating expenses,588777
+2026-03,EBITDA,EBITDA,-38361
+2026-04,Revenue,Subscription revenue,693908
+2026-04,Revenue,Implementation services revenue,2500
+2026-04,Revenue,Total revenue,696408
+2026-04,Cost of revenue,Hosting and infrastructure,40993
+2026-04,Cost of revenue,Support and customer success payroll,102708
+2026-04,Cost of revenue,Payment processing fees,3863
+2026-04,Cost of revenue,Total cost of revenue,147565
+2026-04,Gross profit,Gross profit,548843
+2026-04,Operating expenses,Sales payroll,70208
+2026-04,Operating expenses,Sales commissions,5315
+2026-04,Operating expenses,Marketing payroll,42500
+2026-04,Operating expenses,Marketing programs,32479
+2026-04,Operating expenses,Product and engineering payroll,193125
+2026-04,Operating expenses,General and administrative payroll,99479
+2026-04,Operating expenses,Software and tools,27134
+2026-04,Operating expenses,Rent and office,15197
+2026-04,Operating expenses,Professional fees,18783
+2026-04,Operating expenses,Travel and entertainment,11451
+2026-04,Operating expenses,Bad debt expense,4488
+2026-04,Operating expenses,Total operating expenses,520159
+2026-04,EBITDA,EBITDA,28684
+2026-05,Revenue,Subscription revenue,697709
+2026-05,Revenue,Implementation services revenue,13000
+2026-05,Revenue,Total revenue,710709
+2026-05,Cost of revenue,Hosting and infrastructure,41502
+2026-05,Cost of revenue,Support and customer success payroll,102708
+2026-05,Cost of revenue,Payment processing fees,4680
+2026-05,Cost of revenue,Total cost of revenue,148890
+2026-05,Gross profit,Gross profit,561819
+2026-05,Operating expenses,Sales payroll,70208
+2026-05,Operating expenses,Sales commissions,8349
+2026-05,Operating expenses,Marketing payroll,42500
+2026-05,Operating expenses,Marketing programs,34856
+2026-05,Operating expenses,Product and engineering payroll,193125
+2026-05,Operating expenses,General and administrative payroll,99479
+2026-05,Operating expenses,Software and tools,27284
+2026-05,Operating expenses,Rent and office,15281
+2026-05,Operating expenses,Professional fees,6522
+2026-05,Operating expenses,Travel and entertainment,5613
+2026-05,Operating expenses,Bad debt expense,7067
+2026-05,Operating expenses,Total operating expenses,510285
+2026-05,EBITDA,EBITDA,51534
+2026-06,Revenue,Subscription revenue,698782
+2026-06,Revenue,Implementation services revenue,7500
+2026-06,Revenue,Total revenue,706282
+2026-06,Cost of revenue,Hosting and infrastructure,43724
+2026-06,Cost of revenue,Support and customer success payroll,102708
+2026-06,Cost of revenue,Payment processing fees,3498
+2026-06,Cost of revenue,Total cost of revenue,149930
+2026-06,Gross profit,Gross profit,556352
+2026-06,Operating expenses,Sales payroll,70208
+2026-06,Operating expenses,Sales commissions,6451
+2026-06,Operating expenses,Marketing payroll,42500
+2026-06,Operating expenses,Marketing programs,59342
+2026-06,Operating expenses,Product and engineering payroll,193125
+2026-06,Operating expenses,General and administrative payroll,99479
+2026-06,Operating expenses,Software and tools,27431
+2026-06,Operating expenses,Rent and office,15365
+2026-06,Operating expenses,Professional fees,26364
+2026-06,Operating expenses,Travel and entertainment,6453
+2026-06,Operating expenses,Bad debt expense,4303
+2026-06,Operating expenses,Total operating expenses,551022
+2026-06,EBITDA,EBITDA,5330
+2026-07,Revenue,Subscription revenue,700264
+2026-07,Revenue,Implementation services revenue,10000
+2026-07,Revenue,Total revenue,710264
+2026-07,Cost of revenue,Hosting and infrastructure,41721
+2026-07,Cost of revenue,Support and customer success payroll,102708
+2026-07,Cost of revenue,Payment processing fees,2653
+2026-07,Cost of revenue,Total cost of revenue,147082
+2026-07,Gross profit,Gross profit,563182
+2026-07,Operating expenses,Sales payroll,70208
+2026-07,Operating expenses,Sales commissions,8851
+2026-07,Operating expenses,Marketing payroll,42500
+2026-07,Operating expenses,Marketing programs,37079
+2026-07,Operating expenses,Product and engineering payroll,193125
+2026-07,Operating expenses,General and administrative payroll,99479
+2026-07,Operating expenses,Software and tools,25811
+2026-07,Operating expenses,Rent and office,15449
+2026-07,Operating expenses,Professional fees,6593
+2026-07,Operating expenses,Travel and entertainment,9613
+2026-07,Operating expenses,Bad debt expense,2380
+2026-07,Operating expenses,Total operating expenses,511089
+2026-07,EBITDA,EBITDA,52093
+2026-08,Revenue,Subscription revenue,701499
+2026-08,Revenue,Implementation services revenue,2500
+2026-08,Revenue,Total revenue,703999
+2026-08,Cost of revenue,Hosting and infrastructure,45239
+2026-08,Cost of revenue,Support and customer success payroll,102708
+2026-08,Cost of revenue,Payment processing fees,4592
+2026-08,Cost of revenue,Total cost of revenue,152539
+2026-08,Gross profit,Gross profit,551460
+2026-08,Operating expenses,Sales payroll,70208
+2026-08,Operating expenses,Sales commissions,5945
+2026-08,Operating expenses,Marketing payroll,42500
+2026-08,Operating expenses,Marketing programs,32546
+2026-08,Operating expenses,Product and engineering payroll,193125
+2026-08,Operating expenses,General and administrative payroll,99479
+2026-08,Operating expenses,Software and tools,25951
+2026-08,Operating expenses,Rent and office,15533
+2026-08,Operating expenses,Professional fees,15321
+2026-08,Operating expenses,Travel and entertainment,9793
+2026-08,Operating expenses,Bad debt expense,2209
+2026-08,Operating expenses,Total operating expenses,512611
+2026-08,EBITDA,EBITDA,38849
+2026-09,Revenue,Subscription revenue,705494
+2026-09,Revenue,Implementation services revenue,7500
+2026-09,Revenue,Total revenue,712994
+2026-09,Cost of revenue,Hosting and infrastructure,43800
+2026-09,Cost of revenue,Support and customer success payroll,102708
+2026-09,Cost of revenue,Payment processing fees,4699
+2026-09,Cost of revenue,Total cost of revenue,151207
+2026-09,Gross profit,Gross profit,561787
+2026-09,Operating expenses,Sales payroll,70208
+2026-09,Operating expenses,Sales commissions,5150
+2026-09,Operating expenses,Marketing payroll,42500
+2026-09,Operating expenses,Marketing programs,64364
+2026-09,Operating expenses,Product and engineering payroll,193125
+2026-09,Operating expenses,General and administrative payroll,99479
+2026-09,Operating expenses,Software and tools,26089
+2026-09,Operating expenses,Rent and office,15616
+2026-09,Operating expenses,Professional fees,9331
+2026-09,Operating expenses,Travel and entertainment,7093
+2026-09,Operating expenses,Bad debt expense,6422
+2026-09,Operating expenses,Total operating expenses,539378
+2026-09,EBITDA,EBITDA,22409
+2026-10,Revenue,Subscription revenue,710774
+2026-10,Revenue,Implementation services revenue,13000
+2026-10,Revenue,Total revenue,723774
+2026-10,Cost of revenue,Hosting and infrastructure,41786
+2026-10,Cost of revenue,Support and customer success payroll,102708
+2026-10,Cost of revenue,Payment processing fees,3604
+2026-10,Cost of revenue,Total cost of revenue,148099
+2026-10,Gross profit,Gross profit,575675
+2026-10,Operating expenses,Sales payroll,70208
+2026-10,Operating expenses,Sales commissions,10287
+2026-10,Operating expenses,Marketing payroll,42500
+2026-10,Operating expenses,Marketing programs,35850
+2026-10,Operating expenses,Product and engineering payroll,193125
+2026-10,Operating expenses,General and administrative payroll,99479
+2026-10,Operating expenses,Software and tools,26230
+2026-10,Operating expenses,Rent and office,15700
+2026-10,Operating expenses,Professional fees,6700
+2026-10,Operating expenses,Travel and entertainment,7498
+2026-10,Operating expenses,Bad debt expense,4198
+2026-10,Operating expenses,Total operating expenses,511776
+2026-10,EBITDA,EBITDA,63899

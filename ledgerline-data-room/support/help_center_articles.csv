@@ -1,0 +1,1494 @@
+article_id,title,category,last_updated,views_last_90_days,helpful_votes_pct,body
+A7001,Setting up your firm profile,Getting started,2025-11-01,312,81,"This article covers the basic details Ledgerline uses on your invoices, client portal and emails: your firm name, address, contact details and time zone.
+
+1. Go to Settings > Firm profile.
+2. Enter your legal name and trading name. The trading name is what clients see on invoices and in the portal. If they're the same, leave trading name blank.
+3. Add your registered address, main phone number and the email address clients should reply to. Replies to invoice emails go here, so use a shared inbox like billing@ rather than a personal one.
+4. Add your tax or registration number if you need it on invoices.
+5. Pick your time zone. This controls how dates and times are shown to your team and in the activity log. Invoice due dates are calculated in US Central time, so an invoice due on the 30th becomes overdue after midnight Central on the 30th, whatever time zone you're in.
+6. Click Save profile.
+
+You can change any of this later. Changes apply to new invoices only. Invoices already sent keep the details they were sent with. If you run more than one legal entity, each entity has its own profile (Enterprise plan only)."
+A7002,Inviting your team,Getting started,2025-02-06,358,63,"This article explains how to add colleagues to Ledgerline and what that does to your bill.
+
+1. Go to Settings > Team and click Invite people.
+2. Enter one or more email addresses, separated by commas.
+3. Choose a role for each person: Admin (everything, including billing and settings), Biller (create and send invoices, record payments), Approver (review invoices when approval rules are on, Growth and Enterprise only) or Viewer (read-only reports).
+4. Click Send invites. Each person gets an email with a link that expires after 7 days. You can resend from the Pending tab.
+
+Every active user takes a seat. If you invite more people than you have seats for, Ledgerline adds the extra seats when the invite is accepted. New seats are billed straight away on a separate invoice covering the remainder of your billing period. Removing someone frees their seat, and any credit for unused time is issued straight away as a separate credit note.
+
+Only Admins can invite people or change roles."
+A7003,Importing clients from a spreadsheet,Getting started,2024-10-26,116,86,"This article covers bringing your existing client list into Ledgerline from a CSV or Excel file. If your clients are already in QuickBooks Online or Xero, it's usually easier to sync them through the integration instead (see Connecting QuickBooks Online or Connecting Xero).
+
+1. Go to Clients > Import.
+2. Click Download template. It has columns for client name, billing contact, email, phone, address, tax number, currency and payment terms. Only client name and email are required.
+3. Fill in the template, or use your own file. Save it as .csv or .xlsx. Files up to 5,000 rows work fine.
+4. Back on the import screen, click Upload file and choose it.
+5. Match your columns to Ledgerline fields. We guess the obvious ones, so check the rest.
+6. Click Preview. Rows with problems (missing email, unknown currency code) are flagged in red. Fix them in the file and re-upload, or untick them to skip.
+7. Click Import clients.
+
+Duplicates are matched on email address and skipped, not overwritten. Imported clients don't get any email from us until you send them an invoice or a portal invite."
+A7004,Choosing your billing currency,Getting started,2023-02-24,165,90,"This article explains how your billing currency works and how to bill clients in other currencies.
+
+Your base currency is the one your reports and dashboard use. You choose it when you first set up Ledgerline, at Settings > Firm profile > Currency. Once you've sent your first invoice the base currency is locked, because changing it would make your historical reports meaningless. If you picked the wrong one and have already invoiced, contact support.
+
+You can still bill individual clients in a different currency:
+1. Open the client from Clients and click Edit.
+2. Under Billing, change Invoice currency.
+3. Click Save.
+
+New invoices for that client will be in that currency. Card payments are paid out in the invoice currency where your payout account supports it, otherwise they're converted at the processor's rate. Reports show foreign-currency invoices converted to your base currency using the daily rate on the invoice date.
+
+If you use QuickBooks Online or Xero, make sure multi-currency is switched on there too, or foreign-currency invoices won't sync."
+A7005,Setting default payment terms,Getting started,2026-08-07,163,64,"This article covers the payment terms Ledgerline puts on new invoices, and how the due date is worked out.
+
+1. Go to Settings > Billing engine > Payment terms.
+2. Choose a default: Due on receipt, Net 7, Net 15, Net 30, Net 45, Net 60, or Custom (enter a number of days).
+3. Optionally add a terms note. This text prints under the totals on every invoice, e.g. ""Please quote the invoice number with bank transfers.""
+4. Click Save.
+
+The due date is the issue date plus the number of days in your terms, calculated in your firm's time zone (set in Settings > Firm profile). An invoice becomes overdue after midnight at the end of its due date, your local time.
+
+You can override the default for a single client from the client's Billing tab, or on an individual invoice using the Terms dropdown before you send it. Client-level terms win over the firm default. Invoice-level changes only affect that invoice.
+
+Changing the default doesn't touch invoices already sent."
+A7006,Your first invoice,Getting started,2026-07-24,174,62,"This article walks through creating and sending a simple invoice. You'll need at least one client set up first.
+
+1. Go to Invoices and click New invoice.
+2. Choose the client. Their currency and payment terms fill in automatically.
+3. Add lines. Each line has a description, quantity, rate and tax rate. If you've connected a timesheet, you can pull in unbilled time or expenses with Add from timesheet.
+4. Check the totals. Each line is rounded to the cent and the invoice total is the sum of the rounded lines, so the lines always add up exactly to the total.
+5. Click Preview to see what the client will get, then Send. The client gets an email with a PDF and a link to pay in the portal.
+
+If you spot a mistake after sending, open the invoice and click Edit. Saving your changes creates a new version of the invoice (shown as v2, v3 and so on), and Ledgerline issues a credit note automatically for the difference. The client is emailed the updated version. Earlier versions stay in the invoice's history.
+
+Drafts autosave, so you can leave and come back."
+A7007,Understanding the dashboard,Getting started,2026-07-01,356,70,"This article explains what's on the dashboard you see when you log in.
+
+Across the top are four figures for the current month, in your base currency: Invoiced, Collected, Outstanding and Overdue. Click any of them to jump to a filtered invoice list.
+
+Below that, the Cash in chart shows payments received per week over the last 12 weeks, split by card and bank transfer. Hover over a bar for the exact amounts.
+
+The Needs attention panel lists things waiting on you: invoices waiting for approval (Growth and Enterprise), drafts older than 7 days, and invoices that couldn't sync to QuickBooks Online or Xero.
+
+Top clients by outstanding balance shows the five clients who owe you the most. If you bill retainers, Retainer balances shows how much of each client's retainer is left this cycle.
+
+Viewers see the same figures but can't act on the Needs attention items. You can hide panels you don't use from Customize in the top right. This only changes your own view, not your colleagues'.
+
+Figures update every few minutes, not instantly."
+A7008,Connecting your bank account,Getting started,2024-11-27,24,76,"This article covers connecting the bank account Ledgerline pays client payments into, and turning on bank transfer as a payment option.
+
+1. Go to Settings > Payments > Payout account.
+2. Click Connect bank account. You can log in to your bank through the secure connection window, or enter your routing and account numbers manually.
+3. If you enter details manually, we send two small deposits within 1 to 2 business days. Come back to the same screen and enter the amounts to verify.
+4. Once verified, payouts start. Card payments arrive 2 business days after the client pays.
+
+To let clients pay by bank transfer:
+1. Go to Settings > Payments > Payment methods.
+2. Switch on Bank transfer (ACH).
+3. Optionally set a minimum invoice amount for bank transfer, such as $500, if you'd rather small invoices go by card.
+
+Bank transfers take 3 to 5 business days to clear. The invoice shows as Processing until then.
+
+Only Admins can change the payout account, and changing it sends an email to all Admins as a safety check."
+A7009,Setting up tax rates,Getting started,2023-12-13,84,75,"This article covers setting up the tax rates you apply to invoice lines, such as state sales tax or VAT.
+
+1. Go to Settings > Tax rates and click Add tax rate.
+2. Enter a name and the percentage. The name prints on invoices, so make it clear, e.g. ""Texas sales tax 8.25%"".
+3. Choose simple or compound. Compound rates are calculated on the line amount plus any other tax already on that line. Most firms only need simple rates.
+4. Tick Default if you want it applied to new invoice lines automatically.
+5. Click Save.
+
+On an invoice, tax is worked out on each line without rounding, and the invoice's tax total is rounded once to the cent at the end. If you add up the tax shown on each line, you may occasionally see a one-cent difference from the total. The total is the one we charge.
+
+If you use QuickBooks Online or Xero, map each Ledgerline rate to the matching tax code under Settings > Integrations, or invoices will sync without tax.
+
+You can archive a rate you no longer use, but you can't delete one that's on a sent invoice."
+A7010,Branding your invoices,Getting started,2023-08-11,274,71,"This article covers changing how your invoices, emails and client portal look.
+
+1. Go to Settings > Branding.
+2. Upload your logo. Use PNG or SVG, at least 400 pixels wide, on a transparent background if you have one. It appears at the top left of invoices and on the portal login page.
+3. Choose an accent color. Enter a hex code or use the picker. It's used for headings, table lines and the Pay now button.
+4. Pick an invoice layout: Classic, Compact or Detailed. Detailed shows time entries under each line, which some clients like and some don't.
+5. Edit the footer text, for example your bank details for clients who pay by wire, or a thank-you line.
+6. Click Preview invoice to check it against a real client's last invoice, then click Save.
+
+Under Email templates on the same page you can change the subject and message of invoice, reminder and receipt emails. Use placeholders like {client_name} and {invoice_number} rather than typing names in.
+
+Branding applies to new invoices and the portal straight away. PDFs of invoices already sent don't change."
+A7011,Adding a team member,Users and permissions,2026-08-06,206,81,"This article covers inviting a new colleague to your Ledgerline account and how it affects your bill.
+
+1. Go to Settings > Users & permissions and click Invite user.
+2. Enter their work email address, first name and last name.
+3. Pick a role: Admin, Billing manager, Biller or Read-only. You can change this later.
+4. If you use approval rules, choose which approval group they belong to. This step is optional.
+5. Click Send invite. They get an email with a link that expires after 7 days. If it expires, open their row and click Resend invite.
+
+Until they accept, they show as Pending and don't use a seat.
+
+Billing: every user except Read-only takes a paid seat on your plan. When the invite is accepted, the extra seat is prorated to the day for the rest of your billing period. It is added as a line on your next Ledgerline invoice. Nothing is charged at the time of the invite. You can see pending seat charges under Settings > Billing engine > Upcoming charges.
+
+Only Admins and the account owner can invite users."
+A7012,Changing a user's role,Users and permissions,2026-09-10,243,88,"This covers moving an existing user to a different role, for example promoting a Biller to Billing manager.
+
+1. Go to Settings > Users & permissions.
+2. Click the user's name to open their profile.
+3. Under Role, choose the new role from the dropdown.
+4. Click Save changes. The change applies the next time they load a page. They don't need to sign out.
+
+What each role can do:
+Admin: everything, including users, integrations and billing settings.
+Billing manager: create, approve and send invoices, manage retainers and clients, run reports.
+Biller: create and edit draft invoices and log time and expenses. Can't send without approval where rules apply.
+Read-only: view clients, invoices and reports. Can't change anything.
+
+Moving someone from Read-only to any other role adds a paid seat. That seat is prorated to the day for the rest of your billing period and appears on your next invoice. Moving someone to Read-only frees their seat. The prorated credit shows on that same next invoice.
+
+You can't change your own role. Only the account owner can change another Admin's role."
+A7013,Read-only access for partners,Users and permissions,2024-06-24,333,72,"This explains how to give partners, principals or outside accountants view-only access to your account, so they can see everything without changing anything.
+
+Read-only users can see clients, projects, invoices, payments, retainers and all reports. They can export reports to CSV or PDF. They can't create or edit invoices, record payments, approve anything, or open Settings. Read-only users don't take a paid seat on any plan.
+
+To add one:
+1. Go to Settings > Users & permissions and click Invite user.
+2. Enter their email and name.
+3. Set Role to Read-only.
+4. Optional: under Visibility, tick Limit to selected clients, then pick clients from the list. This is handy for an outside reviewer on a single engagement.
+5. Click Send invite.
+
+If a partner needs to approve invoices, Read-only won't work, because approving counts as an action. Give them the Billing manager role instead, or add them as an approver in an approval rule. Either option needs a paid seat.
+
+Some partners only want a monthly summary and may not need a login at all. Scheduled reports on Growth and Enterprise can email a PDF to any address."
+A7014,Removing someone who has left,Users and permissions,2023-03-24,347,85,"This covers removing a former employee so they can no longer sign in. It also explains what happens to their work and your seat count.
+
+1. Go to Settings > Users & permissions.
+2. Click the person's name, then click Deactivate user.
+3. If they own draft invoices, open retainers or scheduled reports, you'll be asked to reassign them. Pick a colleague from the dropdown.
+4. If they were an approver, check Settings > Approval rules so that every rule still has someone who can approve.
+5. Click Confirm.
+
+They're signed out of all sessions straight away. Their name stays on invoices, notes and the audit log, so your history is intact. You can reactivate them later from the Deactivated tab.
+
+Billing: we issue a separate credit note for the freed seat right away. The credit is prorated on the basis of a 30-day month, whatever the length of the current month. You'll find it under Billing > Invoices from Ledgerline.
+
+If you want to keep the seat for a replacement, invite the new person first, then deactivate the leaver. Your seat count won't change.
+
+If the leaver was the account owner, transfer ownership before you deactivate them."
+A7015,Resetting a password,Users and permissions,2024-04-04,257,75,"This covers resetting your own password and helping a colleague who's locked out.
+
+If you've forgotten your password:
+1. On the sign-in page, click Forgot password?
+2. Enter the email address you sign in with and click Send reset link.
+3. Open the email from Ledgerline and click Reset password. The link works once and expires after 60 minutes.
+4. Choose a new password of at least 12 characters and click Save.
+
+If the email doesn't arrive within a few minutes, check your spam folder. Also check any quarantine your IT team runs. The sender is no-reply@ledgerline.com.
+
+Admins can trigger a reset for someone else. Go to Settings > Users & permissions, click their name and click Send password reset. You can't see or set their password yourself.
+
+Resetting your password signs you out on every other device. Two-factor sign-in stays on, so you'll still need your authenticator code.
+
+If your firm uses single sign-on, you won't see a Ledgerline password option. Passwords are managed in your identity provider, so your IT team handles resets there."
+A7016,Turning on two-factor sign-in,Users and permissions,2025-11-05,216,82,"This explains how to add a second step to sign-in using an authenticator app. It also covers how Admins can require it for everyone.
+
+To turn it on for yourself:
+1. Click your initials in the top right and choose My profile > Security.
+2. Under Two-factor sign-in, click Set up.
+3. Scan the QR code with an authenticator app on your phone.
+4. Enter the six-digit code the app shows and click Verify.
+5. Download or copy your 10 backup codes and keep them somewhere safe. Each code works once.
+
+From then on you'll enter a code after your password. On computers you use regularly, you can tick Trust this device for 30 days.
+
+To require it for the whole firm, an Admin goes to Settings > Security and switches on Require two-factor sign-in. Users who haven't set it up are prompted at their next sign-in. They can't continue until they finish.
+
+If you lose your phone, sign in with a backup code, then set up two-factor again on the new device. If you have no backup codes, ask an Admin to open your profile in Settings > Users & permissions and click Reset two-factor.
+
+If you sign in through single sign-on, this setting doesn't apply. Your identity provider handles it."
+A7017,Setting up single sign-on,Users and permissions,2023-05-07,258,90,"Single sign-on lets your team sign in to Ledgerline through your firm's identity provider instead of using a separate password. It's included on the Enterprise plan and uses SAML 2.0.
+
+You'll need two people: an Admin in Ledgerline, and someone who can create apps in your identity provider.
+
+1. In Ledgerline, go to Settings > Security > Single sign-on and click Configure.
+2. Copy the ACS URL and Entity ID shown on the page.
+3. In your identity provider, create a new SAML app and paste in those two values. Set the Name ID to the user's email address.
+4. Download the metadata XML from your identity provider and upload it in Ledgerline. Alternatively, paste the SSO URL and certificate in manually.
+5. Click Test connection and sign in when prompted. You should land back on the settings page with a green Connected message.
+6. Choose an enforcement mode. Optional allows password or SSO. Required allows SSO only, except for the account owner.
+7. Click Save.
+
+SSO doesn't create accounts automatically, so users must still be invited in Ledgerline first. Their email addresses must match exactly.
+
+If you get stuck, your named account manager can book a setup call with our support team."
+A7018,Approval rules for invoices,Users and permissions,2024-04-16,105,88,"Approval rules make someone sign off an invoice before it goes to a client. They're available on the Growth and Enterprise plans.
+
+1. Go to Settings > Approval rules and click New rule.
+2. Name the rule, for example 'Invoices over $10,000'.
+3. Set conditions: invoice total above an amount, specific clients, invoice type (standard, retainer or milestone), or invoices created by a particular role.
+4. Choose approvers: individual users or an approval group. Then choose whether one approver or all of them must approve.
+5. Click Save rule.
+
+When a Biller submits a matching invoice, it moves to Awaiting approval. Approvers get an email and an in-app notification. They can click Approve, or Return with a comment. Nothing is sent to the client until the invoice is approved.
+
+Corrections after sending: a sent invoice can't be edited. To correct one, open the invoice's More menu, click Void, and create a new invoice. The replacement starts as a fresh draft and is checked against your rules like any other. If it matches a rule, it goes to Awaiting approval. Voiding doesn't need approval, but only Billing managers and Admins can do it.
+
+Approvers need a paid seat. Read-only users can't approve."
+A7019,Transferring account ownership,Users and permissions,2023-04-18,279,73,"Every Ledgerline account has one owner. Only the owner can cancel the account, change the plan, or permanently delete client data. This article covers handing that role to someone else, for instance when a managing partner retires.
+
+1. Make sure the new owner already has an active user with the Admin role.
+2. The current owner goes to Settings > Account > Ownership.
+3. Click Transfer ownership and pick the new owner from the list.
+4. Enter your password, or reconfirm through SSO, and click Send request.
+5. The new owner gets an email and must click Accept within 7 days.
+
+Once the request is accepted, the old owner becomes an Admin. Nothing else changes: invoices, integrations and payment settings carry on as before. From then on, Ledgerline's own invoices go to the new owner's email. The exception is if you've set a separate billing contact under Settings > Account > Billing contact.
+
+We can still transfer ownership if the current owner has left and can't sign in. Email support@ledgerline.com from an Admin account and attach a signed letter on firm letterhead authorising the change. This usually takes two working days."
+A7020,Audit log of user actions,Users and permissions,2026-08-04,106,88,"The audit log records who did what in your account and when. Admins can view it on all plans, and Enterprise accounts can also pull it through the API.
+
+To view it, go to Settings > Audit log. Each entry shows the date and time, the user, the action and the record it applied to. Times are shown in your firm's time zone, which is set under Settings > Account > Firm details.
+
+Logged events include sign-ins and failed sign-ins, users invited, deactivated or given a new role, and approval decisions. Invoices sent, edited or deleted are logged too, as are payments recorded or refunded. Changes to integrations and billing settings are also recorded.
+
+Editing a sent invoice creates two entries: Invoice version created, with the version number, and Credit note issued automatically. Click either entry to see the before and after amounts. Changes under Settings > Billing engine, such as payment retry settings, are logged with the old and new values.
+
+Use the filters at the top to narrow by user, action type or date range. Click Export CSV to download what's on screen, up to 50,000 rows.
+
+Entries are kept for two years. Nobody can edit or delete them, not even the owner."
+A7021,Creating an invoice,Invoicing,2024-11-06,263,58,"This article covers creating a one-off invoice for a client and sending it from Ledgerline.
+
+1. Go to Invoices and click New invoice.
+2. Choose the client from the Client dropdown. If they aren't in Ledgerline yet, click Add new client and enter their name and billing email.
+3. Pick a project if the work belongs to one. This pulls in any unbilled time and expenses. Untick anything you don't want on this invoice.
+4. Click Add line for each item. Each line needs a description, quantity and rate. You can also pick a saved item from the Items list.
+5. Check the invoice date and due date. The due date defaults to the client's payment terms.
+6. Add a note in the Message field if you want. It shows above the lines on the PDF and in the client portal.
+7. Click Preview to check the PDF, then click Send. Or click Save as draft and come back to it later.
+
+Once sent, the invoice shows in the client portal, and the client can pay by card or bank transfer if you have payments turned on. Drafts don't get an invoice number until they're sent."
+A7022,Editing or voiding a sent invoice,Invoicing,2024-11-11,148,48,"This article explains how to correct an invoice after it's been sent.
+
+Once an invoice is sent, its lines and amounts are locked. To change anything other than the due date, PO number or internal notes, you need to void it and create a replacement.
+
+1. Open the invoice from Invoices and click More > Void invoice.
+2. Enter a reason. This shows in the audit log and on the voided PDF.
+3. Click Void. The invoice keeps its number and shows as Void in reports.
+4. Click Duplicate on the voided invoice to copy its lines into a new draft.
+5. Make your changes and click Send. The replacement gets the next number in your sequence.
+6. If you like, add a line in the Message field telling the client this invoice replaces the earlier one.
+
+You can't void an invoice that has payments on it. Refund or reallocate the payment first, or issue a credit note for the part that's wrong (see Issuing a credit note).
+
+If you sync with QuickBooks Online or Xero, both the void and the replacement invoice sync across."
+A7023,Invoice numbering,Invoicing,2023-03-20,196,40,"This article covers how Ledgerline numbers invoices and how to change the format.
+
+Invoices get a number when they're sent, not when the draft is created, so deleting drafts won't leave gaps. The default format is INV-0001, counting up by one.
+
+To change the format:
+1. Go to Billing > Preferences > Numbering.
+2. Edit the Prefix (for example ACME- or 2026-) and the Next number.
+3. Choose how many digits to pad to.
+4. Click Save. The change applies to the next invoice you send.
+
+You can't set the next number lower than one you've already used.
+
+Voided invoices keep their number. If you void an invoice and send a replacement, the replacement gets the next number in the sequence. Credit notes have their own sequence, CN-0001 by default, set on the same screen.
+
+On Enterprise with multiple entities, each entity has its own sequence. Pick the entity at the top of the Numbering screen before editing.
+
+If you sync with QuickBooks Online or Xero, turn off auto-numbering in your accounting software so the numbers match."
+A7024,Adding tax or VAT,Invoicing,2024-07-11,453,50,"This article covers setting up tax rates and applying them to invoice lines.
+
+Set up your rates
+1. Go to Billing > Preferences > Tax rates.
+2. Click Add tax rate and enter a name (for example Texas sales tax or VAT 20%) and the percentage.
+3. Tick Default if most of your invoices use this rate.
+4. Click Save.
+
+Applying tax on an invoice
+Each invoice line has a Tax column. Pick a rate from the dropdown, or No tax for exempt lines. You can use different rates on different lines. Click Apply tax to all to set one rate on every line at once.
+
+How the tax amount is worked out
+Tax is calculated on each line at full precision, and the tax total is rounded once to the cent at the end. The tax shown against each line on the PDF is rounded for display, so occasionally the line amounts won't add up exactly to the tax total. That's expected.
+
+Prices can be tax-exclusive or tax-inclusive. Change this per invoice under Options > Amounts are, or set the default on the Tax rates screen.
+
+For VAT, add your VAT number under Settings > Company details so it prints on invoices."
+A7025,Issuing a credit note,Invoicing,2024-03-17,53,54,"This article covers creating a credit note to reduce what a client owes.
+
+Use a credit note when a sent invoice was too high and the client has already paid, or for goodwill discounts and refunds. If an invoice is unpaid and simply wrong, it's usually easier to void it and send a new one (see Editing or voiding a sent invoice).
+
+1. Go to Invoices > Credit notes and click New credit note.
+2. Choose the client and, if it relates to one, the original invoice.
+3. Add lines with the amount and tax rate to credit.
+4. Click Issue.
+
+Using the credit
+If the credit note is linked to an unpaid invoice, it reduces the balance straight away. Otherwise it sits on the client's account as available credit. Apply it to a future invoice with Apply credit, or click Refund to send it back by the original payment method.
+
+Credit notes are only created when you create them. Ledgerline doesn't issue them automatically.
+
+Credit notes sync to QuickBooks Online and Xero."
+A7026,Recurring invoices,Invoicing,2026-07-09,128,69,"This article covers setting up invoices that go out on a schedule, such as a monthly fixed fee.
+
+1. Go to Invoices > Recurring and click New recurring invoice.
+2. Choose the client and add lines as you would on a normal invoice.
+3. Set the Frequency (weekly, monthly, quarterly or yearly) and the Start date.
+4. Choose Send automatically or Create as draft for review.
+5. Set an End date, or leave it blank to run until you stop it.
+6. Click Save schedule.
+
+Partial periods
+If the start date falls partway through a billing period, tick Prorate first invoice. Ledgerline charges for the exact number of days left in the period out of the number of days in that period. For example, starting 10 April on a monthly schedule bills 21 of 30 days. Starting 10 March bills 22 of 31 days.
+
+You can pause or stop a schedule from Invoices > Recurring > More. Defaults, such as whether new schedules send automatically, live in Settings > Billing engine > Recurring.
+
+Retainers are set up separately under Retainers (Growth and Enterprise plans)."
+A7027,Invoicing in another currency,Invoicing,2023-04-18,362,49,"This article covers billing a client in a currency other than your firm's home currency.
+
+1. Go to Settings > Currencies and click Add currency. Pick from the list, for example EUR, GBP or CAD.
+2. Open the client record, click Edit and set Billing currency. All new invoices for that client will use it. You can't mix currencies on one invoice.
+3. Create the invoice as normal. Saved items are priced in your home currency, so check the rates or set a currency-specific price on the item.
+
+Exchange rates
+Ledgerline records the exchange rate on the invoice date for reporting, using daily rates from our provider. You can override it on the invoice under Options > Exchange rate. Reports show amounts in both the invoice currency and your home currency.
+
+Payments
+Card payments are taken in the invoice currency through Stripe. For bank transfer, add bank details for that currency under Settings > Payments > Bank accounts so the right account prints on the invoice.
+
+If you sync with QuickBooks Online or Xero, turn on multi-currency in your accounting software first, or the invoice won't sync."
+A7028,How invoice totals are rounded,Invoicing,2025-03-17,97,54,"This article explains how Ledgerline rounds amounts on an invoice, and why your lines might not add up exactly to the total.
+
+Ledgerline works out each line (quantity times rate, less any line discount) at full precision and keeps the unrounded figure. Tax is calculated the same way.
+
+The subtotal, tax total and invoice total are calculated from the unrounded amounts and rounded once to the cent at the end (half up).
+
+Lines on the PDF are rounded for display only. That means they can occasionally add up to a cent more or less than the total.
+
+Example: three lines of 1.5 hours at $123.33. Each line is $184.995 and displays as $185.00. The total is $554.985, which rounds to $554.99. So the lines appear to add to $555.00 but the invoice total is $554.99. That's expected and matches what you'd get multiplying 4.5 hours by $123.33.
+
+Currencies without cents, such as JPY, round to whole units. Rounding can't be changed per invoice. You can see the method in use under Billing > Preferences > Calculation."
+A7029,Setting due dates and reminders,Invoicing,2025-07-24,110,44,"This article covers setting due dates on invoices and the reminder emails Ledgerline sends.
+
+Due dates
+1. Set default payment terms under Billing > Preferences > Payment terms (for example Net 30).
+2. For different terms on one client, open the client, click Edit and change Payment terms.
+3. You can change the due date on any invoice before or after sending.
+
+Due dates are calculated in US Central time, wherever your firm is based. An invoice due 30 April becomes overdue at midnight Central time at the end of 30 April.
+
+Reminders
+1. Go to Billing > Preferences > Reminders.
+2. Turn on the reminders you want: before the due date, on the due date, and when overdue. Set the number of days for each.
+3. Edit the email text if you like and click Save.
+
+You can turn reminders off for one client from the client record.
+
+Failed card payments work separately. If a saved card is declined, Ledgerline retries it once after three days. The client isn't emailed, so check Invoices > Failed payments and contact the client if the retry also fails."
+A7030,Sending invoices to multiple contacts,Invoicing,2023-02-12,361,33,"This article covers sending an invoice to more than one person at a client, such as a project lead and their accounts team.
+
+Adding contacts to a client
+1. Open the client from Clients and go to the Contacts tab.
+2. Click Add contact and enter their name and email.
+3. Tick Receives invoices for anyone who should get invoices by default. You can tick as many as you need.
+4. Click Save.
+
+On a single invoice
+When you click Send, the To field lists every contact marked Receives invoices. Remove anyone you don't want on this one, or type extra addresses in the Cc field. Addresses typed into Cc aren't saved to the client.
+
+Portal access
+Each contact who receives an invoice gets their own link. Contacts with a portal login can see all of the client's invoices. Others can only see the invoice they were sent.
+
+Reminders go to the same contacts as the original invoice. If someone leaves the client's firm, untick Receives invoices or delete the contact so they stop getting emails."
+A7031,Setting up a retainer,Retainers and milestones,2025-06-07,478,45,"This article covers creating a recurring retainer for a client, including the amount, included hours and billing cycle. Retainers are available on the Growth and Enterprise plans.
+
+1. Go to Clients, open the client and select the Retainers tab.
+2. Click New retainer.
+3. Enter a name (for example ""Monthly advisory""), the retainer amount, and the hours included. Leave hours blank for a fixed-fee retainer with no hour cap.
+4. Choose the billing cycle (monthly, quarterly or annual) and the start date.
+5. Pick the invoice template and payment terms. Due dates are worked out in US Central time.
+6. Click Save and activate.
+
+If the start date falls partway through a cycle, the first invoice is prorated. Ledgerline treats every month as 30 days. For example, a $3,000 monthly retainer starting on 16 June covers 15 days, so the first invoice is 15/30 of $3,000, or $1,500.00.
+
+Default cycle, payment terms and whether to bill a partial first period at all are set under Billing > Preferences > Retainer defaults. The first invoice is generated on the start date and sent to the client's billing contact."
+A7032,Changing a retainer mid-cycle,Retainers and milestones,2024-05-01,356,38,"This covers changing the amount or included hours on an active retainer before the current cycle ends.
+
+1. Open the client, go to the Retainers tab and click the retainer.
+2. Click Edit terms.
+3. Change the amount, the hours, or both. The effective date is shown as the start of the next cycle.
+4. Click Review change to see the new terms side by side with the old ones.
+5. Click Confirm.
+
+The change takes effect from the start of the next cycle. The current period carries on at the old amount and old hours allowance, and no adjustment invoice is created.
+
+Example: a $2,000 monthly retainer is raised to $2,800 on 21 April. The client's April invoice stays at $2,000, and the invoice generated on 1 May is $2,800.
+
+Hours logged during the rest of the current cycle count against the old allowance, and any overage is billed at the old overage rate.
+
+If you need the new amount to apply to the current period as well, create a one-off invoice for the difference under Invoices > New invoice and add a note referencing the retainer so the client can match it up."
+A7033,How proration is calculated,Retainers and milestones,2025-02-12,224,31,"This explains how Ledgerline works out partial-period charges for retainers, and for seat and plan changes on your own subscription.
+
+Ledgerline treats every month as 30 days, whatever its actual length. Quarters count as 90 days and years as 360. The daily rate for a monthly charge is the monthly amount divided by 30, so it's the same in February as in March.
+
+Prorated amount = period amount × days used ÷ days in period. The start and end days both count as used.
+
+The invoice total is calculated from the unrounded line amounts and rounded to the cent once at the end. Individual lines are displayed to the cent, so occasionally the lines added up by hand differ from the total by a cent.
+
+Example: a $1,000 monthly retainer starting on the 10th of the month uses 21 of 30 days: 1,000 × 21 ÷ 30 = $700.00.
+
+Seat and plan changes on your Ledgerline subscription are prorated and billed immediately as a separate invoice.
+
+To see the working for any line, click it on the invoice and choose Show proration. Proration defaults are under Billing > Preferences."
+A7034,Milestone billing for fixed-fee projects,Retainers and milestones,2023-05-19,204,37,"This covers billing a fixed-fee project in stages tied to milestones. Milestone billing is on the Growth and Enterprise plans.
+
+1. Open the project under Projects and click the Billing tab.
+2. Set Billing method to Milestones and enter the total fixed fee.
+3. Click Add milestone for each stage. Give it a name and either a fixed amount or a percentage of the fee.
+4. Choose a trigger: on a date, or manually when you mark the milestone complete.
+5. Click Save schedule.
+
+When a milestone is triggered, Ledgerline drafts an invoice, or sends it straight away if Auto-send is on.
+
+Percentages are converted to amounts when each invoice is raised. The invoice total is calculated unrounded and rounded to the cent once at the end. The last milestone is set to whatever remains of the fee, so the schedule always adds up. For example, $10,000 split in thirds bills $3,333.33, $3,333.33 and $3,333.34.
+
+Sent invoices can't be edited. To correct one, open it and click More > Void, then go back to the milestone on the project's Billing tab and click Re-bill. This creates a new invoice you can adjust before sending."
+A7035,Rolling over unused retainer hours,Retainers and milestones,2023-04-10,359,34,"This explains how to let unused retainer hours carry into the next cycle, and how to cap or expire them.
+
+1. Open the client, go to Retainers and click the retainer.
+2. Click Edit terms and scroll down to Unused hours.
+3. Choose one of:
+   Expire: unused hours are dropped at the end of each cycle. This is the default.
+   Roll over: unused hours are added to the next cycle's allowance.
+   Roll over with cap: the same, but only up to the number of hours you set.
+4. If you roll hours over, set Expire after to limit how long carried hours last, for example 3 cycles.
+5. Click Save.
+
+Rolled-over hours are used first, oldest batch first, before the current cycle's hours. They don't change the retainer amount; they only change how many hours the client can use before overage kicks in.
+
+The retainer's Hours tab shows each carried batch, which cycle it came from and when it expires. Clients see the same breakdown on their retainer statement if Show hours balance is switched on.
+
+Changing the rollover setting only affects hours from the current cycle onward. Batches already carried keep their original expiry."
+A7036,Pausing a retainer,Retainers and milestones,2024-04-02,71,55,"This covers pausing a retainer so the client isn't billed for one or more cycles, and resuming it afterwards.
+
+1. Open the client, go to Retainers and click the retainer.
+2. Click More > Pause retainer.
+3. Choose when the pause starts. Pauses always begin at the start of a cycle, so pick the next cycle or a later one.
+4. Choose when it ends: after a set number of cycles, or Until I resume.
+5. Add an internal note if you like (clients don't see it) and click Pause.
+
+While a retainer is paused, no retainer invoices are generated and no new hours are added. Time logged against a paused retainer is held as unbilled time. You can bill it separately from the Unbilled time screen or leave it until the retainer resumes.
+
+Rolled-over hours stay in place during a pause. Their expiry count stops and picks up again when the retainer resumes.
+
+To resume early, open the retainer and click Resume. Billing restarts at the beginning of the next cycle.
+
+In the client portal the retainer shows as Paused, with the resume date if there is one. You can cancel a scheduled pause before it starts from the same More menu."
+A7037,Retainer statements for clients,Retainers and milestones,2025-12-27,389,54,"This covers retainer statements: a summary you can send clients showing what they've paid for, what they've used and what's left.
+
+A statement shows the retainer amount, hours included, hours used broken down by team member and task, rolled-over hours, any overage, and payments received in the period.
+
+1. Open the client, go to Retainers and click the retainer.
+2. Click Statements, then New statement.
+3. Pick the period. You can choose a single cycle or a range of cycles.
+4. Choose what to show: hours by person, by task, or both, and whether to include time entry descriptions.
+5. Click Preview, then Send or Download PDF.
+
+To send statements automatically, turn on Send statement at end of cycle on the retainer and choose the recipients. Automatic statements go out the day after the cycle closes.
+
+Clients can also see their statements in the portal under Retainers, so they can look back at past periods without having to ask you.
+
+Statements are not invoices and don't request payment. If there's overage, it's billed on the next retainer invoice and the statement includes a link to that invoice."
+A7038,Billing a deposit,Retainers and milestones,2025-07-18,179,51,"This covers asking a client for an upfront deposit before work starts, and applying it to later invoices.
+
+1. Open the client and click New invoice > Deposit.
+2. Enter an amount, or a percentage of the fixed fee if you link the deposit to a project.
+3. Set payment terms. The due date is calculated in US Central time, regardless of where your firm is based, so check the date shown before sending if you're in a different time zone.
+4. Choose payment methods (card, bank transfer or both) and click Send.
+
+When the client pays, the money is held as deposit credit on their account. On the next invoice for that client or project, click Apply deposit to use some or all of it.
+
+If a card payment for a deposit fails, Ledgerline retries it once, three days later. The client isn't emailed about the failure, so if you want them to know, open the invoice and click Send reminder. The attempts are listed on the invoice's Activity tab.
+
+Unused deposit credit can be refunded from the client's Credits tab, or left on the account for future work."
+A7039,Ending a retainer,Retainers and milestones,2023-07-17,525,57,"This covers ending a retainer, either at the end of a cycle or partway through one.
+
+1. Open the client, go to Retainers and click the retainer.
+2. Click More > End retainer.
+3. Choose the end date: End of current cycle, or a specific date.
+4. Decide what happens to unused and rolled-over hours: let them expire, or credit them at the retainer's hourly rate.
+5. Review the final settlement and click End retainer.
+
+If you end at the cycle close, no extra invoice or credit is created. If you pick a date partway through, Ledgerline works out the unused part of the period and issues a credit note for it. Every month is treated as 30 days. Example: a $3,000 monthly retainer ended on the 20th leaves 10 of 30 days unused, so the credit is $1,000.00.
+
+Any unbilled overage up to the end date goes on a final invoice.
+
+Ended retainers move to the Past tab. Their statements and invoices stay available to you and to the client in the portal. To start again on the same terms, open the ended retainer and click Duplicate."
+A7040,Retainer reports,Retainers and milestones,2023-11-23,609,37,"This covers the built-in retainer reports and how to schedule them. Retainer reports and scheduling are on the Growth and Enterprise plans.
+
+Go to Reports > Retainers. There are four reports:
+
+Retainer utilisation: hours used against hours included, per retainer and per cycle. Useful for spotting clients who regularly under-use or over-use.
+Retainer revenue: retainer amounts billed, overage billed and credits issued, by month.
+Rolled-over hours: carried hours per client with expiry dates, so you can see how much unused time is building up.
+Upcoming renewals: retainers with an end date or review date in the next 90 days.
+
+Each report can be filtered by client, team member, office and retainer status, and exported to CSV or PDF.
+
+To schedule a report:
+1. Open the report and set your filters.
+2. Click Schedule.
+3. Choose the frequency (weekly or monthly), the day, and the recipients. Recipients need to be Ledgerline users.
+4. Click Save.
+
+Scheduled reports arrive by email as a PDF with a CSV attached. You can edit or stop them under Reports > Scheduled."
+A7041,Accepting card payments,Payments,2025-08-24,583,42,"This article covers how to turn on card payments so clients can pay invoices by credit or debit card through the client portal.
+
+Ledgerline processes cards through Stripe. You need the Admin role to set this up.
+
+1. Go to Settings > Payments > Payment methods.
+2. Click Connect Stripe. Sign in to an existing Stripe account or create a new one. Stripe will ask for your firm's legal name, tax ID and the bank account for payouts.
+3. Once you're connected, switch Card payments to On.
+4. Choose whether to pass the card fee on to clients. If you turn on Add card surcharge, enter the percentage. Check your local rules first, because some states restrict surcharging.
+5. Click Save.
+
+From then on, every new invoice shows a Pay by card button in the email and in the portal. Unpaid invoices that already exist get the button too.
+
+Clients can save a card in the portal under Payment details. If a client opts in, Ledgerline can use their saved card to pay retainer invoices automatically.
+
+We accept Visa, Mastercard, American Express and Discover. The money usually reaches your bank in two business days."
+A7042,Accepting bank transfers,Payments,2023-10-21,428,54,"This article covers accepting bank transfers from clients. Clients can pay by ACH through the portal, or send money straight to your bank account.
+
+ACH through the portal
+Clients link their bank account in the portal and pay with a click. To turn this on:
+1. Go to Settings > Payments > Payment methods. Stripe must already be connected.
+2. Switch ACH bank transfer to On.
+3. Click Save.
+
+ACH payments take four to five business days to clear. While they clear, the invoice shows as Processing. It changes to Paid when the money arrives. If the bank returns the transfer (for example, for insufficient funds), the invoice goes back to Unpaid and you get a notification. Portal ACH costs 0.8% per payment, capped at $5.
+
+Direct transfer to your account
+Some clients prefer to wire or ACH you directly. For them, add your bank details under Settings > Payments > Bank details for invoices. The details print on the invoice PDF and show in the portal. Ledgerline can't see these payments, so you need to record them yourself. See Recording a payment made outside Ledgerline."
+A7043,What happens when a card payment fails,Payments,2025-04-14,419,37,"This article explains what happens when a client's card payment fails. That covers both one-off payments in the portal and automatic charges on a saved card.
+
+If a client's card is declined while they're paying in the portal, they see the bank's reason, such as insufficient funds or an expired card. They can try another card straight away. Nothing is recorded on the invoice.
+
+Automatic charges include retainer autopay and payment plan instalments. When one of these fails:
+1. The invoice is marked Payment failed and you get an in-app notification.
+2. Ledgerline retries the charge once, three days after the first failure.
+3. Ledgerline doesn't email the client about the failure. We recommend contacting them yourself, especially if their card has expired.
+4. If the client updates their card in the portal before the retry, the retry uses the new card.
+5. If the retry fails, the invoice moves to Overdue and Ledgerline makes no further attempts. You'll need to follow up with the client.
+
+You can also notify a second team member about failed payments. Set this up under Billing > Preferences > Failed payments. You can't change the retry timing."
+A7044,Refunding a payment,Payments,2023-12-02,420,57,"This article covers refunding a card or ACH payment that a client made through Ledgerline.
+
+1. Open the invoice and go to the Payments tab.
+2. Find the payment, click the three dots, then click Refund.
+3. Enter the amount. You can refund all of the payment or part of it.
+4. Pick a reason: Duplicate, Requested by client, Service not delivered or Other. You can add a note if you like. Only your team sees the note.
+5. Click Refund payment.
+
+The money goes back to the client's original card or bank account. Card refunds usually appear on the client's statement within 5 to 10 business days. ACH refunds take up to 5 business days.
+
+Stripe doesn't return the processing fee from the original payment. A full refund still costs you that fee.
+
+After a refund, the invoice balance goes up by the refunded amount. The status changes to Partially paid or Unpaid. If you don't expect the client to pay that amount again, write it off with a credit note from More > Issue credit note.
+
+You can't refund a payment you recorded manually through Ledgerline. Instead, edit or delete the recorded payment and send the money back yourself."
+A7045,Recording a payment made outside Ledgerline,Payments,2023-11-20,51,35,"This article covers recording a payment that a client made outside Ledgerline, such as by check, wire or cash, so the invoice shows as paid.
+
+1. Open the invoice and click Record payment.
+2. Enter the amount received. If it's less than the balance, the invoice will show as Partially paid.
+3. Choose the method: Check, Wire, ACH (direct), Cash or Other.
+4. Enter the date the money arrived, not today's date. Reports use this date, and it's the date synced to your accounting software.
+5. Add a reference, such as the check number or wire reference.
+6. Tick Send receipt to client if you want them to get a receipt email.
+7. Click Save.
+
+If one payment covers several invoices, go to Payments > Record payment instead. Choose the client, enter the total and split it across their open invoices.
+
+If you've connected QuickBooks Online or Xero, the payment syncs to the deposit account you chose under Settings > Integrations. Don't also enter it in your accounting software, or it will be counted twice.
+
+To fix a mistake, open the payment from the invoice's Payments tab and click Edit or Delete."
+A7046,Payment receipts,Payments,2024-07-06,138,48,"This article covers the receipts Ledgerline sends when a client pays, and how to change or resend them.
+
+Ledgerline sends a receipt automatically for every card or ACH payment made in the portal or by autopay. For payments you record yourself, a receipt only goes out if you tick Send receipt to client.
+
+A receipt shows your firm's name and logo, the invoice number, the amount paid, the payment method, the date and any remaining balance. For card payments it shows the last four digits of the card. A PDF copy is attached.
+
+To change what's on receipts:
+1. Go to Settings > Templates > Receipt.
+2. Edit the subject line, message and footer. You can use fields like {client_name} and {invoice_number}.
+3. Click Preview to check it, then click Save.
+
+To resend a receipt:
+1. Open the invoice and go to the Payments tab.
+2. Click the three dots next to the payment and choose Resend receipt.
+3. Change the recipient email if needed, then click Send.
+
+Receipts go to the invoice's billing contact. To copy someone else in, add them as a CC contact under Clients > [client] > Contacts. Clients can also download receipts from the portal at any time under Payment history."
+A7047,Partial payments,Payments,2025-05-17,97,44,"This article covers how partial payments work. That includes clients paying part of an invoice in the portal and you recording a partial payment yourself.
+
+By default, clients must pay the full balance in the portal. To let them pay less:
+1. Go to Settings > Payments > Portal options.
+2. Switch Allow partial payments to On.
+3. If you want, set a minimum as a dollar amount or a percentage of the balance.
+4. Click Save.
+
+You can also allow or block partial payments on a single invoice. Open the invoice and go to More > Payment options.
+
+When a partial payment comes in, the invoice status changes to Partially paid. The remaining balance shows on the invoice, the PDF and the portal. Reminders keep going out for the remaining balance on your normal schedule.
+
+Each payment is listed separately on the invoice's Payments tab. Each one also syncs separately to QuickBooks Online or Xero.
+
+If a client regularly pays in chunks, a payment plan may work better, because it sets out the amounts and dates up front. See Payment plans.
+
+If a client overpays, the extra is held as a credit on their account. Ledgerline applies it to their next invoice automatically."
+A7048,Payment plans,Payments,2024-06-10,479,31,"This article covers splitting an invoice into instalments with a payment plan. Payment plans are available on the Growth and Enterprise plans.
+
+1. Open a sent, unpaid invoice and click More > Set up payment plan.
+2. Choose the number of instalments (2 to 12) and how often they're due: weekly, every two weeks or monthly.
+3. Pick the first due date. Later due dates follow on from it. Due dates are calculated in US Central time. For example, an instalment due on the 1st becomes overdue at midnight Central time going into the 2nd, wherever your firm is based.
+4. Ledgerline splits the balance evenly. Each instalment is rounded to the cent, and any leftover cent goes on the last one. You can edit the amounts as long as they add up to the balance.
+5. Choose whether to charge the client's saved card automatically on each due date. The client has to approve this in the portal first.
+6. Click Create plan. The client gets an email with the schedule.
+
+If an automatic instalment fails, Ledgerline retries it once, three days later. The client isn't emailed, so it's worth getting in touch with them. See What happens when a card payment fails.
+
+You can set the default frequency and number of instalments under Billing > Preferences > Payment plans. To cancel a plan, open the invoice and click More > Cancel payment plan. Any amounts already paid stay on the invoice."
+A7049,Reconciling payouts,Payments,2024-11-11,618,42,"This article covers matching Stripe payouts in your bank account to invoice payments in Ledgerline.
+
+Stripe groups payments into payouts, usually one per business day. It takes processing fees off before sending the money. So one deposit in your bank often covers several invoices, minus fees.
+
+To see what's in a payout:
+1. Go to Payments > Payouts.
+2. Each row shows the payout date, the amount and the status: In transit, Paid or Failed.
+3. Click a payout to see every payment, refund and fee included in it.
+4. Click Export CSV if you want to match it in a spreadsheet.
+
+If you use QuickBooks Online or Xero, Ledgerline does most of this for you. It posts payments to a clearing account. When a payout lands, it posts a transfer from the clearing account to your bank account, plus an expense line for the fees. Set the clearing, bank and fee accounts under Settings > Integrations > [your integration] > Payouts.
+
+In your accounting software, match the bank feed line to that single transfer, not to individual invoices.
+
+If a payout doesn't match, check for refunds or chargebacks in the same period, since both come out of payouts. If it still doesn't match, contact support with the payout ID."
+A7050,Chargebacks,Payments,2024-01-24,146,47,"This article covers what happens when a client disputes a card payment with their bank, and how to respond.
+
+When a chargeback is opened, Stripe immediately takes the disputed amount plus a $15 dispute fee from your balance. In Ledgerline:
+1. You get an email and an in-app notification.
+2. The invoice is marked Disputed, and its balance goes up by the disputed amount.
+3. The dispute appears under Payments > Disputes with a deadline for your response. This is usually 7 to 21 days, depending on the card network.
+
+To respond:
+1. Open the dispute from Payments > Disputes.
+2. Click Submit evidence.
+3. Upload anything that supports your case, such as the signed engagement letter, time entries and emails where the client approved the work. Ledgerline attaches the invoice and the portal payment record for you.
+4. Write a short explanation and click Submit. You only get one submission, so include everything.
+
+The bank usually decides within 60 to 75 days. If you win, you get the disputed amount back, but usually not the fee. If you lose, the invoice stays open. You can write it off or pursue it outside Ledgerline.
+
+If you agree with the client, click Accept dispute instead. Talking to the client first often gets the dispute withdrawn."
+A7051,Inviting clients to the portal,Client portal,2023-05-24,18,76,"This article covers how to give a client contact access to the Ledgerline client portal.
+
+1. Go to Clients and open the client record.
+2. Open the Contacts tab and click the contact you want to invite. Each contact needs their own email address. Shared inboxes work, but everyone using that inbox sees the same portal.
+3. Click Invite to portal. You can edit the invitation message before it goes out.
+4. Click Send invite.
+
+The contact gets an email with a link that is valid for 7 days. Once they set a password, their status on the Contacts tab changes from Invited to Active.
+
+To invite several clients at once, go to Clients, tick the clients you want, then choose Actions > Invite primary contacts to portal. This only invites the primary contact on each client. Add other contacts one at a time.
+
+If a link has expired, open the contact and click Resend invite. This cancels the old link, so tell the client to use the newest email.
+
+Only users with the Admin or Billing manager role can send portal invitations. If you can't see the Invite to portal button, ask an admin to check your role under Settings > Users."
+A7052,What clients can see,Client portal,2024-11-15,245,67,"This article explains what a client contact sees when they sign in to the portal.
+
+By default, clients can see:
+1. Open and paid invoices, with due dates and amounts outstanding. Due dates are calculated in US Central time.
+2. Credit notes you've issued to them.
+3. Voided invoices. If you void an invoice and create a replacement, the original stays in the list with a Void label and a zero balance, and the replacement appears as a new invoice with its own number. If you'd rather clients didn't see voided invoices, turn off Show voided invoices (see below).
+4. Payments and receipts.
+5. Retainer balances (Growth and Enterprise).
+6. Statements and documents you've shared.
+7. Saved payment methods for their own account.
+
+Clients never see internal notes, drafts, time entries, approval comments or anything belonging to another client.
+
+To hide sections, go to Settings > Client portal > Visibility and turn off, for example, Retainer balances or Payment history. Changes apply to all clients immediately. To check what one contact sees, open the client and click Preview portal as client."
+A7053,Customising the portal,Client portal,2023-03-13,42,75,"This article covers changing how the client portal looks and what it says to your clients.
+
+Go to Settings > Client portal > Branding. From there you can:
+1. Upload your logo. PNG or SVG, at least 400 pixels wide. It appears at the top of every portal page and on portal emails.
+2. Set your brand colour. This is used for buttons and links. Enter a hex code, e.g. #1F4E79. If the colour is too light to read white text on, Ledgerline will warn you.
+3. Write a welcome message. This shows on the portal home page after sign-in. Keep it short; two or three sentences is plenty.
+4. Add a support contact. Clients see this name, email and phone number under Need help? on every page.
+5. Link your terms. Paste a URL to your payment terms or engagement letter template.
+
+Click Save, then Preview portal to check it.
+
+On Enterprise you can also use your own domain, such as billing.yourfirm.com. Go to Settings > Client portal > Custom domain, enter the domain, and add the CNAME record shown to your DNS. It usually goes live within a few hours. Contact support if it hasn't after 24 hours."
+A7054,Client statements,Client portal,2025-10-12,336,76,"A statement lists a client's account activity over a date range: invoices, credit notes, payments and the running balance. This article covers creating and sending them.
+
+1. Open the client and go to the Statements tab.
+2. Choose Activity (everything in the period) or Open items (unpaid invoices only).
+3. Set the date range and click Generate.
+4. Click Send to email it, or Publish to portal to post it without an email.
+
+Things to know:
+- Invoice totals on the statement are the totals on the invoices. Ledgerline calculates each total from the unrounded line amounts and rounds once at the end, so if a client adds up the rounded lines they may occasionally be a cent out. The invoice total is the correct figure.
+- If you voided an invoice and issued a replacement, the voided invoice shows with a Void label and zero balance, and the replacement shows as a separate invoice.
+- Ageing columns (Current, 1-30, 31-60, 61-90, 90+) use due dates calculated in US Central time.
+
+To send statements automatically, go to Settings > Client portal > Statements and turn on Monthly statements. They go out on the 1st of each month to each client's billing contact."
+A7055,Letting clients update card details,Client portal,2026-06-05,237,62,"This article covers how clients can add or replace the card they pay with, and what happens when a card payment fails.
+
+To turn it on:
+1. Go to Settings > Client portal > Payments.
+2. Turn on Allow clients to manage payment methods and click Save.
+
+Clients then sign in, open Payment methods, and click Add card or Replace next to an existing card. Card details go straight to our payment processor, Stripe. Ledgerline and your staff never see the full card number.
+
+If a card payment fails, Ledgerline retries it automatically three times over seven days. After each failed attempt the client gets an email saying the payment didn't go through, with a link to update their card in the portal. If they update it before the next retry, that retry uses the new card.
+
+If all three retries fail, the invoice stays open with a Payment failed label. You'll find these under Invoices > Failed payments, where you can contact the client or click Retry now.
+
+You can see the retry schedule and edit the failed payment email under Settings > Billing engine > Payment retries."
+A7056,Portal sign-in problems,Client portal,2026-08-13,118,90,"This article covers the most common reasons a client can't get into the portal and how to fix them.
+
+The invite link doesn't work. Invite links expire after 7 days and stop working once a newer invite is sent. Open the client, go to Contacts, click the contact and click Resend invite.
+
+The client forgot their password. They can click Forgot password? on the sign-in page. The reset email comes from no-reply@ledgerline.com, so ask them to check spam or junk.
+
+They're locked out. After 5 wrong passwords the account locks for 15 minutes. If they can't wait, open the contact and click Unlock portal access.
+
+They see ""No account found"". The email they're typing doesn't match the one on the contact record. Check for typos or an old address, update it, and resend the invite.
+
+They sign in but see nothing. The contact may be on the wrong client record, or the portal may be turned off for that client. Check Portal access on the client's Overview tab.
+
+If none of this helps, send us the contact's email address via Help > Contact support and we'll look at the sign-in logs."
+A7057,Sharing documents in the portal,Client portal,2023-03-25,318,91,"This article covers uploading documents for a client to view and download in the portal, such as engagement letters, reports or signed contracts.
+
+1. Open the client and go to the Documents tab.
+2. Click Upload and choose one or more files. PDF, Word, Excel, images and ZIP files are supported, up to 50 MB each.
+3. Pick a folder, or click New folder to make one. Clients see the same folder structure.
+4. Leave Visible in portal ticked if the client should see it now. Untick it to keep the file internal for the time being.
+5. Click Upload. If Notify client is ticked, the client's portal contacts get an email saying a new document is available.
+
+You can also attach a document to an invoice. Open the invoice, click Attachments > Add file, and it appears alongside the invoice in the portal.
+
+Clients can upload files back to you if you turn on Allow client uploads under Settings > Client portal > Documents. Their uploads land in a folder called From client, and the client's account owner gets a notification.
+
+To remove a document, click the three dots next to it and choose Delete. It disappears from the portal immediately."
+A7058,Turning off the portal for one client,Client portal,2026-04-22,54,79,"This article covers removing portal access for a single client without affecting anyone else. You might do this if a client prefers paper or emailed invoices, or if an engagement has ended.
+
+1. Go to Clients and open the client.
+2. On the Overview tab, find Portal access.
+3. Click Turn off portal.
+4. Confirm in the dialog.
+
+What happens next:
+- All of that client's contacts are signed out and can no longer sign in.
+- Invoice emails still go out, but they include a PDF attachment instead of a View in portal link.
+- Saved cards stay on file and automatic card payments continue. If you want to stop those too, remove the card under the client's Payment methods tab.
+- Nothing is deleted. Invoices, statements and shared documents stay on the client record.
+
+To give access to just some contacts instead, leave the portal on and click Remove portal access on individual contacts under the Contacts tab.
+
+To switch the portal back on, return to Portal access and click Turn on portal. Contacts who were active before can sign in with their existing passwords. You don't need to re-invite them."
+A7059,Portal notifications,Client portal,2026-04-25,203,81,"This article covers the emails Ledgerline sends to client contacts and how to change them. Go to Settings > Client portal > Notifications to turn each one on or off and edit the wording.
+
+1. New invoice. Sent when an invoice is issued, with a link to view and pay.
+2. Payment reminders. Sent a set number of days before and after the due date. Due dates are calculated in your firm's time zone, and reminders go out at 9am in that time zone.
+3. Invoice updated. Sent when you edit an invoice that has already been sent. It includes the new version and the automatic credit note for the difference.
+4. Payment received. A receipt after each successful payment.
+5. Card payment failed. Ledgerline retries failed card payments three times over seven days and sends this email after each failed attempt, with a link to update the card. You can edit the wording here; the retry schedule itself is under Settings > Billing engine > Payment retries.
+6. Statement published and New document. Sent when you publish a statement or share a document with Notify client ticked.
+
+Emails come from no-reply@ledgerline.com with your firm's name as the sender. To use your own address, set it up under Settings > Email > Sending domain."
+A7060,Portal on mobile,Client portal,2025-02-09,220,63,"This article covers how the client portal works on phones and tablets.
+
+There's no app to install. The portal is a website that adjusts to the screen size, so clients just tap the link in any Ledgerline email or go to your portal address in their phone's browser. It works on current versions of Safari, Chrome, Edge and Firefox on iOS and Android.
+
+On a phone, clients can:
+1. View and download invoices, credit notes and statements as PDFs.
+2. Pay by card, Apple Pay or Google Pay, or see your bank transfer details.
+3. Add or replace a saved card.
+4. Download shared documents and upload files, if you've allowed uploads.
+
+A few things are easier on a computer. Large statements with many lines scroll sideways on narrow screens, and the Download all button for documents is only shown on tablets and desktops.
+
+Clients can add the portal to their home screen. In Safari, tap Share > Add to Home Screen. In Chrome, tap the menu > Add to Home screen. It then opens like an app.
+
+If a client reports something displaying wrongly, ask for a screenshot and their phone model and send them to us via Help > Contact support."
+A7061,Connecting QuickBooks Online,Integrations,2023-06-07,190,76,"This article explains how to link Ledgerline to QuickBooks Online so your invoices, payments and clients go into your books without re-keying.
+
+Before you start, you need to be an admin in Ledgerline and have admin access to the QuickBooks company you want to connect. Core plans include one accounting integration. If you're already connected to Xero, disconnect it first.
+
+1. Go to Settings > Integrations and find QuickBooks Online in the list.
+2. Click Connect. You'll be taken to Intuit's sign-in page.
+3. Sign in and choose the QuickBooks company. If you manage several companies, check the name carefully. Connecting the wrong company is the most common setup mistake we see.
+4. Click Authorize. You'll come back to the Integrations page and see a green Connected badge.
+5. Ledgerline opens the mapping screen. Choose your income account, deposit account and tax codes, then click Save mapping. See Mapping accounts and tax codes for details.
+6. Pick a sync start date. Nothing dated before it is sent to QuickBooks.
+
+The first sync usually takes a few minutes. It takes longer if you have thousands of clients. On Enterprise with multiple entities, connect each entity separately. Use the entity switcher at the top of Settings to move between them."
+A7062,Connecting Xero,Integrations,2023-03-11,287,86,"This article covers connecting Ledgerline to a Xero organisation.
+
+You need admin rights in Ledgerline and the Adviser or Standard role in Xero. On Core you get one accounting integration. If QuickBooks Online is already connected, disconnect it before you start.
+
+1. In Ledgerline, go to Settings > Integrations and click Connect next to Xero.
+2. Log in to Xero when prompted. If you use two-step authentication, have your code ready.
+3. Choose the organisation from the dropdown. Xero only lets us connect one organisation per Ledgerline entity.
+4. Click Allow access. Xero sends you back to Ledgerline.
+5. On the mapping screen, pick your sales account, bank account for payments and tax rates. Click Save mapping.
+6. Set the sync start date and click Start sync.
+
+A few things are different from QuickBooks. Xero contacts are matched to Ledgerline clients by name, so if you already have contacts in Xero, check the Matched contacts list on the next screen before confirming. Anything left unmatched is created as a new contact. Xero also caps how many requests we can make per minute. A large first sync can therefore take up to an hour. You can keep working in Ledgerline while it runs."
+A7063,What syncs and how often,Integrations,2023-12-02,152,78,"This article lists which records move between Ledgerline and QuickBooks Online or Xero, in which direction, and how often.
+
+From Ledgerline to your accounting system:
+- Invoices, once they're sent. Drafts never sync.
+- Voided invoices. To change a sent invoice, you void it and create a new one. The void syncs across and marks the original as voided in your books. The replacement syncs as a new invoice with its own number.
+- Credit notes you create manually.
+- Payments, once they clear. Card processing fees can sync as a separate expense if you turn that on under Settings > Integrations > Options.
+- Clients, when you send them their first invoice.
+
+From your accounting system to Ledgerline:
+- Paid status, for invoices marked paid there.
+- Your chart of accounts and tax codes, which are used for mapping.
+
+Timing: Ledgerline checks for changes every 15 minutes. To push something straight away, go to Settings > Integrations and click Sync now. Each record shows its sync status in the Sync column on the Invoices list. Hover over the icon to see when it last synced."
+A7064,Fixing a sync error,Integrations,2026-08-13,293,83,"This article explains how to find out why a record didn't sync to QuickBooks Online or Xero, and how to clear the error.
+
+1. Go to Settings > Integrations and click View sync log next to your connection. Failed records have a red Failed tag.
+2. Click a record to see the full error message from your accounting system.
+3. Fix the cause using the list below, then click Retry on the record, or Retry all failed.
+
+Common errors:
+- Account or tax code not found. Someone archived it in your accounting system. Update it under Settings > Integrations > Mapping.
+- Duplicate document number. An invoice with that number already exists in your books. Change your prefix under Settings > Billing engine > Numbering, or remove the duplicate.
+- Period locked. The invoice date falls in a closed period. Ask your accountant to unlock it, or edit the invoice and change the date. Editing a sent invoice creates a new version and a credit note, and both will sync.
+- Token expired. Click Reconnect and sign in again.
+
+If a record still fails after a retry, contact support and include the record ID from the sync log."
+A7065,Mapping accounts and tax codes,Integrations,2026-09-02,123,90,"This article explains how to tell Ledgerline which accounts and tax codes to use when it posts to QuickBooks Online or Xero.
+
+Go to Settings > Integrations > Mapping. You'll see four sections.
+
+1. Income accounts. Set a default income account. You can then override it per service type, for example Advisory fees or Expenses rebilled. Retainer drawdowns use the account set on the retainer template.
+2. Tax codes. Match each Ledgerline tax rate to a tax code in your books. If a rate has no match, invoices using it will fail to sync, so don't leave any blank.
+3. Payments. Choose the bank or clearing account for card payments and for bank transfers. Most firms use a clearing account for card payments because payouts arrive in batches.
+4. Credit notes. These post against the same income account as the original line by default. That includes the credit notes Ledgerline creates automatically when you edit a sent invoice. Tick Use separate account if your accountant wants them kept apart.
+
+You don't need a rounding account. Each invoice line is rounded to the cent and the total is the sum of the lines, so totals match your books exactly.
+
+Click Save mapping. Changes apply to records synced from then on. Records that already synced aren't changed."
+A7066,Syncing clients from HubSpot,Integrations,2026-04-04,130,80,"This article explains how to bring companies and contacts from HubSpot into Ledgerline as clients, so you don't have to set them up twice.
+
+1. Go to Settings > Integrations and click Connect next to HubSpot.
+2. Sign in to HubSpot and approve access. You need Super Admin rights in HubSpot.
+3. Choose what triggers a sync:
+- All companies.
+- Companies at a specific deal stage, for example Closed won.
+- Companies with a HubSpot property you choose set to true.
+Most firms pick Closed won.
+4. Map the fields. HubSpot company name becomes the Ledgerline client name. The primary contact becomes the billing contact. Address fields map automatically. You can also map one custom property to Client reference.
+5. Click Save and run first sync.
+
+The sync runs one way, from HubSpot into Ledgerline, every hour. If you edit a client's address in Ledgerline, the next HubSpot sync won't overwrite it unless you tick HubSpot is the source of truth. Clients removed in HubSpot are not deleted in Ledgerline. They're tagged Removed in HubSpot so you can archive them yourself.
+
+HubSpot counts toward your integration limit on Core."
+A7067,Using the API,Integrations,2026-06-30,290,90,"This article covers getting started with the Ledgerline REST API. API access is included on Enterprise.
+
+1. Go to Settings > Developers > API keys and click Create key. Give it a name and choose read-only or read-write. Copy the key straight away, because we only show it once.
+2. Send requests to https://api.ledgerline.com/v1 with the header Authorization: Bearer YOUR_KEY.
+3. The main resources are /clients, /invoices, /payments, /retainers and /credit_notes. Lists are paginated, 100 per page, using the cursor parameter.
+
+Things worth knowing:
+- Editing sent invoices. You can call PATCH /invoices/{id} on an invoice that has already been sent. This creates a new version. The response includes version and credit_note_id for the automatic credit note covering the difference.
+- Due dates. due_date is calculated in your firm's time zone. You'll find it in the timezone field on GET /account.
+- Rate limit. The limit is 120 requests per minute per key. Above that you'll get a 429 with a Retry-After header.
+
+Full reference docs are linked from the API keys page. Please test in your sandbox entity first. Ask your account manager if you don't have one."
+A7068,Webhooks,Integrations,2026-05-14,187,87,"This article explains how to have Ledgerline notify your own systems when something happens, such as an invoice being paid. Webhooks are available on Enterprise.
+
+1. Go to Settings > Developers > Webhooks and click Add endpoint.
+2. Enter an HTTPS URL and tick the events you want.
+3. Copy the signing secret. Each delivery has a Ledgerline-Signature header. Check it against the secret so you know the request came from us.
+
+Available events:
+- invoice.sent and invoice.paid
+- invoice.version_created: a sent invoice was edited. Includes the new version number and credit_note_id.
+- credit_note.created
+- payment.failed: fires on every failed card attempt. Failed payments are retried automatically three times over seven days. The attempt field runs from 1 to 3, and next_retry_at is empty after the last one.
+- retainer.adjusted: a retainer was changed mid-cycle. Includes the adjustment invoice ID.
+
+Your endpoint should return a 2xx within 10 seconds. If it doesn't, we retry with backoff for 24 hours, then mark the delivery Failed. You can see every delivery and resend it from the Deliveries tab."
+A7069,Disconnecting an integration,Integrations,2026-05-03,81,83,"This article explains how to disconnect QuickBooks Online, Xero or HubSpot, and what happens to your data when you do.
+
+1. Go to Settings > Integrations.
+2. Click the three dots next to the connection and choose Disconnect.
+3. Read the confirmation. Type DISCONNECT and click Confirm.
+
+What happens:
+- Syncing stops straight away. Anything in the queue that hasn't synced yet is dropped. It's listed on the confirmation screen, so make a note of it if you need it.
+- Nothing is deleted. Records that already synced stay in your accounting system, and all your data stays in Ledgerline.
+- Your mapping is kept for 90 days. If you reconnect the same company or organisation in that time, it's restored.
+- For HubSpot, clients already created in Ledgerline stay as they are. They just stop updating.
+
+If you're switching from QuickBooks to Xero, or the other way round, disconnect first. Then connect the new one and set the sync start date to the day after your switch-over, so nothing gets posted twice.
+
+You can also revoke access from the QuickBooks, Xero or HubSpot side. Ledgerline will show the connection as Needs attention until you disconnect it here as well."
+A7070,Exporting to your accountant,Integrations,2025-07-22,228,70,"This article covers getting your billing data to an accountant who doesn't use Ledgerline, or who wants a file for year-end.
+
+1. Go to Reports > Accountant export.
+2. Choose a date range. Most firms pick a month, quarter or financial year.
+3. Choose a format: CSV, Excel, or a file ready to import into QuickBooks or Xero.
+4. Tick what to include: invoices, credit notes, payments, aged receivables, and a client list.
+5. Click Generate. You'll get an email when the file is ready, usually within a couple of minutes.
+
+Notes for your accountant:
+- Voided invoices are included with status voided. The corrected invoice that replaced each one appears as a separate invoice with its own number.
+- Credit notes in the export are the ones you created manually.
+- Due dates and aging buckets are calculated in US Central time. For firms in other time zones, an invoice due near midnight can show a date one day off from local time.
+
+Alternatively, invite your accountant directly. Go to Settings > Users, click Invite and choose the Accountant role. They get read-only access to reports and can run exports themselves without seeing your payment settings."
+A7071,Revenue by client,Reports,2025-05-11,189,92,"This article explains the Revenue by client report, which shows how much you invoiced and collected from each client over a period.
+
+1. Go to Reports > Revenue by client.
+2. Choose a period from the Period menu, or pick Custom to set your own dates.
+3. Choose a Basis: Invoiced (by invoice date) or Collected (by payment date).
+4. Click Run report.
+
+Each row shows the client's invoiced total, voided invoices, net revenue and amount collected. Click a client name to see the invoices and payments behind the numbers.
+
+To change an invoice that has already been sent, you void it and create a new one. Voided invoices appear in the Voided column and are left out of net revenue. The replacement invoice counts on its own invoice date.
+
+Invoice totals are calculated from the unrounded line amounts and rounded once at the end. Because of this, adding up the rounded lines on an invoice can occasionally come out a cent different from the total. The report always uses the invoice total.
+
+To download the figures, click Export > CSV."
+A7072,Aged receivables report,Reports,2025-11-13,125,75,"This article covers the Aged receivables report, which lists unpaid invoices grouped by how overdue they are.
+
+1. Go to Reports > Aged receivables.
+2. Set the As at date. This defaults to today.
+3. Optionally filter by client, entity (Enterprise only) or invoice owner.
+4. Click Run report.
+
+Invoices are grouped into Current, 1-30, 31-60, 61-90 and 90+ days overdue. Days are counted from the due date. All due dates are calculated in US Central time, whatever time zone your firm is in, so an invoice may become overdue slightly earlier or later than your local midnight. Payment terms are set under Billing > Preferences.
+
+If a card payment fails, Ledgerline retries it once after three days. The client is not emailed about the failure, so it is worth following up yourself. Until the retry succeeds, the invoice stays on this report.
+
+If you void a sent invoice and issue a replacement, the voided invoice drops off the report. The replacement ages from its own due date.
+
+Click any bucket total to see the invoices in it, or use Send reminders to email selected clients."
+A7073,Exporting a report to CSV,Reports,2023-03-15,172,73,"This article explains how to download any report in Ledgerline as a CSV file, so you can work with it in a spreadsheet or another system.
+
+1. Open the report from the Reports menu and click Run report.
+2. Apply any filters you need. The export only includes what is currently on screen.
+3. Click Export in the top right, then choose CSV.
+4. The file downloads to your browser's usual download folder.
+
+A few things to know about the file:
+
+- Amounts are plain numbers with two decimal places and no currency symbols. There is a separate Currency column.
+- Dates use the YYYY-MM-DD format, so spreadsheets sort them correctly.
+- Files are UTF-8 encoded. If client names with accents look wrong in Excel, open the file using Data > From Text/CSV rather than double-clicking it.
+- Exports over 100,000 rows are prepared in the background and emailed to you as a link. The link expires after 7 days.
+
+If you need the same export regularly, see Scheduling a report by email."
+A7074,Scheduling a report by email,Reports,2026-06-17,148,68,"This article shows how to have a report emailed automatically on a regular schedule. Scheduled reports are available on the Growth and Enterprise plans.
+
+1. Open the report you want from the Reports menu and set up the filters and period.
+2. Click Schedule next to the Export button.
+3. Choose how often it runs: Daily, Weekly (pick a day) or Monthly (pick a date, or Last day of month).
+4. Add recipients. These can be any email addresses, including people who aren't Ledgerline users.
+5. Choose the format: PDF, CSV or both.
+6. Click Save schedule.
+
+Scheduled reports go out at about 7am in the time zone of the person who created the schedule. A relative period, such as Last month or Month to date, is worked out on the day the report runs.
+
+To see, pause or delete your schedules, go to Reports > Scheduled. Admins can see every schedule in the account. Other users can only see their own.
+
+If a recipient says the email hasn't arrived, ask them to check their spam folder for messages from reports@ledgerline.com."
+A7075,Custom date ranges,Reports,2026-08-25,95,79,"This article explains how to run a report for a date range that isn't in the standard list.
+
+1. Open any report from the Reports menu.
+2. Click the Period menu and choose Custom.
+3. Enter a From date and a To date, or pick them from the calendar. Both dates are included in the results.
+4. Click Run report.
+
+To reuse a range, click Save range and give it a name, such as ""Q3 partner review"". Saved ranges appear at the bottom of the Period menu for everyone in your account.
+
+To see how the period compares with an earlier one, tick Compare to and choose Previous period or Same period last year. The report adds a column showing the change.
+
+Options like This quarter and Last financial year follow your financial year. If your year doesn't start in January, set it under Settings > Firm profile > Financial year start.
+
+A custom range can be up to 5 years long. For longer histories, export each period to CSV and combine the files."
+A7076,Work in progress report,Reports,2026-05-24,254,86,"This article covers the Work in progress (WIP) report. It shows time and expenses you have recorded but not yet invoiced.
+
+1. Go to Reports > Work in progress.
+2. Choose how to group the results: by Client, Project or Team member.
+3. Set the As at date to see WIP as it stood on a past date.
+4. Click Run report.
+
+WIP is valued at each team member's standard rate for the project. Each row shows hours, value, and the date of the oldest unbilled entry. Entries more than 60 days old are highlighted, because they tend to be the hardest to bill in full.
+
+On Growth and Enterprise, milestone projects also show milestones that are marked complete but not yet invoiced.
+
+To bill straight from the report, tick one or more rows and click Create invoice. Ledgerline builds a draft invoice from the selected entries for you to review before sending.
+
+If you expect some time won't be billed, you can mark it Non-billable on the project. This removes it from WIP without deleting it. Non-billable time still appears in Realisation and write-offs."
+A7077,Realisation and write-offs,Reports,2025-09-22,8,76,"This article explains the Realisation and write-offs report. It shows how much of your work at standard rates actually turns into billed and collected revenue.
+
+1. Go to Reports > Realisation and write-offs.
+2. Choose a period and group by Client, Project or Team member.
+3. Click Run report.
+
+The report shows three main figures:
+
+- Billing realisation: what you billed, divided by the value of the time at standard rates.
+- Collection realisation: what you collected, divided by what you billed.
+- Write-offs: the gaps between the two, split into write-downs (made before invoicing) and write-offs (made after invoicing).
+
+To reduce an invoice that has already been sent, void it and create a new one for the lower amount. When you void it, tick Record difference as write-off. The report then counts the gap between the voided invoice and its replacement as a write-off, dated on the replacement invoice. If you don't tick the box, the reduction isn't recorded anywhere on this report.
+
+Invoice totals are rounded once at the end. As a result, very small differences of a cent can occasionally appear in the Write-offs column on large invoices."
+A7078,Retainer utilisation,Reports,2023-10-19,274,68,"This article covers the Retainer utilisation report. It shows how much of each client's retainer has been used in the current and past cycles. Retainers are available on Growth and Enterprise.
+
+1. Go to Reports > Retainer utilisation.
+2. Choose the cycles to include, or set a custom period.
+3. Filter by client or retainer owner if needed.
+4. Click Run report.
+
+Each row shows the retainer amount, hours or value used, the remaining balance, any rollover from the previous cycle, and a utilisation percentage. Retainers over 90% used are flagged so you can talk to the client before they run out.
+
+If you change a retainer partway through a cycle, the current cycle runs on the old amount and the change takes effect from the next cycle. The report shows the new amount from that cycle onward. When a retainer starts partway through a month, the first cycle is prorated as though every month has 30 days.
+
+Retainer settings for your account are under Billing > Preferences > Retainers."
+A7079,Tax summary,Reports,2026-08-14,55,67,"This article explains the Tax summary report. It shows the sales tax charged on your invoices, grouped by tax rate, for use when you prepare a return.
+
+1. Go to Reports > Tax summary.
+2. Choose the period you are filing for.
+3. Choose a Basis: Invoice date (accrual) or Payment date (cash).
+4. Click Run report.
+
+For each tax rate, the report shows taxable sales, tax charged, credit notes and net tax. Click a rate to see the invoices behind it.
+
+Tax is worked out on each invoice line and rounded to the cent, and the invoice total is the sum of the lines. The figures here will match the tax shown on each invoice line, and should match QuickBooks Online or Xero if you sync line by line.
+
+If you edit a sent invoice, the automatic credit note reduces tax in the period the credit note is dated, not the original invoice's period. This means periods you have already filed stay the same.
+
+Tax rates are set up under Settings > Tax rates. Ledgerline doesn't file returns for you. Check the figures with your accountant."
+A7080,Team activity report,Reports,2026-07-05,88,63,"This article covers the Team activity report. It shows who did what in your Ledgerline account and when. Only admins can see it.
+
+1. Go to Reports > Team activity.
+2. Choose a period.
+3. Filter by user, client or action type if needed.
+4. Click Run report.
+
+Each entry shows the time, the user, the action and the record it affects, such as an invoice number or client. Actions include sign-ins, invoices created, sent and edited, payments recorded, and changes to settings.
+
+When someone edits a sent invoice, you will see two entries: Invoice edited (new version) under that user's name, and Credit note created (automatic) under System. Click the invoice number to compare versions.
+
+Failed card payments are retried automatically three times over seven days. Each attempt is logged under System as Payment retry, along with a Retry email sent entry for the email to the client.
+
+Seat and plan changes are logged too. They are prorated to the day and appear on your next Ledgerline invoice.
+
+You can export the report to CSV. Activity is kept for 24 months."
+A7081,Email notifications you can turn off,Notifications,2026-08-31,18,91,"This article lists the automatic emails Ledgerline sends to clients and which of them you can switch off.
+
+Go to Settings > Notifications > Client emails. Each email type has its own toggle. You can turn off:
+1. Payment received receipts.
+2. Reminder emails before and after the due date.
+3. Portal invitation reminders (the follow-up sent if a client hasn't logged in after 7 days).
+4. Credit note emails. These go out when you edit a sent invoice and Ledgerline creates a new version with a credit note for the difference.
+
+Some emails can't be turned off. These are portal password resets and the failed card payment emails. When a card payment fails, Ledgerline retries it automatically up to three times over seven days and emails the client after each failed attempt so they can update their card. The invoice email itself is only sent when you click Send. To issue an invoice without emailing it, choose Mark as sent instead.
+
+For emails to your own team, go to Settings > Notifications > Team emails. Each person can also manage their own under Profile > My notifications.
+
+Changes save straight away. Emails already queued in the last few minutes may still go out."
+A7082,Who receives invoice emails,Notifications,2023-11-24,193,89,"This covers which contacts get an invoice when you send it, and how to change that.
+
+Every client in Ledgerline has one or more contacts. When you send an invoice, it goes to every contact marked as Billing contact on the client record. If nobody is marked, it goes to the primary contact.
+
+To change who receives invoices:
+1. Go to Clients and open the client.
+2. Click the Contacts tab.
+3. Tick Billing contact next to each person who should get invoices. You can have up to ten.
+4. To copy someone in without making them a billing contact, add their address under CC on invoices.
+5. Click Save.
+
+You can also change recipients for a single invoice. Open the invoice, click Send, then edit the To and CC fields before sending. This doesn't change the client record.
+
+If you bill one client for several projects, you can send each project's invoices to different people. Go to Clients > [client] > Billing settings, turn on Send by project, and pick the contacts for each project.
+
+The person who sends an invoice gets a copy if Send me a copy is turned on under Profile > My notifications."
+A7083,Reminder emails before and after a due date,Notifications,2026-09-30,353,75,"This covers the automatic reminders Ledgerline sends to clients before and after an invoice is due.
+
+1. Go to Settings > Notifications > Reminders.
+2. Turn on Before due date and choose how many days ahead to send it (1, 3, 7 or 14).
+3. Turn on After due date and add up to five overdue reminders, for example 1, 7, 14, 30 and 45 days late.
+4. Click Save.
+
+Due dates are calculated in your firm's own time zone, set under Settings > Company > Time zone. An invoice due on 10 April becomes overdue at the end of 10 April in that time zone, and reminders go out at around 9am local time on the relevant day. If the time zone is wrong, reminders can arrive a day early or late, so check it first.
+
+Reminders stop once the invoice is paid in full or marked as paid. Partly paid invoices keep getting reminders for the balance.
+
+To pause reminders for one client, go to Clients > [client] > Communication and click Pause reminders. To change the wording, see Customising email templates."
+A7084,Changing the reply-to address,Notifications,2024-11-18,67,83,"This explains where client replies to Ledgerline emails go and how to change it.
+
+Emails to your clients are sent from our mail server, with your firm name as the sender name. When a client clicks Reply, the reply goes to your reply-to address, not to us. When your account is set up, the reply-to address is the email of the first admin.
+
+To change it:
+1. Go to Settings > Company > Email sending.
+2. In Reply-to address, enter the address you want, for example accounts@yourfirm.com.
+3. Click Save.
+4. We send a verification email to that address. Click the link in it within 48 hours. Until you do, replies keep going to the old address.
+
+You can set a different reply-to for an individual client under Clients > [client] > Communication > Reply-to. This is useful if each partner looks after their own clients.
+
+Changing the reply-to doesn't change the From address. If you want emails to come from your own domain, see Emails going to spam for how to set up a custom sending domain.
+
+We'd suggest a shared inbox rather than one person's address, so replies aren't missed when someone is away."
+A7085,Notification digests,Notifications,2025-07-03,274,92,"This explains how to get your Ledgerline team notifications grouped into one email instead of one email per event.
+
+By default, team notifications such as invoice viewed, payment received, approval waiting and new portal comment are sent as they happen. If that's too much, switch to a digest:
+1. Go to Profile > My notifications.
+2. Under Delivery, choose Instant, Hourly digest or Daily digest.
+3. If you choose Daily digest, pick the time you want it. It uses the time zone on your profile.
+4. Click Save.
+
+The digest lists events grouped by type, with a link to each invoice or client. If nothing happened in that period, no email is sent.
+
+A few emails are always sent straight away, whatever you choose. These are security alerts, password resets and invitations to join an account.
+
+Admins can set the default for new team members under Settings > Notifications > Team emails > Default delivery. This doesn't change the setting for people who already have an account. Each person can still change their own.
+
+If you also want an overview of the week's numbers, see Weekly summary email."
+A7086,Emails going to spam,Notifications,2023-12-03,172,75,"This covers why invoice and reminder emails sometimes land in clients' spam folders and what you can do about it.
+
+The most effective fix is to send from your own domain. Go to Settings > Company > Email sending > Custom domain:
+1. Enter your domain, for example yourfirm.com.
+2. Ledgerline shows three DNS records (SPF, DKIM and a return-path record).
+3. Add these at your domain provider, or send them to whoever manages your IT.
+4. Come back and click Verify. DNS changes can take up to 24 hours.
+
+Once verified, emails come from an address at your domain and are much less likely to be filtered.
+
+Other things that help:
+- Ask clients to add your sending address to their safe senders list. Law firms and larger companies often filter strictly.
+- Keep subject lines plain. Avoid all capitals and words like URGENT.
+- Don't paste lots of links into custom templates.
+
+To check whether an email was delivered, open Clients > [client] > Activity. Each email shows Delivered, Opened or Bounced. Delivered means the client's mail server accepted it, even if it then went to spam.
+
+If problems continue, contact support with the client's domain and the invoice number."
+A7087,Customising email templates,Notifications,2026-07-03,342,76,"This explains how to change the wording of the emails Ledgerline sends to your clients.
+
+1. Go to Settings > Notifications > Email templates.
+2. Choose a template: Invoice, Reminder before due, Reminder after due, Payment receipt, Credit note, Payment failed or Portal invitation.
+3. Edit the subject and body. Use the Insert field menu to add placeholders such as {client_name}, {invoice_number}, {amount_due} and {due_date}.
+4. Click Preview to see it with a real invoice.
+5. Click Save.
+
+The Credit note template is used when you edit a sent invoice. Ledgerline creates a new version and a credit note for the difference, and the email explains both to the client. The Payment failed template is sent after each automatic retry of a failed card payment, up to three times over seven days. Keep the {update_card_link} placeholder in it, or clients won't have an easy way to fix the problem.
+
+You can set up a different version of any template for a particular client under Clients > [client] > Communication > Templates.
+
+To go back to our wording, click Reset to default. You'll lose your changes."
+A7088,Stopping emails to a contact,Notifications,2025-07-02,140,81,"This covers how to stop Ledgerline emailing a particular person at a client, for example someone who has left the client's company.
+
+1. Go to Clients and open the client.
+2. Click the Contacts tab and select the contact.
+3. Under Email preferences, choose one of these options:
+- Invoices only: they get invoices but no reminders or receipts.
+- No emails: they get nothing from Ledgerline.
+4. Click Save.
+
+If the person has left entirely, click Archive contact instead. Archived contacts lose access to the client portal too.
+
+If you stop emails to the only billing contact on a client, Ledgerline shows a warning. Invoices for that client will then be issued without being emailed until you add another billing contact.
+
+Contacts can also unsubscribe themselves from reminder emails using the link at the bottom of each reminder. You'll see Unsubscribed next to their name. Only they can undo this, from the client portal.
+
+If an email bounces, Ledgerline stops sending to that address automatically and marks it Suppressed. After you've checked or corrected the address, click Remove suppression on the contact."
+A7089,Payment failure alerts,Notifications,2023-08-01,148,62,"This explains what happens when a client's card payment fails and who gets told.
+
+When a card charge is declined, Ledgerline retries it automatically once, three days later. The client isn't emailed about the failure. If you want them to know, so they can update their card, you'll need to contact them yourself. Clients can update their card or pay by bank transfer from the client portal.
+
+To set up alerts for your team:
+1. Go to Settings > Notifications > Team emails.
+2. Under Payment failed, choose who gets the alert: the invoice owner, account admins, or specific people.
+3. Choose whether to be alerted on the first failure or only if the retry also fails.
+4. Click Save.
+
+We'd recommend alerting on the first failure. That gives you three days to contact the client before the retry.
+
+You can see each failed payment and its retry date under Payments > Failed. To turn the automatic retry off, go to Billing > Preferences > Card retries.
+
+If the retry also fails, the invoice stays open and your normal overdue reminders apply."
+A7090,Weekly summary email,Notifications,2023-05-18,367,82,"This covers the weekly summary email, what's in it and how to turn it on or off.
+
+The weekly summary is sent every Monday morning and covers the previous Monday to Sunday. It shows:
+- Total invoiced and total payments received.
+- Total overdue, and the five clients with the largest overdue balances.
+- Draft invoices waiting for approval.
+- Retainers due to renew in the next 14 days.
+
+The figures match Reports > Overview for the same week. Click any figure to open the full report.
+
+To turn it on or off for yourself:
+1. Go to Profile > My notifications.
+2. Tick or untick Weekly summary.
+3. Click Save.
+
+Admins can choose who receives it under Settings > Notifications > Team emails > Weekly summary. By default it goes to all admins.
+
+On Enterprise plans with more than one entity, the summary has a section for each entity you have access to. If you only want some entities, use the Entities filter on the same settings page.
+
+Amounts are shown in each entity's base currency. They aren't converted."
+A7091,Changing your plan,Account and plan,2024-11-12,307,37,"This article covers moving between the Core, Growth and Enterprise plans, and what you'll be charged when you do. Only the account owner or a billing admin can change the plan.
+
+1. Go to Settings > Subscription > Plan.
+2. Click Change plan and choose the plan you want.
+3. Check the summary. It shows the new per-seat price and the prorated amount for the rest of your current term.
+4. Click Confirm change.
+
+Upgrades take effect straight away, so features like retainers, approval rules or single sign-on are available as soon as you confirm. The price difference is prorated for the rest of your term, with each month counted as 30 days. We bill it immediately on a separate invoice and charge it to the payment method on file.
+
+Moving to Growth adds a one-off $2,500 implementation fee. Moving to Enterprise adds an $8,000 implementation fee and the $12,000 annual platform fee, prorated for the rest of your term. These go on the same upgrade invoice.
+
+Downgrades take effect at your next renewal date, because plans are on annual contracts. If you use retainers or milestone billing, talk to us before moving to Core. Those features switch off at renewal."
+A7092,Adding or removing seats,Account and plan,2024-04-15,210,42,"This article explains how to add or remove seats and how seat changes are billed. A seat is one named user who can log in to Ledgerline. Your clients don't need seats to use the client portal.
+
+To add seats:
+1. Go to Settings > Users & seats.
+2. Click Manage seats.
+3. Enter your new total and click Save.
+4. To give the new seat to someone, click Invite user and enter their email.
+
+New seats are available immediately. The cost is prorated for the rest of your current term, with each month counted as 30 days. We bill it straight away on a separate invoice and charge the payment method on file, so you may see a small extra charge the same day.
+
+To remove seats:
+You can deactivate a user at any time from Settings > Users & seats by clicking the three dots next to their name and choosing Deactivate. This frees the seat for someone else. Because plans are annual contracts, your paid seat count can only be lowered at renewal. Set the lower number under Settings > Users & seats > Renewal seat count before your renewal date."
+A7093,Switching billing period,Account and plan,2023-05-19,258,51,"This article covers switching between paying for your Ledgerline subscription monthly and paying annually upfront. All plans are annual contracts either way. The billing period only changes how often you pay.
+
+1. Go to Settings > Subscription > Payment schedule.
+2. Click Change schedule.
+3. Choose Monthly instalments or Annual upfront.
+4. Review the summary and click Confirm.
+
+Monthly to annual: this takes effect immediately. We work out what's left on your contract from the switch date to the end of your term, counting each month as 30 days. We issue a separate invoice for that balance straight away and charge the payment method on file. The remaining monthly instalments are cancelled. Your renewal date stays the same.
+
+Annual to monthly: this takes effect at your next renewal. You've already paid for the current term, so nothing changes until then.
+
+If you're also adding seats or changing plan, each change produces its own invoice, so you may see several charges on the same day. Only the account owner or a billing admin can change the payment schedule."
+A7094,Updating your billing address,Account and plan,2026-06-03,324,89,"This article explains how to change the address and tax details that appear on the invoices Ledgerline sends you for your subscription. It does not change the address on invoices you send to your own clients. That address is in Settings > Firm profile.
+
+1. Go to Settings > Subscription > Billing details.
+2. Click Edit next to Billing address.
+3. Update the company name, street address, city, state or region, postcode and country.
+4. If you have a tax ID (for example a VAT or GST number), enter it in the Tax ID field.
+5. Click Save.
+
+The new details apply to all future Ledgerline invoices. Past invoices keep the address that was on file when they were issued. If you need an older invoice reissued with a corrected address, for example for an audit, contact support from Settings > Help > Contact support. Tell us the invoice number.
+
+Changing your country or state can change the sales tax we charge. Check your next invoice. Only the account owner or a billing admin can edit billing details."
+A7095,Finding your Ledgerline invoices,Account and plan,2026-04-10,377,73,"This article shows where to find the invoices Ledgerline sends you for your subscription, and how to read them.
+
+1. Go to Settings > Subscription > Invoices.
+2. You'll see every invoice with its date, number, amount and status (Paid, Due or Overdue).
+3. Click an invoice to view it, or click Download PDF.
+4. To download several at once, click Export and choose a date range. You'll get a CSV plus a ZIP of PDFs.
+
+If you add seats or change plan partway through a term, there's no separate invoice. The prorated amount shows up as its own line on your next regular invoice, with the dates it covers.
+
+Each line on the invoice is rounded to the cent, and the total is the sum of those lines. If you're reconciling in QuickBooks or Xero, the lines will add up exactly.
+
+Copies are emailed to the billing contact. To change who gets them, edit Billing contact email under Settings > Subscription > Billing details. Only account owners and billing admins can see the Invoices page."
+A7096,Closing your account,Account and plan,2025-01-11,10,68,"This article explains how to close your Ledgerline account and what happens afterwards. Only the account owner can request closure.
+
+1. Export your data first. See ""Data export on leaving"".
+2. Go to Settings > Subscription > Close account.
+3. Choose a reason (this helps us, but it's optional) and click Request closure.
+4. We'll email the account owner to confirm. Click the link in that email to finish.
+
+Plans are annual contracts, so closing doesn't end the contract early and we don't refund the remaining term. Your account stays fully usable until your renewal date. After that it switches to read-only for 30 days, so you can still log in and export. Then it is closed.
+
+When the account closes, client portal links stop working and scheduled reports stop sending. Any payouts already in progress still go through. Disconnect QuickBooks or Xero from Settings > Integrations if you don't want the connection left behind on their side.
+
+Changed your mind? Contact support before the renewal date and we'll cancel the closure."
+A7097,Adding another office or entity,Account and plan,2023-02-05,284,85,"This article covers adding a second office or legal entity to your Ledgerline account. Multi-entity is available on the Enterprise plan only.
+
+1. Go to Settings > Entities.
+2. Click Add entity.
+3. Enter the legal name, address, tax ID and currency.
+4. Click Create entity.
+5. Go to Billing > Preferences, choose the new entity from the dropdown at the top, and set its payment terms, invoice numbering and reminder schedule.
+6. Under Settings > Integrations, connect the entity to its own QuickBooks Online or Xero company.
+
+Invoice due dates for all entities are calculated in US Central time. Keep this in mind if an office is in a different time zone and works to tight payment terms.
+
+Users don't need extra seats to work across entities. Give people access under Settings > Users & seats > Entity access. Reports can be run for one entity or across all of them.
+
+Adding an entity doesn't change your subscription price. If you're not on Enterprise yet, your account manager or sales can talk you through it."
+A7098,Merging two accounts,Account and plan,2025-11-22,87,88,"This article explains how to combine two Ledgerline accounts into one, for example after two firms merge or when a second office signed up separately. Merges are done by our support team. There's no button for it in the app.
+
+1. Decide which account you're keeping. Its plan, settings and renewal date carry over.
+2. Go to Settings > Help > Contact support from the account you're keeping and choose Merge accounts.
+3. Tell us the name and account ID of the other account. The ID is in Settings > Subscription.
+4. The owners of both accounts will get an email asking them to approve. Both must approve.
+
+We move clients, invoices, credit notes, payments, retainers and users. If both accounts use the same invoice number format, we add a prefix to the incoming account's invoices so numbers don't clash. Integrations to QuickBooks or Xero need reconnecting afterwards.
+
+We'll agree any credit for the unused term on the closing account with you before we start. If the two firms need to stay separate legal entities, consider multi-entity on Enterprise instead."
+A7099,Data export on leaving,Account and plan,2025-11-19,110,89,"This article explains how to export everything from Ledgerline before you close your account. Account owners and admins can run an export at any time, not just when leaving.
+
+1. Go to Settings > Data > Export.
+2. Click Export everything.
+3. We'll email you when the file is ready. Large accounts can take a few hours.
+4. Click the link in the email, or go back to Settings > Data > Export, and click Download.
+
+The export is a ZIP file containing:
+- CSV files for clients, contacts, invoices, invoice lines, credit notes, payments, retainers, milestones and users
+- PDF copies of every invoice and credit note
+- Any files your clients uploaded through the portal
+
+Download links last 7 days. After that, run a new export.
+
+We don't export card details. Those are held by our payment processor, not by us. If you're moving to another billing tool, most can import the CSVs directly. If you need help, contact support. After your account closes you have 30 days of read-only access to export again."
+A7100,Data retention and privacy,Account and plan,2024-04-19,366,67,"This article explains what data Ledgerline keeps about your firm and your clients, how long we keep it, and how to ask us to delete it.
+
+While your account is open, we keep everything you put into Ledgerline: clients, invoices, payments, users, portal uploads and activity logs. We don't use your data for anything except running the service and supporting you.
+
+Card numbers are never stored by Ledgerline. Card and bank payments are handled by our payment processor, and we only keep a reference and the last four digits.
+
+After you close your account:
+1. The account is read-only for 30 days so you can export.
+2. We then delete your data from our live systems within 60 days.
+3. Backups roll off within a further 35 days.
+
+If you need deletion sooner, or a client asks you to remove their personal data, contact support from Settings > Help > Contact support. We may need to keep basic records of our own invoices to you for tax reasons.
+
+You can download our data processing agreement and list of subprocessors from Settings > Data > Privacy."
+A7101,Page is slow or will not load,Troubleshooting,2023-08-05,352,78,"This article covers what to do when Ledgerline pages load slowly, stay stuck on the spinner, or show a blank screen.
+
+1. Check status.ledgerline.com. If an incident is posted there, you don't need to do anything else. We update it as we go.
+2. Hard refresh the page with Ctrl+Shift+R on Windows or Cmd+Shift+R on Mac. Your browser may be holding an old copy of the app after one of our releases, and a hard refresh clears it.
+3. Try a private or incognito window. If the page loads there, a browser extension is probably the cause. Ad blockers and some password managers interfere with the Reports tab and the client portal preview.
+4. Use a current version of Chrome, Edge, Firefox or Safari.
+5. Large reports are slow. If Reports > Aged receivables or Reports > Revenue by client times out, try one of these:
+- Narrow the date range.
+- Filter to one entity.
+- Click Schedule report to have it emailed to you instead.
+6. If your firm uses a VPN or web filter, ask IT to allow *.ledgerline.com and *.ledgerline-cdn.com.
+
+If none of this works, go to Help > Contact support. Include the page address, the time the problem happened, and a screenshot if you can."
+A7102,PDF looks wrong,Troubleshooting,2023-08-12,336,75,"This article covers invoice and credit note PDFs that show the wrong logo, layout, details or amounts.
+
+1. Logo missing or blurry: go to Settings > Branding and upload a PNG or JPG at least 600 pixels wide. SVG files don't work in PDFs.
+2. Text cut off or spilling onto a second page: long descriptions wrap, but long unbroken strings such as URLs do not. Shorten them or add spaces. You can also switch to the Compact template in Settings > Invoice templates.
+3. Wrong address or tax number: your firm's details come from Settings > Firm details, and the client's details come from the client record. Fix the record, then open the invoice and click More > Regenerate PDF.
+4. Client has a PDF with old amounts: a sent invoice can't be edited. To correct one, open it and click More > Void, then create and send a replacement invoice. The client still has the voided PDF in their inbox, but the portal shows it as Void.
+5. Displayed lines don't add up to the total by a cent: the total is calculated from the unrounded line amounts and rounded once at the end. Each line is rounded only for display. See Totals do not match.
+
+If the PDF is still wrong, send support the invoice number."
+A7103,Emails not arriving,Troubleshooting,2024-03-03,232,66,"This article covers invoice, reminder and payment emails that your clients say they never received.
+
+1. Check the email log. Open the client and go to the Activity tab. Each email shows one of these statuses: Sent, Delivered, Opened or Bounced. Delivered means the message reached the client's mail system. It is often sitting in spam or quarantine.
+2. Bounced: check the address on the client's Contacts tab. The usual causes are typos and people who have left the company. Fix the address and click Resend on the invoice.
+3. Ask the client to allow mail from billing@ledgerline-mail.com. If you send from your own domain, set it up under Settings > Email > Sending domain and make sure SPF and DKIM show green there.
+4. Failed payment emails: Ledgerline doesn't email the client when a card payment fails. It retries the card once, three days later. If you want the client told straight away, open the invoice and click Send payment reminder.
+5. Overdue reminders go out the morning after the due date, in US Central time. Reminder settings are under Billing > Preferences.
+
+If emails are still missing, contact support with the invoice number and the recipient's address."
+A7104,Import errors,Troubleshooting,2025-08-09,68,62,"This article covers errors when importing clients, invoices or time entries from a CSV file under Settings > Import.
+
+1. Download the template first. On the import screen, click Download template for the type you're importing. Column names must match exactly, including capital letters.
+2. Save the file as CSV UTF-8. Plain CSV from Excel can garble accented names and symbols like the euro or pound sign, and those rows will fail.
+3. Write dates as YYYY-MM-DD. A date like 03/04/2026 is rejected because we can't tell which number is the day.
+4. Write amounts as plain numbers, for example 1250.00, not $1,250.00.
+5. ""Client not found"" on an invoice or time import means the Client name column doesn't exactly match an existing client. Import your clients first, or fix the spelling.
+6. ""Duplicate external ID"" means the row has the same ID as something you already imported. Remove the row or leave the ID column blank.
+
+After a failed import, click Download error report. It lists each rejected row and the reason. Fix those rows and import only them. The rows that succeeded are already in Ledgerline, so importing the whole file again will create duplicates."
+A7105,Totals do not match,Troubleshooting,2026-08-24,360,68,"This article covers invoices or reports whose totals differ from what you expected, from your spreadsheet, or from your accounting software.
+
+1. A cent or two off: each invoice line is rounded to the cent, and the invoice total is the sum of those rounded lines. A spreadsheet that adds unrounded amounts and rounds at the end can come out slightly different. In Ledgerline, the total always equals the lines on the PDF.
+2. Prorated amounts look odd: proration uses the exact number of days in the billing period, so half of February costs a different amount from half of March. Click the info icon on the line to see the days used.
+3. Seat or plan changes: these are prorated to the day and added to your next regular invoice. Look for Seat change lines there.
+4. Retainer changes mid-cycle: these take effect immediately and create a separate prorated adjustment invoice. Include that invoice when you compare totals.
+5. Edited invoices: editing a sent invoice creates a new version and a credit note. Reports net the two together, but QuickBooks and Xero receive both as separate documents.
+
+Rounding and proration settings are under Settings > Billing engine."
+A7106,Duplicate invoices,Troubleshooting,2024-01-28,155,62,"This article covers invoices that appear twice, and extra invoices you didn't expect.
+
+1. Check whether it's really a duplicate. Open both invoices and compare the Source field on the Details tab. It will say Manual, Recurring, Retainer, Seat change or Import.
+2. Retainer changes don't create extra invoices. A new retainer amount applies from the next cycle, so a retainer change won't be the cause.
+3. Replacement invoices: a sent invoice can't be edited, so you correct it by voiding it and creating a new one. The voided invoice stays in the list with a Void status. Set Status > Open to hide it.
+4. Seat and plan changes are billed immediately on a separate invoice, with Source set to Seat change. That month it sits alongside your regular invoice, but it isn't a duplicate.
+5. Real duplicates usually have one of two causes:
+- A recurring schedule and a manual invoice were both created for the same work.
+- The same CSV was imported twice.
+To remove the extra invoice, open it and click More > Void. If it has been paid, refund or reapply the payment first.
+6. If the duplicates came from QuickBooks or Xero, check Settings > Integrations for two connections to the same company.
+
+Contact support if you can't find the source."
+A7107,Missing clients after sync,Troubleshooting,2026-08-29,316,82,"This article covers clients that exist in QuickBooks Online or Xero but don't appear in Ledgerline after a sync.
+
+1. Check that the sync ran. Go to Settings > Integrations, open the connection and look at Last sync. If it's more than an hour old, click Sync now.
+2. Check the sync direction. Under Client sync, the default is Ledgerline to accounting only. To bring clients into Ledgerline, choose Two-way or Accounting to Ledgerline, then sync again.
+3. Inactive or archived contacts in QuickBooks or Xero are skipped. Reactivate them there first.
+4. In Xero, only contacts marked as Customers come across. Contacts marked only as Suppliers are ignored.
+5. Read the sync log on the same page. A Skipped row gives the reason, for example:
+- ""Matched to existing client"": it merged with a client that has the same name or email.
+- ""Missing name"": the contact has no name in your accounting software.
+6. If your firm has multiple entities, each entity has its own connection. Make sure the entity switcher at top left shows the right one.
+7. Look in Clients > Archived in case someone archived the client in Ledgerline.
+
+If a client still won't come across, send support the contact's name and the time of the sync."
+A7108,Time entries not showing,Troubleshooting,2026-04-20,146,88,"This article covers time entries that don't appear on the Unbilled time screen or can't be added to an invoice.
+
+1. Check the filters on Time > Unbilled time. By default it shows only approved entries from the last 90 days. Widen the date range or set Status to All.
+2. If your firm uses approval rules, entries stay Pending until a manager approves them under Time > Approvals. Pending entries can't be invoiced.
+3. The entry may already be billed. Open Time > All entries and look at the Invoice column. If it shows an invoice number, the entry is on that invoice. It may be a draft you've forgotten about.
+4. Non-billable entries are hidden from Unbilled time. Edit the entry and tick Billable.
+5. The entry may be logged against a different client or matter. Search by person and date in Time > All entries.
+6. Entries from a time-tracking integration sync every 15 minutes. Check Settings > Integrations for errors.
+7. Entries made in the mobile app while offline upload when the phone reconnects. Ask the person to open the app while they have a signal.
+
+If an entry shows in All entries but won't add to an invoice, contact support with the entry ID."
+A7109,Search not finding a client,Troubleshooting,2023-03-27,44,70,"This article covers the search bar at the top of Ledgerline not finding a client you know exists.
+
+1. Search only looks at client name, trading name, client code and contact email. It doesn't search addresses, notes or invoice line descriptions.
+2. Type fewer characters. ""Hartley"" finds Hartley & Moss LLP, but ""Hartley and Moss"" won't, because ""and"" doesn't match the ampersand.
+3. Archived clients are left out of search by default. Either tick Include archived in the search results panel, or go to Clients and set the filter to Archived.
+4. If your firm has multiple entities, search only covers the entity you're in. Switch entity using the selector at top left.
+5. New clients can take up to a minute to appear in search, especially after an import or a sync from QuickBooks or Xero. They show in the Clients list straight away.
+6. Your role may limit which clients you can see. If your firm restricts clients by team under Settings > Users & roles, you'll only find clients assigned to your team. Ask an admin if you need access.
+
+If the client appears in the Clients list but still not in search after a few minutes, contact support with the client code."
+A7110,Mobile app sign-in,Troubleshooting,2024-09-02,302,81,"This article covers problems signing in to the Ledgerline app for iPhone and Android.
+
+1. Update the app from the App Store or Google Play. Older versions can stop signing in after we update our sign-in service.
+2. Use the same email and password as the web app. If you reset your password on the web, sign out of the app and sign in again.
+3. If your firm uses single sign-on (Enterprise plan), tap Sign in with SSO and enter your work email. The app opens your company's sign-in page in your browser. If it keeps looping back to the start, check that your phone's default browser isn't blocking pop-ups or third-party cookies.
+4. If two-step verification codes are rejected, make sure your phone's clock is set automatically. Codes fail if the time is off by more than a minute.
+5. ""Account not found"" usually means you were invited under a different email address. Ask your admin to check Settings > Users & roles.
+6. ""Mobile access disabled"" means an admin has turned the app off for your role under Settings > Security > Mobile access.
+
+Still stuck? Tap Help on the sign-in screen, then Send logs. This sends us diagnostic details only, never your password."
+A7111,Using the mobile app,Mobile and extras,2026-03-30,330,89,"This article covers installing the Ledgerline mobile app, signing in, and what you can and can't do from your phone. 1. Download Ledgerline from the App Store or Google Play. The app needs iOS 16 or Android 11 or later. 2. Open the app and tap Sign in. Use the same email and password you use on the web. If your firm uses single sign-on (Enterprise plan), tap Sign in with SSO and enter your firm's domain. 3. If you belong to more than one firm, tap your initials in the top right and choose Switch firm. The bottom bar has five tabs: Home, Time, Invoices, Clients and More. Home shows invoices waiting for your approval, overdue invoices and your time for the week. From the app you can log time, approve or reject invoices, look up a client's balance, and record a payment received by bank transfer. Some things are web only: creating retainers, editing templates, changing approval rules, running reports and anything under Settings. Push notifications are off by default. To turn them on, go to More > Notifications and pick the events you want, such as Invoice needs approval or Payment received."
+A7112,Tracking time on mobile,Mobile and extras,2023-01-15,291,82,"This article explains how to log time from the mobile app, either with the timer or by entering hours after the fact. To use the timer: 1. Tap the Time tab. 2. Tap Start timer. 3. Choose the client and matter or project, then pick an activity code if your firm uses them. 4. Tap Stop when you're done. The entry is saved as a draft so you can add a note before submitting. The timer keeps running if you lock your phone or close the app, and it also shows on the web, so you can start it on one device and stop it on the other. To add time manually, tap the Time tab, then the + button, and enter the date, hours and description. Hours can be entered as 1.5 or 1:30. Entries stay in Draft until you tap Submit. Submitted time appears in the client's unbilled time on the web and is picked up the next time an invoice is generated. If your firm locks timesheets weekly, you can't edit entries for a locked week from the app. Ask an admin to unlock it under Time > Timesheet locks on the web."
+A7113,Approving invoices on mobile,Mobile and extras,2025-03-10,111,86,"This article covers approving or rejecting invoices from the mobile app when your firm uses approval rules (Growth and Enterprise plans). 1. Open the Home tab. Invoices waiting for you are listed under Needs your approval. You'll also get a push notification if you've turned them on under More > Notifications. 2. Tap an invoice to see the lines, the total, any notes from whoever drafted it, and the PDF preview. 3. Tap Approve, or tap Reject and type a reason. The reason is emailed to the person who drafted the invoice. If you're the last approver, the invoice is sent to the client straight away unless it was scheduled for a later date. The due date is worked out from the send date and the client's payment terms, in US Central time, wherever your firm is based. You can't edit line items from the app. If something needs changing after the invoice has gone out, you need to void it on the web (open the invoice and click More > Void) and then create a new invoice to replace it. Voided invoices stay in reports with a Void status, and the client sees the replacement in their portal."
+A7114,Keyboard shortcuts,Mobile and extras,2026-05-09,234,89,"This article lists the keyboard shortcuts in the Ledgerline web app. Press ? on any page to see the same list in a pop-up. Shortcuts don't work while you're typing in a text field, so press Esc first to leave the field. Navigation (press the keys one after the other): G then H goes to Home. G then I goes to Invoices. G then C goes to Clients. G then T goes to Time. G then R goes to Reports. G then B opens Settings > Billing engine. Lists: N creates a new invoice on the Invoices list, or a new client on the Clients list. / jumps to the search box. J and K move down and up. Enter opens the selected item. X selects or deselects the current row, which you can combine with bulk actions. On an open invoice: E edits it (on a sent invoice this saves a new version), S sends, P downloads the PDF. On Mac, Cmd+Enter saves a form; on Windows use Ctrl+Enter. If shortcuts clash with a screen reader or browser extension, turn them off under your avatar > Preferences > Keyboard shortcuts."
+A7115,Dark mode,Mobile and extras,2024-10-15,72,90,"This article explains how to switch Ledgerline to a dark colour scheme on the web and in the mobile app. On the web: 1. Click your avatar in the top right. 2. Choose Preferences > Appearance. 3. Pick Light, Dark or Match system. Match system follows your operating system setting and changes automatically if your computer switches at sunset. The setting is saved to your user account, so it follows you to other browsers once you sign in. It doesn't affect anyone else at your firm. On mobile, go to More > Appearance and choose from the same options. The app setting is separate from the web setting, so you can have one dark and one light if you like. A few things stay light on purpose. Invoice PDF previews, email previews and the client portal preview always show on a white background so you see exactly what your client will see. The client portal itself doesn't offer a dark mode to clients yet. If some text is hard to read in dark mode, especially in charts on the Reports page, send a screenshot to support@ledgerline.com and tell us which page it was on."
+A7116,Bulk actions,Mobile and extras,2024-03-26,8,78,"This article covers doing the same thing to many invoices or clients at once from a list page on the web. 1. Go to Invoices or Clients. 2. Filter the list if needed, for example Status is Overdue. 3. Tick the box at the start of each row, or tick the header box to select everything on the page. To include every result across all pages, click Select all matching after ticking the header box. 4. Click Actions above the list and choose what to do. On invoices you can Send, Send reminder, Retry failed payment, Mark as paid, Download PDFs (as one zip file), Export to CSV or Void. On clients you can Add tag, Remove tag, Change payment terms or Archive. Selections over 50 run in the background and you'll get a notification when they finish. Retry failed payment is the one most firms use. Ledgerline retries a failed card payment once, three days after the first attempt, and doesn't email the client about it. If that also fails, the invoice shows Payment failed. Filter by that status, select the invoices and use Actions > Retry failed payment, then Send reminder so clients know to update their card."
+A7117,Templates library,Mobile and extras,2024-10-04,376,72,"This article explains the Templates library, where you keep reusable invoice layouts and sets of line items. Go to Invoices > Templates to see it. Ledgerline includes six starter templates: Hourly, Fixed fee, Retainer, Milestone, Expenses only and Disbursements. You can use them as they are or click Duplicate and change the copy. To make your own: 1. Click New template. 2. Pick a layout, and upload your logo if it isn't already set in Settings > Firm profile. 3. Add any standard line items with descriptions, quantities, rates, tax and discount. 4. Add default notes and payment instructions. 5. Click Save. Templates are shared with everyone at your firm, but only admins can edit or delete them. When lines have a percentage discount or tax, Ledgerline calculates the invoice total from the unrounded line amounts and rounds once at the end. Each line is shown rounded to the cent on the PDF, so on invoices with several percentage lines the total can be a cent different from the sum of the lines shown. This is expected. To set a default template for a client, open the client, click Billing details and choose it under Default template."
+A7118,Client tags,Mobile and extras,2025-09-24,54,67,"This article covers using tags to group clients, for example by practice area, partner, region or how they pay. Tags are free text and a client can have as many as you like. To tag a client: 1. Go to Clients and open the client. 2. Click Add tag under the client name. 3. Type a tag and press Enter. If the tag already exists, pick it from the list so you don't end up with near duplicates like Litigation and litigation. To tag lots of clients at once, select them on the Clients list and use Actions > Add tag. Once clients are tagged, you can filter the Clients and Invoices lists by tag, and add a Tag filter to any report under Reports. Scheduled reports (Growth and Enterprise) keep the filter, so you can send each partner a weekly aged debt report for just their clients. To rename or merge tags, go to Clients > Manage tags. Merging moves every client from one tag to the other and deletes the old one. Tags are internal only. Clients never see them in the portal or on invoices."
+A7119,Archiving clients,Mobile and extras,2025-11-18,65,78,"This article explains what happens when you archive a client and how to bring one back. Archiving hides a client from lists and pickers but keeps all their invoices, payments and time for reporting. 1. Go to Clients and open the client. 2. Click More > Archive client. 3. Read the summary and click Archive. You can't archive a client who has unbilled time or draft invoices, so bill or delete those first. Open invoices stay open, and the client can still pay them through the portal. If the client has an active retainer, archiving stops it from the next cycle. The current cycle is billed in full as normal and no adjustment invoice is created. If you've agreed to refund part of the cycle, open the latest retainer invoice and create a credit note manually with More > Credit note. Archived clients don't appear in the client picker when you create invoices. To find them, go to Clients and set the filter to Status is Archived. To restore one, open it and click Unarchive. Retainers aren't restarted automatically; set them up again on the client's Retainers tab."
+A7120,Glossary,Mobile and extras,2026-04-11,46,64,"This article defines terms you'll see around Ledgerline. Approval rule: a condition that sends an invoice to one or more people for sign-off before it goes to the client. Growth and Enterprise only. Billing engine settings: proration, rounding and payment retry options, under Settings > Billing engine. Credit note: a document that reduces what a client owes. Ledgerline creates one automatically when you edit a sent invoice, for the difference between versions. Due date: the date payment is due, calculated from the send date and payment terms in your firm's own time zone. Failed payment retry: when a card payment fails, Ledgerline tries again three times over seven days and emails the client after each attempt. Milestone billing: invoicing a set amount when a project stage is complete. Proration: charging for part of a period, using the exact number of days in that billing period. Retainer: a recurring amount billed each cycle. Changes mid-cycle apply immediately with a prorated adjustment invoice. Seat: one user on your subscription. Seat and plan changes are prorated to the day and added to your next invoice."

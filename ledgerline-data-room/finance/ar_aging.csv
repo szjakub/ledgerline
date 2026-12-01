@@ -1,0 +1,118 @@
+invoice_id,customer_id,customer_name,plan,issue_date,due_date,amount,days_past_due,bucket,status
+INV-25433,C1029,Northgate Creative,Core,2026-06-04,2026-06-04,799.00,149,Over 90 days,payment_failed
+INV-25469,C1469,Kingsway Engineering Group,Growth,2026-06-12,2026-07-12,5100.00,111,Over 90 days,overdue
+INV-25470,C1477,Hollis Nair Engineers,Core,2026-06-12,2026-06-12,517.00,141,Over 90 days,payment_failed
+INV-25539,C1439,Banerjee Petrov Engineers,Growth,2026-07-01,2026-07-31,2652.00,92,Over 90 days,overdue
+INV-25622,C1486,Studio Nakamura,Core,2026-07-18,2026-07-18,517.00,105,Over 90 days,payment_failed
+INV-25662,C1254,Upton & Bell Advisory,Growth,2026-07-27,2026-08-26,44064.00,66,61-90 days,overdue
+INV-25708,C1341,"Quill, Mott & Co",Growth,2026-08-09,2026-08-09,1632.00,83,61-90 days,payment_failed
+INV-25709,C1342,Moreau & Crane Agency,Core,2026-08-09,2026-08-09,658.00,83,61-90 days,payment_failed
+INV-25711,C1100,Oyelaran Devlin Engineers,Core,2026-08-10,2026-09-09,2820.00,52,31-60 days,overdue
+INV-25712,C1261,Wexler & Hume Advisory,Growth,2026-08-10,2026-09-09,4080.00,52,31-60 days,overdue
+INV-25718,C1030,Mercer & Banerjee LLP,Growth,2026-08-12,2026-09-11,3876.00,50,31-60 days,overdue
+INV-25730,C1264,Westbrook Engineering Group,Enterprise,2026-08-14,2026-09-13,47904.00,48,31-60 days,overdue
+INV-25750,C1266,Thackeray Accounting,Core,2026-08-18,2026-09-17,7896.00,44,31-60 days,overdue
+INV-25757,C1152,Ellery Consulting,Growth,2026-08-21,2026-09-20,13056.00,41,31-60 days,overdue
+INV-25764,C1045,Castell Engineering,Growth,2026-08-23,2026-09-22,6324.00,39,31-60 days,overdue
+INV-25765,C1154,Okafor & Nakamura LLP,Enterprise,2026-08-23,2026-09-22,46848.00,39,31-60 days,overdue
+INV-25769,C1492,Drummond Consulting,Core,2026-08-24,2026-08-24,658.00,68,61-90 days,payment_failed
+INV-25784,C1273,Jessop & Orwell Agency,Enterprise,2026-08-26,2026-09-25,62688.00,36,31-60 days,overdue
+INV-25787,C1073,Riverside Partners,Enterprise,2026-08-27,2026-09-26,60576.00,35,31-60 days,overdue
+INV-25793,C1255,Ashgrove Partners,Growth,2026-08-28,2026-08-28,1088.00,64,61-90 days,payment_failed
+INV-25803,C1375,Glover Engineering,Growth,2026-09-02,2026-09-02,1836.00,59,31-60 days,payment_failed
+INV-25806,C1126,Brandt & Lowell CPAs,Growth,2026-09-03,2026-10-03,6324.00,28,1-30 days,overdue
+INV-25811,C1409,Wexler Media,Growth,2026-09-04,2026-10-04,1224.00,27,1-30 days,overdue
+INV-25822,C1075,Brandt Ashby IT,Growth,2026-09-07,2026-10-07,26112.00,24,1-30 days,overdue
+INV-25825,C1278,Kowalczyk + Stanhope Architects,Core,2026-09-07,2026-09-07,705.00,54,31-60 days,payment_failed
+INV-25834,C1161,"Delacroix, Jessop & Co",Enterprise,2026-09-09,2026-10-09,41568.00,22,1-30 days,overdue
+INV-25845,C1188,"Castellano, Crane & Co",Growth,2026-09-11,2026-10-11,3672.00,20,1-30 days,overdue
+INV-25848,C1455,Okafor Legal,Growth,2026-09-11,2026-10-11,19584.00,20,1-30 days,overdue
+INV-25852,C1469,Kingsway Engineering Group,Growth,2026-09-12,2026-10-12,5100.00,19,1-30 days,overdue
+INV-25854,C1022,Studio Marsh,Core,2026-09-13,2026-10-13,1410.00,18,1-30 days,overdue
+INV-25858,C1316,Glover Strategy,Enterprise,2026-09-13,2026-10-13,9600.00,18,1-30 days,overdue
+INV-25859,C1411,Voss & Kowalczyk Agency,Growth,2026-09-13,2026-10-13,13056.00,18,1-30 days,overdue
+INV-25862,C1361,Thornfield Consulting Group,Enterprise,2026-09-14,2026-10-14,39456.00,17,1-30 days,overdue
+INV-25863,C1412,Banerjee Design Partnership,Growth,2026-09-14,2026-10-14,5100.00,17,1-30 days,overdue
+INV-25867,C1346,Yardley & Duarte Advisory,Core,2026-09-15,2026-10-15,564.00,16,1-30 days,overdue
+INV-25869,C1457,Hollis & Stanhope Advisory,Growth,2026-09-15,2026-10-15,22848.00,16,1-30 days,overdue
+INV-25873,C1282,Eastman & Wexler CPAs,Enterprise,2026-09-16,2026-10-16,43680.00,15,1-30 days,overdue
+INV-25881,C1217,Corbin Media,Core,2026-09-18,2026-10-18,2397.00,13,1-30 days,overdue
+INV-25883,C1284,Sinclair & Vance LLP,Growth,2026-09-18,2026-10-18,16320.00,13,1-30 days,overdue
+INV-25885,C1077,Riverside Consulting Group,Growth,2026-09-19,2026-10-19,17136.00,12,1-30 days,overdue
+INV-25890,C1446,Oyelaran Strategy,Growth,2026-09-19,2026-10-19,4692.00,12,1-30 days,overdue
+INV-25897,C1407,Ambrose & Lowell Advisory,Core,2026-09-21,2026-10-21,658.00,10,1-30 days,overdue
+INV-25898,C1437,Harbor Engineering Group,Core,2026-09-21,2026-10-21,1833.00,10,1-30 days,overdue
+INV-25902,C1063,Crane IT Partners,Growth,2026-09-24,2026-10-24,3060.00,7,1-30 days,overdue
+INV-25906,C1504,Rosales Engineering,Growth,2026-09-24,2026-10-24,16320.00,7,1-30 days,overdue
+INV-25907,C1504,Rosales Engineering,Growth,2026-09-24,2026-10-24,2500.00,7,1-30 days,overdue
+INV-25912,C1353,Ellery Achebe Chartered Accountants,Core,2026-09-25,2026-09-25,799.00,36,31-60 days,payment_failed
+INV-25923,C1470,Abbott Design Partnership,Growth,2026-09-27,2026-10-27,4692.00,4,1-30 days,overdue
+INV-25926,C1379,Ruiz & Whitfield CPAs,Core,2026-10-01,2026-10-01,846.00,30,1-30 days,payment_failed
+INV-25927,C1439,Banerjee Petrov Engineers,Growth,2026-10-01,2026-10-31,2652.00,0,Not yet due,open
+INV-25928,C1454,Tan Accounting,Core,2026-10-01,2026-10-01,611.00,30,1-30 days,payment_failed
+INV-25929,C1459,Abara + Brandt Architects,Growth,2026-10-01,2026-10-31,5712.00,0,Not yet due,open
+INV-25932,C1169,Ambrose & Petrov LLP,Growth,2026-10-02,2026-11-01,21216.00,0,Not yet due,open
+INV-25933,C1170,Whitlock Design Partnership,Growth,2026-10-02,2026-11-01,31824.00,0,Not yet due,open
+INV-25935,C1350,Clearwater Consulting Group,Growth,2026-10-02,2026-11-01,2856.00,0,Not yet due,open
+INV-25937,C1223,Studio Zeller,Core,2026-10-03,2026-11-02,987.00,0,Not yet due,open
+INV-25941,C1127,Mbeki Strategy,Core,2026-10-04,2026-11-03,1128.00,0,Not yet due,open
+INV-25943,C1289,Upton Strategy,Growth,2026-10-04,2026-11-03,19584.00,0,Not yet due,open
+INV-25944,C1399,Ambrose Strategy,Core,2026-10-04,2026-11-03,2115.00,0,Not yet due,open
+INV-25945,C1409,Wexler Media,Growth,2026-10-04,2026-11-03,1224.00,0,Not yet due,open
+INV-25947,C1172,Jessop Strategy,Growth,2026-10-05,2026-11-04,21216.00,0,Not yet due,open
+INV-25948,C1195,Hartwell Engineering,Growth,2026-10-05,2026-11-04,4080.00,0,Not yet due,open
+INV-25950,C1505,Achebe + Pemberton Architects,Enterprise,2026-10-05,2026-11-04,67968.00,0,Not yet due,open
+INV-25951,C1505,Achebe + Pemberton Architects,Enterprise,2026-10-05,2026-11-04,8000.00,0,Not yet due,open
+INV-25952,C1135,Birch Petrov Engineers,Growth,2026-10-06,2026-11-05,3876.00,0,Not yet due,open
+INV-25953,C1247,Hartwell Legal,Growth,2026-10-06,2026-11-05,9384.00,0,Not yet due,open
+INV-25956,C1364,Stanhope Consulting,Growth,2026-10-06,2026-11-05,21216.00,0,Not yet due,open
+INV-25958,C1471,Tan & Brandt Technology,Core,2026-10-06,2026-11-05,2397.00,0,Not yet due,open
+INV-25959,C1023,Oakfield Partners,Growth,2026-10-07,2026-11-06,31008.00,0,Not yet due,open
+INV-25961,C1094,Clearwater Digital,Growth,2026-10-07,2026-11-06,2856.00,0,Not yet due,open
+INV-25964,C1460,Lindqvist Consulting,Growth,2026-10-07,2026-11-06,23664.00,0,Not yet due,open
+INV-25966,C1024,Lindqvist Design Partnership,Core,2026-10-08,2026-11-07,7332.00,0,Not yet due,open
+INV-25967,C1025,Ambrose Ashby Law,Growth,2026-10-08,2026-11-07,10608.00,0,Not yet due,open
+INV-25969,C1110,Bramwell Sinclair Chartered Accountants,Core,2026-10-08,2026-10-08,611.00,23,1-30 days,payment_failed
+INV-25970,C1199,Millbrook Architecture,Growth,2026-10-08,2026-11-07,5916.00,0,Not yet due,open
+INV-25971,C1233,Rosales Consulting,Growth,2026-10-08,2026-11-07,2448.00,0,Not yet due,open
+INV-25972,C1376,Reyes Strategy,Core,2026-10-08,2026-11-07,329.00,0,Not yet due,open
+INV-25973,C1426,Eastman Engineering,Growth,2026-10-08,2026-10-08,3264.00,23,1-30 days,payment_failed
+INV-25975,C1341,"Quill, Mott & Co",Growth,2026-10-09,2026-10-09,1632.00,22,1-30 days,payment_failed
+INV-25979,C1463,Redfern Architecture,Core,2026-10-10,2026-11-09,564.00,0,Not yet due,open
+INV-25981,C1473,Thackeray Consulting,Growth,2026-10-10,2026-11-09,2652.00,0,Not yet due,open
+INV-25982,C1173,Calloway Brandt Engineers,Growth,2026-10-11,2026-11-10,9792.00,0,Not yet due,open
+INV-25984,C1448,"Pemberton, Iyer & Co",Core,2026-10-11,2026-11-10,2397.00,0,Not yet due,open
+INV-25985,C1078,"Yates, Oyelaran & Co",Enterprise,2026-10-12,2026-11-11,19368.00,0,Not yet due,open
+INV-25989,C1292,Thornfield Digital,Growth,2026-10-12,2026-11-11,19584.00,0,Not yet due,open
+INV-25991,C1026,Greystone Technology Services,Growth,2026-10-13,2026-11-12,18768.00,0,Not yet due,open
+INV-25994,C1293,Ashby & Wexler LLP,Core,2026-10-13,2026-11-12,1692.00,0,Not yet due,open
+INV-25996,C1325,Hartwell Tan Engineers,Growth,2026-10-14,2026-11-13,4896.00,0,Not yet due,open
+INV-25999,C1139,Northgate Partners,Growth,2026-10-15,2026-11-14,4080.00,0,Not yet due,open
+INV-26000,C1346,Yardley & Duarte Advisory,Core,2026-10-15,2026-11-14,564.00,0,Not yet due,open
+INV-26001,C1483,Jessop Lindgren Law,Core,2026-10-15,2026-11-14,1410.00,0,Not yet due,open
+INV-26004,C1079,Bridgewater Digital,Growth,2026-10-16,2026-11-15,4284.00,0,Not yet due,open
+INV-26005,C1319,Hume Accounting,Core,2026-10-16,2026-10-16,282.00,15,1-30 days,payment_failed
+INV-26006,C1507,Hale & Ruiz Agency,Growth,2026-10-16,2026-11-15,13872.00,0,Not yet due,open
+INV-26007,C1507,Hale & Ruiz Agency,Growth,2026-10-16,2026-11-15,2500.00,0,Not yet due,open
+INV-26009,C1413,Reyes Consulting,Enterprise,2026-10-17,2026-11-16,51072.00,0,Not yet due,open
+INV-26014,C1174,Ashby & Castellano Agency,Growth,2026-10-18,2026-11-17,21216.00,0,Not yet due,open
+INV-26016,C1388,Lowell Design Partnership,Growth,2026-10-18,2026-11-17,3264.00,0,Not yet due,open
+INV-26017,C1414,Lindqvist Strategy,Growth,2026-10-18,2026-11-17,22848.00,0,Not yet due,open
+INV-26019,C1080,Birch Media,Enterprise,2026-10-19,2026-11-18,78528.00,0,Not yet due,open
+INV-26021,C1296,Mott Strategy,Enterprise,2026-10-19,2026-11-18,37344.00,0,Not yet due,open
+INV-26023,C1462,Mercer & Ellery CPAs,Growth,2026-10-19,2026-11-18,21216.00,0,Not yet due,open
+INV-26024,C1118,Petrov Design Partnership,Core,2026-10-20,2026-11-19,2115.00,0,Not yet due,open
+INV-26026,C1415,Moreau Strategy,Growth,2026-10-20,2026-11-19,12240.00,0,Not yet due,open
+INV-26029,C1407,Ambrose & Lowell Advisory,Core,2026-10-21,2026-11-20,658.00,0,Not yet due,open
+INV-26032,C1203,Moreau Legal,Growth,2026-10-23,2026-11-22,5916.00,0,Not yet due,open
+INV-26033,C1230,Sterling Legal,Growth,2026-10-23,2026-11-22,4488.00,0,Not yet due,open
+INV-26037,C1027,Voss Accounting,Growth,2026-10-25,2026-11-24,4080.00,0,Not yet due,open
+INV-26038,C1081,"Kowalczyk, Moreau & Co",Growth,2026-10-25,2026-11-24,44064.00,0,Not yet due,open
+INV-26046,C1484,Stanhope Pemberton Engineers,Growth,2026-10-25,2026-11-24,5916.00,0,Not yet due,open
+INV-26048,C1012,Iyer Whitlock Engineers,Core,2026-10-26,2026-11-25,799.00,0,Not yet due,open
+INV-26050,C1403,Clearwater Creative,Growth,2026-10-26,2026-11-25,5508.00,0,Not yet due,open
+INV-26053,C1179,Greystone Engineering Group,Enterprise,2026-10-27,2026-11-26,11712.00,0,Not yet due,open
+INV-26056,C1366,Kessler Consulting,Enterprise,2026-10-27,2026-11-26,15936.00,0,Not yet due,open
+INV-26057,C1390,Upton & Tavish Advisory,Growth,2026-10-27,2026-11-26,3468.00,0,Not yet due,open
+INV-26058,C1508,Yates & Prior CPAs,Growth,2026-10-27,2026-11-26,24480.00,0,Not yet due,open
+INV-26059,C1508,Yates & Prior CPAs,Growth,2026-10-27,2026-11-26,2500.00,0,Not yet due,open

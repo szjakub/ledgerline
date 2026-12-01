@@ -1,0 +1,419 @@
+opportunity_id,account_name,date,type,author,text
+OPP-40513,Ellery & Bramwell CPAs,2023-10-25,Call notes,Grace Mbeki,"Nico = Controller. joined by systems analyst.
+Pain: month end = 8+ business days. Project system exports hours to CSV, billing team cleans in Excel, uploads to current tool (homegrown + QBO). Error rate high, rework every month. CFO set target of 4-day close.
+Want API: push approved time + milestones from project system straight into Ledgerline. Analyst asked lots of API q's (rate limits, webhooks for invoice paid). We have both.
+Also want 1-hr support given close pressure.
+Enterprise, 34 seats.
+Decision: CFO, controller is champion. Budget exists, approved in Q planning.
+Timeline: pilot one practice group in 6 wks, full rollout after.
+Obj: platform fee seemed high to CFO (secondhand). Framed vs cost of 4 extra close days.
+Next: API docs + sandbox key to analyst, proposal incl. pilot scope."
+OPP-40513,Ellery & Bramwell CPAs,2023-10-27,Email,Grace Mbeki,"Hi Nico,
+
+Thanks for the detailed session. I've sent your analyst a sandbox API key and docs, including the webhook for invoice paid and our rate limits.
+
+Proposal for Enterprise at 34 seats will follow by end of week, scoped as a pilot with one group first and full rollout after. I'll also include a rough breakdown of where close time typically drops, in case it helps the conversation with your CFO.
+
+Grace"
+OPP-40513,Ellery & Bramwell CPAs,2023-11-01,Email,Nico at Ellery & Bramwell CPAs,"Our analyst had test time entries flowing into the sandbox within a day, which honestly did more to convince the CFO than anything else. He's okay with the platform fee if the pilot shows real close time savings. Please make sure the proposal states pilot success criteria.
+
+Nico"
+OPP-40513,Ellery & Bramwell CPAs,2023-11-02,Email,Grace Mbeki,"Will do. I'll suggest close days for the pilot group and number of invoices reworked as the two measures, and you can adjust. Proposal coming Friday.
+
+Grace"
+OPP-40595,Crane Consulting,2023-12-31,Call notes,Owen Castellano,"Disco w/ Tomas (VP Finance) and group controller.
+Context: acquired two firms in 18 mo, now 4 billing entities. Tallyfirm is per-entity, so 4 logins, 4 sets of reports, consolidation in Excel. Group controller spends ~3 days/month just stitching AR together.
+Needs: multi-entity w/ consolidated reporting, shared client records across entities (some clients buy from 2 entities), QBO for 2 entities + Xero for 2 (!). Confirmed we support mixed integrations per entity on Enterprise.
+42 seats now, more if another acquisition (likely, he hinted).
+Decision: VP Finance + CFO. Board not involved.
+Timeline: by fiscal year start, ~4 months.
+Obj: Tallyfirm contract has 5 months left, overlap cost. Discussed phased go-live, entity by entity.
+Next: proposal w/ phased plan, demo consolidated AR report w/ their sample data."
+OPP-40595,Crane Consulting,2024-01-03,Email,Owen Castellano,"Hi Tomas,
+
+Thanks to you and your group controller. Confirming what we discussed: each entity can have its own QuickBooks Online or Xero connection, and consolidated AR runs across all of them.
+
+If you can share a sample AR export from two entities, we'll build the consolidated report demo on your data. Proposal for Enterprise at 42 seats, with a phased entity-by-entity go-live, will follow after that.
+
+Owen"
+OPP-40595,Crane Consulting,2024-01-04,Email,Tomas at Crane Consulting,"Sending exports from our two largest entities via the secure link. Phasing makes sense given the Tallyfirm overlap. Our CFO will join the demo, so please keep it to 30 minutes and lead with the consolidated report.
+
+Tomas"
+OPP-40595,Crane Consulting,2024-01-07,Email,Owen Castellano,"Understood, consolidated report first, 30 minutes. I'll send the invite for Tuesday and the proposal goes out right after so the CFO has it while the demo is fresh.
+
+Owen"
+OPP-41003,Reyes Consulting,2024-09-29,Call notes,Owen Castellano,"Tech-heavy call. Clara (Dir. Finance Systems), 2 from IT security.
+On Practico. Problem: no SSO, IT has a mandate all finance apps behind Okta by year end. Practico roadmap says 'next year' for 3 yrs running.
+Also want API to push invoice status into their HubSpot.
+Enterprise, 45 seats.
+IT security q's: SAML, SCIM (we have SAML, SCIM via... check w/ eng), data residency, encryption at rest. Promised written answers.
+Procurement involved, MSA redlines expected. 60-90 day cycle realistically.
+Champion strong. Finance VP signs.
+Next: SCIM answer from eng, security docs, API docs link, sandbox w/ SSO."
+OPP-41003,Reyes Consulting,2024-10-02,Email,Owen Castellano,"Hi Clara,
+
+Following up on the security questions. Confirmed with engineering: SAML SSO with Okta is supported out of the box, and SCIM provisioning is supported for user create and deactivate. Written answers on encryption and data residency are attached, along with our API docs for the HubSpot piece.
+
+I'll set up a sandbox with SSO enabled for your IT team. Proposal for Enterprise follows once procurement confirms the format they need.
+
+Owen"
+OPP-41003,Reyes Consulting,2024-10-05,Email,Clara at Reyes Consulting,"Thanks, IT is happy with the answers. Procurement wants the proposal on our template and will send MSA redlines separately, probably a lot of them, sorry in advance. Realistic target is end of next month.
+
+Clara"
+OPP-41003,Reyes Consulting,2024-10-06,Email,Owen Castellano,"No problem, I'll fill in your template this week. Send the redlines whenever they're ready and I'll get our legal on them quickly. End of next month works for us.
+
+Owen"
+OPP-41003,Reyes Consulting,2024-10-11,Email,Clara at Reyes Consulting,"Redlines resolved, VP signed this morning. Our IT lead will reach out about SSO setup. Thanks for being patient with procurement.
+
+Clara"
+OPP-41208,Yates & Lindqvist Advisory,2025-02-15,Call notes,Grace Mbeki,"Call 2 (demo) w/ Anika (controller), CFO for first 20 min, someone from IT for SSO part. They run 3 legal entities, billing today is a mix of an old in-house tool + QBO per entity. Hard reqs: multi-entity, SSO through their identity provider, API so data team can pull invoices into their warehouse. All Enterprise only. 25 seats. CFO decides, procurement involved over a certain spend. CFO asked about total yr 1 cost twice, I gave rough range incl platform fee + impl, he went quiet. Objection: platform fee on top of per seat feels like paying twice. Also asked if read-only users can be free (no). Timeline: budget cycle closes next month. Next: formal proposal for Enterprise, ask Sales lead re multi-yr discount room. Price will be the fight."
+OPP-41208,Yates & Lindqvist Advisory,2025-02-18,Email,Grace Mbeki,"Hi Anika, thanks to you and your team for the time. Formal proposal for Enterprise at 25 seats will be with you Wednesday, covering multi-entity, SSO, API access and implementation. I'm also checking internally on options for a multi-year term, since your CFO raised first year cost. If it helps to break out what's in the platform fee, I can do that. Grace"
+OPP-41208,Yates & Lindqvist Advisory,2025-02-19,Email,Anika at Yates & Lindqvist Advisory,"Grace, we reviewed the proposal. The product fits, no question. But the first year number is well above what we have for this, and the platform fee is the sticking point for our CFO. Is there flexibility there, or a way to start with fewer seats and add later?"
+OPP-41208,Yates & Lindqvist Advisory,2025-02-23,Email,Grace Mbeki,"Hi Anika, understood. I can bring a revised proposal with a smaller starting seat count and a phased rollout by entity, which brings year one down. The platform fee itself is fixed for Enterprise because it covers SSO, API and the account manager, but I've asked about spreading implementation across the term. Revised version to follow by Friday."
+OPP-41208,Yates & Lindqvist Advisory,2025-02-25,Email,Anika at Yates & Lindqvist Advisory,"Thanks Grace, appreciate the effort. Even with the revised version we're not able to get it through this budget cycle. We're going to keep patching our current setup for another year and revisit. Sorry it didn't work out this time."
+OPP-41233,Underhill Birch Law,2025-03-07,Call notes,Grace Mbeki,"Call w/ Victor (CFO), IT director, head of billing.
+Why now: auditors flagged a finding last FY. Billing staff can create AND approve AND send invoices, no log of edits after approval. Must remediate before next audit (~7 mo).
+Current: homegrown Access db + Xero, 3 entities, intercompany done manually.
+Needs: approval rules w/ role separation, audit trail, multi-entity, SSO (they're on Azure AD). That's Enterprise.
+43 seats roughly, IT says maybe more later.
+Decision: CFO + audit committee sign-off. IT has veto on security. Want SOC 2 report + security questionnaire.
+Obj: implementation risk mid-year. Also platform fee — asked if negotiable, said I'd look at it in proposal.
+Competitors: looked at Tallyfirm, no multi-entity.
+Next: send SOC 2 under NDA, security q to our team, workshop on approval rule design w/ billing head. Proposal after workshop."
+OPP-41233,Underhill Birch Law,2025-03-09,Email,Grace Mbeki,"Hi Victor,
+
+Thanks to you and the team for the time. Sending the NDA now so we can share our SOC 2 report, and I've passed your security questionnaire to our team, expect it back within a week.
+
+I'd suggest the approval rules workshop before the proposal, so the proposal reflects how you actually want roles split. Could your head of billing do 90 minutes next Tuesday or Wednesday?
+
+Grace"
+OPP-41233,Underhill Birch Law,2025-03-10,Email,Victor at Underhill Birch Law,"NDA signed and returned. Wednesday morning works for the workshop. Please include someone who can speak to how the audit trail looks when exported, our auditors will ask for it in a specific format and I'd rather know now if it doesn't fit.
+
+Victor"
+OPP-41233,Underhill Birch Law,2025-03-16,Email,Grace Mbeki,"Good call. I'll bring one of our implementation leads who has handled audit exports for other customers. If you can share a redacted example of what your auditors asked for last year, we'll show the same thing out of Ledgerline in the session. Proposal for Enterprise will follow the workshop.
+
+Grace"
+OPP-41840,Orwell & Brandt Technology,2026-04-08,Call notes,Nick Ferraro,"Demo w/ Anders (finance dir) + controller. Liked portal, reminders, QBO sync. Core or Growth, leaning Growth. Big ask: card surcharging, they want to pass card processing fees on to clients who pay by card. Currently do it manually by adding a line on invoices. We don't support automatic surcharging. Controller said card fees are a big enough cost that without it they'd push clients to bank transfer only, which defeats the point. 20 seats. Decision = finance dir. Timeline: 6 wks. Next: check w/ product if surcharging is planned, proposal regardless."
+OPP-41840,Orwell & Brandt Technology,2026-04-09,Email,Nick Ferraro,"Hi Anders, thanks for the time today. I checked with product on card surcharging: it's not something we support and it isn't on the near-term roadmap. You could add a fee line manually, but I know you were hoping for automatic. Proposal for Growth at 20 seats will follow so you have the full picture. Nick"
+OPP-41840,Orwell & Brandt Technology,2026-04-14,Email,Anders at Orwell & Brandt Technology,"Thanks for checking, Nick. Without automatic surcharging the card payments don't work financially for us, and that was a big part of why we were looking. We're going to hold off. If it's ever added, let me know and we'll take another look."
+OPP-41840,Orwell & Brandt Technology,2026-04-19,Email,Nick Ferraro,"Understood, Anders, and thanks for the quick answer. I've logged your request with product so it's counted. I'll reach out if surcharging makes it onto the roadmap. Nick"
+OPP-41868,Holloway Consulting,2026-04-24,Call notes,Grace Mbeki,"Demo for Milan (dir. of finance ops) + CFO. Good engagement. Multi-entity (2 entities, maybe 3 next yr), SSO needed, API for BI team. Current: legacy billing module + Xero, lots of manual entity splits. CFO sponsor, wants this done before audit season. 47 seats, Enterprise. Objections: impl timeline (they want <6 wks), whether milestone billing handles their phase structure. Showed it, seemed fine. Next: proposal, impl plan from CS, technical call with IT on SSO. 2 wks later update: CFO announced he's leaving, Milan says all new systems frozen until replacement starts. Keeping warm."
+OPP-41868,Holloway Consulting,2026-04-28,Email,Grace Mbeki,"Hi Milan, attaching the proposal for Enterprise at 47 seats along with the draft implementation plan our CS team put together, which fits your six week window. Can we get the SSO call with your IT team on the calendar this week or next? Grace"
+OPP-41868,Holloway Consulting,2026-04-29,Email,Milan at Holloway Consulting,"Hi Grace, some news on our side. Our CFO is leaving at the end of the month and leadership has paused all new system purchases until the new CFO is in and has reviewed priorities. I don't know how long that will take. Sorry, I know this is frustrating."
+OPP-41868,Holloway Consulting,2026-05-04,Email,Grace Mbeki,"Thanks for letting me know, Milan, that's completely understandable. I'll hold the proposal and implementation plan as is. When the new CFO is settled, I'm happy to give them a short overview. I'll check in next quarter. Grace"
+OPP-41868,Holloway Consulting,2026-05-05,Email,Milan at Holloway Consulting,"Hi Grace, following up as promised. New CFO is in but wants to focus on the audit and some reporting changes first. Billing isn't on the list for this year. I'll reach out if that changes."
+OPP-41927,Lindqvist Media,2026-06-03,Call notes,Nick Ferraro,"Oscar (finance mgr). Audit flagged that card payments taken via a standalone terminal weren't reconciled to invoices, fees netted off with no record. Small $ but it's a finding and partners hate findings.
+Need: card payments tied to invoices, fees shown separately, sync to QBO properly.
+Core, 9 seats.
+She decides, partner sign off.
+Timeline: before next quarter end.
+No competitors. Next: proposal, show payout report."
+OPP-41927,Lindqvist Media,2026-06-06,Email,Nick Ferraro,"Hi Oscar,
+
+Thanks for the call. Attached is a sample payout report showing each card payment, the invoice it's applied to, and the processing fee as its own line, which then syncs to QuickBooks Online as a separate expense. That should give your auditors the trail they're after.
+
+Proposal for Core at 9 seats will follow tomorrow.
+
+Nick"
+OPP-41927,Lindqvist Media,2026-06-11,Email,Oscar at Lindqvist Media,"This is exactly what the auditor asked for. I'm forwarding the sample to them so they can confirm before we sign, should hear back this week. Proposal looks fine.
+
+Oscar"
+OPP-41927,Lindqvist Media,2026-06-14,Email,Nick Ferraro,"Sounds good. If the auditor has questions about the report I'm happy to join a call, or bring in someone from our payments team.
+
+Nick"
+OPP-41927,Lindqvist Media,2026-06-19,Email,Oscar at Lindqvist Media,"Auditor confirmed it addresses the finding. We're ready to sign, please send the order form to me and our partner.
+
+Oscar"
+OPP-41951,Stonegate Technology Services,2026-06-12,Call notes,Nick Ferraro,"Kofi finance lead. FeeLedger renewal came in with big uplift + forced move to their 'premium' tier for features they already had. annoyed. shopping around, us + Retainly.
+happy enough w/ FeeLedger function wise honestly. this is mostly price + principle.
+need: retainers, approval rules, Xero. Core 16 seats
+decides w/ 2 partners, partners want 'not worse than what we have'
+obj: switching hassle for little gain. pointed out client portal (FeeLedger's is clunky per her) + scheduled reports
+timeline: renewal in 8 wks
+next: proposal, side-by-side feature list vs FeeLedger (keep it factual)"
+OPP-41951,Stonegate Technology Services,2026-06-16,Email,Nick Ferraro,"Hi Kofi,
+
+Thanks for the candid conversation. Attached is a factual side-by-side of what you use in FeeLedger today and where it sits in Ledgerline, including the two or three places where we do things differently.
+
+Proposal for Core at 16 seats will follow tomorrow, with a migration timeline that fits inside your renewal window.
+
+Nick"
+OPP-41951,Stonegate Technology Services,2026-06-19,Email,Kofi at Stonegate Technology Services,"The side-by-side was helpful and I appreciated that it wasn't a hit piece. Partners want to know if we can keep our invoice numbering sequence going so clients don't get confused. If yes I think we're good.
+
+Kofi"
+OPP-41951,Stonegate Technology Services,2026-06-25,Email,Nick Ferraro,"Yes, you can set the starting invoice number at go-live, so the sequence just continues from your last FeeLedger invoice.
+
+Nick"
+OPP-41951,Stonegate Technology Services,2026-06-27,Email,Kofi at Stonegate Technology Services,"Great. We're going ahead. Please send the order form and I'll get both partners to sign this week.
+
+Kofi"
+OPP-41952,Crane Strategy,2026-06-15,Call notes,Nick Ferraro,"demo w/ James (head of finance) + 2 billers.
+growth: added a lot of people this yr, billing went from 1 person to 3. now nobody knows who checked what. 2 invoices went out twice last month. client complained.
+today: QBO invoicing direct, no approval step.
+showed approval rules by client/amount, duplicate warning. both billers liked dup warning a lot.
+Growth, 14 seats.
+James decides, has budget approved already for 'billing tool'.
+obj: impl fee - asked if waivable. said I'd check, not promising.
+timeline: 30 days.
+next: proposal, ask mgr re impl fee."
+OPP-41952,Crane Strategy,2026-06-17,Email,Nick Ferraro,"Hi James,
+
+Thanks for the demo, and thanks to your billers for the good questions. I asked about the implementation fee. I can't waive it, but the proposal will follow tomorrow with what I'm able to do on it, plus a 30 day onboarding plan so you can see exactly what it covers.
+
+Nick"
+OPP-41952,Crane Strategy,2026-06-18,Email,James at Crane Strategy,"Fair enough, I'd rather pay for proper setup than have us configure approvals wrong. Proposal looks good. Can we start onboarding before the contract start date? We have a big billing run at month end and I want the approval rules in place for it.
+
+James"
+OPP-41952,Crane Strategy,2026-06-22,Email,Nick Ferraro,"Yes, if we sign this week onboarding can kick off immediately. I'll ask the team to prioritize approval rules so they're live for your month end run.
+
+Nick"
+OPP-41988,Nair & Hale Agency,2026-06-30,Call notes,Nick Ferraro,"Leo, office manager + does books. invoices in Excel, emails PDFs, chases by phone. clients want to pay by card, they have no way to take it. 13 seats, Growth plenty. QBO. she decides w/ owner. asked about Stripe - we process cards ourselves, she doesn't care which. wants to start asap, no rush on our side. easy one. send proposal + signup link."
+OPP-41988,Nair & Hale Agency,2026-07-04,Email,Nick Ferraro,"Hi Leo,
+
+Nice speaking with you. As promised, proposal for Growth at 13 seats will follow shortly. Once signed, you'll get a setup link to connect QuickBooks Online and turn on card payments. Most people on Core are sending invoices within a few days.
+
+Nick"
+OPP-41988,Nair & Hale Agency,2026-07-10,Email,Leo at Nair & Hale Agency,"Owner said go ahead. Signed and sent back. I'm off Friday so I'll do the setup Monday morning, is there someone I can call if I get stuck?
+
+Leo"
+OPP-41988,Nair & Hale Agency,2026-07-15,Email,Nick Ferraro,"Yes, our support team is reachable by chat and email from inside the app, and I'll ask our onboarding specialist to check in with you Monday afternoon just in case.
+
+Nick"
+OPP-41989,Harbor Architecture,2026-06-28,Call notes,Nick Ferraro,"Demo w/ Omar (ops partner). Using a patchwork: QBO, separate time tool, Word invoices. Looking at us vs Tallyfirm. Their outside accountant recommended Tallyfirm and supports a bunch of clients on it, that's a big factor, the accountant does month-end for them. Tallyfirm does time + billing in one, we don't do time natively. We're better on portal and approvals, she agreed. 31 seats, Growth. Decision: Omar, but she'll defer to accountant on accounting side. Timeline: 4-6 wks. Next: proposal + offer a call with their accountant to show QBO sync. Uphill."
+OPP-41989,Harbor Architecture,2026-07-02,Email,Nick Ferraro,"Hi Omar, thanks for the demo today. Proposal for Growth at 31 seats is on its way. Since your accountant's view matters a lot here, I'd love 20 minutes with them to show how the QuickBooks sync works and what month-end looks like from their side. Would they be open to that? Nick"
+OPP-41989,Harbor Architecture,2026-07-05,Email,Omar at Harbor Architecture,"Hi Nick, I asked and our accountant didn't think a call was needed. They're comfortable with Tallyfirm and already support several clients on it, and having time and billing together tipped it. We're going with Tallyfirm. Thanks for your time, the demo was really helpful."
+OPP-41993,Novak Accounting,2026-07-07,Call notes,Nick Ferraro,"Demo w/ Zara, finance lead. Decision = Zara + COO, COO not on call. Current: spreadsheets + Xero. Main need is retainers, clients prepay monthly and they reconcile drawdowns by hand, lots of errors, clients disputing balances. Also evaluating Retainly and Billwright. Saw Retainly last week, she liked their retainer balance view, said it was 'really clean'. Showed our retainer + milestone flows on Growth, went well, she asked good qs about approval rules for write-offs and whether clients can see remaining balance in portal (yes). Concern: impl fee on Growth, she says Retainly charges none. Didn't push. Timeline: want live before new FY, ~8 wks. 17 seats, Growth. Next: proposal Thu, line up ref call w/ a retainer-heavy customer. Feel ok, Retainly is the threat."
+OPP-41993,Novak Accounting,2026-07-08,Email,Nick Ferraro,"Hi Zara, proposal for Growth at 17 seats is attached. It covers retainers with client-visible balances, milestone billing, and the write-off approval rules we talked about. I've also asked one of our customers who runs almost everything on retainers to do a 20 minute reference call with you. Let me know what times suit. Nick"
+OPP-41993,Novak Accounting,2026-07-12,Email,Zara at Novak Accounting,"Hi Nick, thanks for this and for setting up the reference. We've decided to go with Retainly. It came down to retainers being our main use case and their setup being simpler, plus no implementation fee. Your product was strong on milestones but we don't do much of that today. Appreciate all the time."
+OPP-41993,Novak Accounting,2026-07-17,Email,Nick Ferraro,"Thanks for letting me know, Zara, and for being straight about why. Totally fair. If milestone work grows or you need approvals and scheduled reporting down the line, I'd be happy to talk again. Good luck with the rollout before year end. Nick"
+OPP-41999,Hale & Ruiz Agency,2026-07-15,Call notes,Leila Haddad,"Anders = new managing partner, started 4 months ago. Found 3 teams billing 3 different ways (one on FeeLedger, one on spreadsheets, one straight in QBO). Wants one system, one set of reports, by start of next fiscal year. Very decisive, this is his call.
+- 17 seats, Growth
+- needs scheduled reports to partners weekly (WIP, AR aging)
+- milestone billing for the project team
+- FeeLedger team will resist, they like it. he knows. asked us to do a session w/ that team specifically
+- no formal RFP
+next: proposal, session w/ FeeLedger team lead"
+OPP-41999,Hale & Ruiz Agency,2026-07-16,Email,Leila Haddad,"Hi Anders,
+
+Thanks for the clear brief. Happy to run a session with the team currently on FeeLedger, I'd rather hear their concerns directly than guess. If you can connect me with their lead I'll set it up.
+
+Proposal for Growth at 17 seats will follow this week, including scheduled weekly WIP and AR aging reports to partners.
+
+Leila"
+OPP-41999,Hale & Ruiz Agency,2026-07-19,Email,Anders at Hale & Ruiz Agency,"Copying the team lead here. She'll be straight with you. Proposal received and looks right. I'd like to sign once she's had her session, mostly so she feels heard, but the decision is made.
+
+Anders"
+OPP-41999,Hale & Ruiz Agency,2026-07-21,Email,Leila Haddad,"Session done this morning. Main concerns were losing their saved invoice templates and the bulk edit they use. Templates we can rebuild in onboarding, and bulk edit exists, it's just in a different place. She seemed reassured. Order form is ready whenever you are.
+
+Leila"
+OPP-41999,Hale & Ruiz Agency,2026-07-24,Email,Anders at Hale & Ruiz Agency,"She told me the same. Send it over, I'll sign today.
+
+Anders"
+OPP-42017,Hale & Castellano Advisory,2026-07-24,Call notes,Grace Mbeki,"Demo #2 w/ Marcus (sr mgr, finance systems) + 2 from billing team. Strong fit: multi-entity, SSO, approval chains, scheduled reports to partners. Current tool being sunset by its vendor, so there's a real deadline (end of next year). 61 seats, Enterprise. Decision: finance systems steering group, Marcus runs eval, sponsor is COO. Security questionnaire coming from IT, ~200 qs. Other vendors: probably FeeLedger, she wouldn't confirm. Timeline: selection in ~10 wks. Next: proposal, complete security questionnaire, schedule sponsor call. Good meeting, she was asking implementation questions which is a good sign."
+OPP-42017,Hale & Castellano Advisory,2026-07-30,Email,Grace Mbeki,"Hi Marcus, thanks to you and the team for a detailed session. Proposal for Enterprise at 61 seats is attached, plus a draft implementation timeline. Please send over the security questionnaire when IT has it ready and we'll turn it around within a week. Would also like to get 30 minutes with your COO. Grace"
+OPP-42017,Hale & Castellano Advisory,2026-08-05,Email,Marcus at Hale & Castellano Advisory,"Thanks Grace, questionnaire attached. Sponsor call might take a bit to set up, the COO's calendar is tough. I'll come back with times."
+OPP-42017,Hale & Castellano Advisory,2026-08-06,Email,Grace Mbeki,"Hi Marcus, completed security questionnaire is attached, with our SSO and data retention docs. I haven't seen times for the COO call yet, so I've suggested a few slots below. Also happy to answer anything from the steering group by email. Let me know where things stand. Grace"
+OPP-42029,Studio Lindgren,2026-07-27,Call notes,Leila Haddad,"Demo w/ Odette (accounting lead). Short call, she came prepared w/ a list. Most items fine: portal yes, card+ACH yes, reminders yes, approvals yes on Growth. Blocker: their general ledger is a desktop accounting package, not QBO or Xero. Asked about integration, we only do QBO + Xero. Said CSV export exists but she wants a live sync, they tried CSV with a previous tool and it broke constantly. No plans to switch accounting systems, partners won't touch it. 18 seats, Core. Decision = Odette + managing partner. Next: confirm with product whether any other accounting integrations are planned, send export file spec anyway."
+OPP-42029,Studio Lindgren,2026-07-29,Email,Leila Haddad,"Hi Odette, thanks for the clear list today. I checked with product: QuickBooks Online and Xero are the only accounting integrations we support and nothing else is scheduled for this year. I've attached our export file spec in case a scheduled CSV import on your side could work. Let me know what you think. Leila"
+OPP-42029,Studio Lindgren,2026-08-02,Email,Odette at Studio Lindgren,"Thanks Leila. I appreciate the honesty. Without a live sync to our ledger it's not going to work for us, we've been burned by CSV workflows before. Everything else looked good. If you add more integrations, please keep us in mind."
+OPP-42035,Brandt Strategy,2026-08-05,Call notes,Nick Ferraro,"short call. Nadia, practice mgr. Xero + manual invoices from timesheet exports. month end 'ruins her week every month'. 18 seats. Core. Approval rules for partner review before sending are a must - right now they print invoices and partners mark them up with pen. decision her + one partner. wants to go before end of quarter. no competitor in play. obj: none real, asked about Xero tracking categories - yes we map them. next: proposal + 20 min w/ partner."
+OPP-42035,Brandt Strategy,2026-08-10,Email,Nick Ferraro,"Hi Nadia,
+
+Thanks for the call. Confirming Xero tracking categories map across on sync, so your reports in Xero won't change.
+
+Proposal for Core at 18 seats will follow later today. Could you suggest a 20 minute slot for me to walk your partner through the approval flow? I think seeing it replace the pen markups will do most of the work.
+
+Nick"
+OPP-42035,Brandt Strategy,2026-08-14,Email,Nadia at Brandt Strategy,"Ha, yes. He's free Monday at 9:30. Fair warning, he likes the pen. But he also hates chasing them around the office so I think we'll get there.
+
+Nadia"
+OPP-42037,Whitlock Accounting,2026-08-02,Call notes,Nick Ferraro,"Disco call, Freya (practice mgr). Small team on the billing side but wants all staff to have access for approvals. Uses Xero invoicing, wants approval rules before invoices go out, plus portal. Approvals = Growth. Kept asking if we have a flat monthly fee instead of per seat. We don't. Previous tool was flat fee, felt per seat punishes them for adding people. 11 seats, Core. Decision = Freya + owner. Timeline: next month. Also asked about impl fee, wants it waived. Next: proposal, check with manager re impl fee."
+OPP-42037,Whitlock Accounting,2026-08-04,Email,Nick Ferraro,"Hi Freya, thanks for the call. I've checked on the implementation fee and we can't waive it on Growth, but it does cover setting up your approval rules and portal with you. Proposal for Core at 11 seats will follow by Friday. Happy to walk through it with you and your owner. Nick"
+OPP-42037,Whitlock Accounting,2026-08-06,Email,Freya at Whitlock Accounting,Thanks Nick. I shared the proposal with the owner. The per seat pricing is the issue. Most of our people would only approve a few invoices a month and paying full price for them doesn't make sense to us. Is there a cheaper approver-only seat?
+OPP-42037,Whitlock Accounting,2026-08-09,Email,Nick Ferraro,"Hi Freya, we don't have an approver-only seat today, every user is a full seat. One option is to route approvals to a smaller group of leads, which would cut the seat count. I can send a revised proposal on that basis if it's worth looking at. Nick"
+OPP-42037,Whitlock Accounting,2026-08-11,Email,Freya at Whitlock Accounting,We talked about it but the owner wants everyone able to approve their own clients. At that seat count it's over budget. We'll stay on Xero for now. Thanks for working with us on it.
+OPP-42040,Lindgren & Delacroix CPAs,2026-08-07,Call notes,Nick Ferraro,"Lucas finance director. year-end audit found ~$ unapplied payments sitting in suspense, some >6 months, couldn't tie to invoices. auditor wrote a mgmt letter point. embarrassing for her w/ partners.
+today: clients pay by bank transfer w/ random references, matched by hand in QBO
+wants payment matching + portal so clients pay against a specific invoice. Growth 14 seats
+timeline: fix before half-year review
+obj: will clients actually use a portal? showed pay-by-link in invoice email, no login needed. that helped
+next: proposal, send matching rules doc"
+OPP-42040,Lindgren & Delacroix CPAs,2026-08-10,Email,Nick Ferraro,"Hi Lucas,
+
+Thanks for being open about the audit point, that helps me get this right. Attached is the short doc on how payment matching works, including what happens when a client pays with no reference at all.
+
+Proposal for Growth at 14 seats will follow tomorrow.
+
+Nick"
+OPP-42040,Lindgren & Delacroix CPAs,2026-08-15,Email,Lucas at Lindgren & Delacroix CPAs,"Read the doc. The unmatched payments queue is what we need, I want one place to see anything that hasn't landed against an invoice. Proposal is fine, I'll send it to our managing partner today. Is there any way to bring in our current unapplied balance at go-live so we start clean?
+
+Lucas"
+OPP-42040,Lindgren & Delacroix CPAs,2026-08-20,Email,Nick Ferraro,"Yes, onboarding can import open payments as credits on the client account so they show up in that same queue on day one. I'll make a note in the implementation plan.
+
+Nick"
+OPP-42061,Bramwell Media,2026-08-18,Call notes,Leila Haddad,"Disco w/ Ethan, finance mgr. Inbound from a webinar. Current: Xero + emailing PDFs, clients pay by bank transfer, lots of unapplied payments she has to match by hand. Wants payment collection + auto reconciliation to Xero. Also mentioned client portal for document history. Asked about security/data handling, wants our security doc before going further. Decision: her + CFO (part time, external). Timeline: next couple months. 33 seats, Growth. Next: she'll email for the security doc, I send proposal after."
+OPP-42061,Bramwell Media,2026-08-23,Email,Ethan at Bramwell Media,"Hi Leila, thanks for the call. Could you send over your security overview and anything on how payment data is handled? Our external CFO will want to see that before we go further. Thanks, Ethan"
+OPP-42061,Bramwell Media,2026-08-28,Email,Leila Haddad,"Hi Ethan, attached is our security overview and a short note on payment data handling. Card details never touch our servers directly. Proposal for Growth at 33 seats is attached too so your CFO has the full picture. Happy to join a call with them. Leila"
+OPP-42061,Bramwell Media,2026-08-30,Email,Ethan at Bramwell Media,"Thanks, forwarded to our CFO. She's only in a couple of days a week so it may take a little while. I'll be in touch."
+OPP-42061,Bramwell Media,2026-09-04,Email,Leila Haddad,"Hi Ethan, checking in to see whether your CFO had a chance to look at the security overview and proposal. If there are questions I can answer by email, send them my way. Otherwise I'll try you again in a couple of weeks. Leila"
+OPP-42065,Rosales Engineering,2026-08-19,Call notes,Nick Ferraro,"demo. Chloe + finance mgr
+on Retainly 3 yrs. main pain: can't split a retainer across multiple matters/projects, they hack it w/ dummy clients. also Retainly Xero sync breaks every few months and nobody there fixes it fast
+showed retainer allocation across projects - this landed, finance mgr said 'that's literally the thing'
+20 seats Growth
+Retainly renewal in ~10 wks, need decision in 6
+obj: dont want to retrain whole team. showed portal from client side, said clients will barely notice
+decider = Chloe, needs finance mgr bought in (she is)
+next: proposal, ref call w/ another ex-Retainly cust"
+OPP-42065,Rosales Engineering,2026-08-23,Email,Nick Ferraro,"Hi Chloe,
+
+Thanks for the demo time. Glad the retainer split across projects hit the mark, that's a common reason people move from Retainly.
+
+I'm lining up a reference call with a customer who switched last year, and the proposal for Growth at 20 seats will follow in the next couple days. I'll include a training plan that keeps your team's time to a minimum.
+
+Nick"
+OPP-42065,Rosales Engineering,2026-08-26,Email,Chloe at Rosales Engineering,"The reference call was useful, thank you for setting it up. They were honest about the bumps which I appreciated. One thing: we have to give Retainly 30 days notice so we need to sign with you by the 15th. Can you make that work on your end?
+
+Chloe"
+OPP-42065,Rosales Engineering,2026-09-01,Email,Nick Ferraro,"Yes, the 15th is fine. I'll have the order form ready by the 10th so you have time for review. If anything holds it up legally on your side just tell me early and we'll sort it.
+
+Nick"
+OPP-42071,Achebe + Pemberton Architects,2026-08-26,Call notes,Nick Ferraro,"Yasmin - COO. Hiring fast, doubled client count this yr. Billing = Google Sheets + invoice template in Word + QBO. 1 person does it all and is drowning.
+want Enterprise, 53 seats. retainers are the big one, ~40% of clients on monthly retainers now and they track drawdown in a sheet.
+she decides, CEO rubber stamps under a threshold (we're under it she thinks).
+no obj really, asked about adding seats midyear - yes prorated.
+wants to start next month.
+next: proposal today, trial sandbox."
+OPP-42071,Achebe + Pemberton Architects,2026-09-01,Email,Nick Ferraro,"Hi Yasmin,
+
+Great to meet you. Your sandbox login is on its way in a separate email, I loaded a couple of sample retainers so you can see drawdown working without setting anything up.
+
+Proposal for Enterprise at 53 seats will follow this afternoon. And to confirm what I said on the call, adding seats mid-contract is prorated, no new paperwork beyond an order form.
+
+Nick"
+OPP-42071,Achebe + Pemberton Architects,2026-09-05,Email,Yasmin at Achebe + Pemberton Architects,"Got the sandbox, played with it for 20 minutes and our billing lead already wants it. Proposal looks fine. Who do I send the signed copy to and when can we actually start? We have three new retainer clients starting on the 1st and I'd love them to be in Ledgerline from day one.
+
+Yasmin"
+OPP-42074,Ellery & Lowell LLP,2026-08-29,Call notes,Owen Castellano,"Demo for Caleb (group financial controller) + 2 entity finance managers. 4 entities, all on Xero, separate orgs. Today each entity bills separately using Billwright, and consolidated AR reporting is manual every month, takes the controller most of a week. Multi-entity + consolidated reporting = the main reason. Also want client portal that shows a client all invoices across entities (some clients buy from 2+ entities). Showed this, went well. Need SSO. Enterprise, 57 seats. Decision: CFO. Controller says CFO is supportive but cost-focused, wants proposal + clear business case. Timeline: target new fiscal yr, ~4 months. Concern: implementation across 4 Xero orgs, how long. Next: proposal + impl plan per entity, business case template w/ their time savings."
+OPP-42074,Ellery & Lowell LLP,2026-08-31,Email,Owen Castellano,"Hi Caleb, thanks to you and the entity finance managers today. I'll send the proposal for Enterprise at 57 seats along with an implementation plan that phases the four Xero organizations, so you can see when each one goes live. I'll also include a business case template you can fill in with your own numbers on the monthly consolidation effort. Expect it all by the end of next week. Owen"
+OPP-42074,Ellery & Lowell LLP,2026-09-05,Email,Caleb at Ellery & Lowell LLP,Good. The CFO wants it before the 18th so she can look at it alongside budget. Can the implementation plan show what happens if we only do two entities first?
+OPP-42074,Ellery & Lowell LLP,2026-09-07,Email,Owen Castellano,"Yes, I'll include a two-entity first phase as an option with the timeline for each. You'll have everything before the 18th. Owen"
+OPP-42074,Ellery & Lowell LLP,2026-09-12,Email,Caleb at Ellery & Lowell LLP,"Thanks, that option will matter. I'll send it to the CFO as soon as it arrives and come back with questions."
+OPP-42076,Mercer Media,2026-09-01,Call notes,Leila Haddad,"Disco + quick demo w/ Ethan (owner). QBO invoicing now. Has clients on monthly retainers, needs retainers which means Growth not Core. Explained the tier difference. He did the per-seat math on the call and wasn't happy, wants everyone on it incl. admin staff who'd only view reports. 16 seats. Also pushed back on Growth impl fee, said 'we can set it up ourselves'. Asked if retainers could be added to Core as add-on (no). Decision = him alone. Timeline: soon, wants it before next client onboarding. Next: proposal for Growth, ask if fewer seats could work by keeping viewers off. Price sensitive, might go Core + keep retainers in spreadsheet?"
+OPP-42076,Mercer Media,2026-09-04,Email,Leila Haddad,"Hi Ethan, thanks for the time today. Proposal for Growth at 16 seats will follow tomorrow. One thought: if some of your team only need to see reports, we could look at whether scheduled reports emailed to them would cover it, which would let you license fewer seats. Happy to talk through that. Leila"
+OPP-42076,Mercer Media,2026-09-05,Email,Ethan at Mercer Media,"Got it. Even trimming seats, it's more than I want to spend on billing software, especially with the setup fee. Core doesn't have retainers so that doesn't help me. Is there anything you can do on the number?"
+OPP-42076,Mercer Media,2026-09-11,Email,Leila Haddad,"Hi Ethan, I've checked and I can't move retainers into Core, and there's limited room on Growth pricing for a one year term. I can send a revised proposal with a reduced seat count and a two year option if that's of interest. Let me know and I'll get it over today. Leila"
+OPP-42076,Mercer Media,2026-09-13,Email,Ethan at Mercer Media,Thanks Leila but I'll pass. It's just too much for what we need right now. I'm going to stick with QuickBooks and keep tracking retainers myself. Appreciate you looking into it.
+OPP-42077,Devlin & Garrick Agency,2026-09-02,Call notes,Owen Castellano,"Final demo w/ eval group: Rhys (VP finance), head of ops, 2 project leads, IT. They want billing + project mgmt in one place. Shortlist: us, Practico. Practico bundles project tracking, resourcing and billing, they've seen it twice. We're stronger on payments, portal, approval rules, multi-entity, QBO integration depth. Weak spot: we don't do project scheduling or resource planning, would need to stay in their current PM tool. Head of ops clearly prefers one platform. Rhys leaning us for finance controls but not sole decider. 37 seats on Enterprise. SSO required. Decision by committee, end of quarter. Objections: 'another system', integration with PM tool (we don't have one natively, would be API). Next: proposal, security docs to IT, offer ref customer on Enterprise who kept separate PM tool. Practico is the favorite tbh."
+OPP-42077,Devlin & Garrick Agency,2026-09-04,Email,Owen Castellano,"Hi Rhys, thanks for bringing the whole group together. Following up with the proposal for Enterprise at 37 seats, our security documentation for your IT lead, and an offer to connect you with an Enterprise customer who runs billing in Ledgerline alongside a separate project tool. Let me know if the committee has questions before your decision. Owen"
+OPP-42077,Devlin & Garrick Agency,2026-09-08,Email,Rhys at Devlin & Garrick Agency,"Owen, thank you. The committee met and chose Practico. The deciding factor was having projects and billing in one system, which ops pushed hard for. Finance preferred your controls and payment options, for what it's worth. Thanks for a well run process."
+OPP-42077,Devlin & Garrick Agency,2026-09-13,Email,Owen Castellano,"Thanks Rhys, I appreciate you telling me and sharing the reasoning. If the billing side ever falls short on controls or payments, I'd be glad to pick this back up. Best of luck with the rollout. Owen"
+OPP-42079,Farrow & Glover Agency,2026-09-03,Call notes,Leila Haddad,"Demo w/ Kofi (director of ops) + their billing coordinator. Today: standalone time tracking tool + Xero, export to CSV every two weeks, rebuild invoices. Hates the export step. Assumed we did time tracking natively. We don't, I explained we bill off imported time / line items and have the Xero integration. Visible disappointment. They want one tool for time entry + invoicing so staff log hours where invoices get built. Liked approval rules + milestone billing a lot. Decision = Kofi + managing director. 14 seats, would be Core. Timeline: want off current tool before renewal in ~3 months. Next: ask product whether time tracking is on roadmap, send answer + proposal anyway. Honestly low odds unless roadmap says yes."
+OPP-42079,Farrow & Glover Agency,2026-09-08,Email,Leila Haddad,"Hi Kofi, thanks for the demo today. I checked with our product team on native time tracking: it isn't on the roadmap for this year. Today customers bring time in by import and bill from there. I know that's not what you hoped. I'll still send a proposal for Core at 14 seats in case the rest is compelling. Leila"
+OPP-42079,Farrow & Glover Agency,2026-09-14,Email,Kofi at Farrow & Glover Agency,"Thanks for checking, Leila, and for being upfront. Unfortunately that's a dealbreaker for us. The whole point was getting rid of the export step, and our team won't adopt two tools. If time tracking ever ships, please let me know."
+OPP-42083,Calloway & Voss Advisory,2026-09-07,Call notes,Leila Haddad,"disco w/ Priya (controller) + her AP/AR person. month-end = 6-7 days, all invoices built in Excel then rekeyed into QBO. Said Oct close took 9 days bc someone overwrote the master rate sheet. Visibly fed up.
+- ~12 users who'd touch billing
+- want retainers + milestone billing -> Core
+- payments: checks + ACH, no card today. clients asking for card
+- decision: Priya recommends, managing partner signs. MP 'trusts her on this'
+- timeline: wants live before Q1 close. tight but doable
+- obj: worried about QBO sync dupes (got burned by an add-on before). showed sync log + mapping screen, seemed ok
+- obj 2: impl fee. explained what's in it, she didn't push hard
+NEXT: send proposal + sample sync log export, book 30 min w/ MP thurs"
+OPP-42083,Calloway & Voss Advisory,2026-09-13,Email,Leila Haddad,"Hi Priya,
+
+Thanks for the time today, and for walking me through the October close. That rate sheet story is going on my wall.
+
+Attached is the sample QBO sync log we looked at. Proposal for Core at 12 seats will follow by tomorrow, including implementation. Can we hold Thursday at 2 for the call with your managing partner?
+
+Leila"
+OPP-42083,Calloway & Voss Advisory,2026-09-17,Email,Priya at Calloway & Voss Advisory,"Thursday at 2 works. He'll want to know how long implementation actually takes, not the brochure version, so please be ready for that. Also can you confirm we can turn on card payments for only some clients? A few of our bigger ones will want to stay on ACH.
+
+Priya"
+OPP-42083,Calloway & Voss Advisory,2026-09-22,Email,Leila Haddad,"Yes, payment methods can be set per client, so you can leave the big ones on ACH only. On timing, honest answer is 4-6 weeks for most teams your setup, and the slow part is usually cleaning up rate tables, not our side. I'll bring a real timeline to Thursday.
+
+Leila"
+OPP-42084,Yates & Prior CPAs,2026-08-31,Call notes,Nick Ferraro,"Kofi ops mgr. partners voted at retreat to get off Billwright by end of year. not her choice but she owns it. Billwright issues: invoices going out w/ wrong rates after rate changes, support slow (5+ day tickets). 30 seats, Growth. Need data migration of open invoices + client list. Decision already made to switch, they're picking between us and Practico. She liked our portal better. Next: proposal + migration plan. Check w/ CS re Billwright export format."
+OPP-42084,Yates & Prior CPAs,2026-09-04,Email,Nick Ferraro,"Hi Kofi,
+
+Good talking today. I checked with our onboarding team and we've migrated from Billwright a fair number of times. Their CSV export covers clients, rates and open invoices, and we have a mapping template ready for it.
+
+I'll send a proposal for Growth with 30 seats and a one-page migration plan by Friday. Let me know if the partners want anything specific in it.
+
+Nick"
+OPP-42084,Yates & Prior CPAs,2026-09-06,Email,Kofi at Yates & Prior CPAs,"Thanks. The partners mostly care that we're off Billwright by Dec 31 and that rates come across correctly, that's what burned us. If the migration plan can say how you check rates after import that would help a lot. Practico is sending theirs Monday so timing is good.
+
+Kofi"
+OPP-42084,Yates & Prior CPAs,2026-09-11,Email,Nick Ferraro,"Will do. We run a reconciliation report after import comparing every client's rates to the source file, and your team signs off on it before go-live. I'll put a sample of that report in the plan so the partners can see what it looks like.
+
+Nick"
+OPP-42084,Yates & Prior CPAs,2026-09-15,Email,Kofi at Yates & Prior CPAs,"Partners approved this morning. Please send the paperwork over to me and copy our finance partner. Let's aim to kick off the first week of next month.
+
+Kofi"
+OPP-42085,Achebe & Sinclair LLP,2026-09-06,Call notes,Grace Mbeki,"Tech deep-dive w/ Hannah (head of finance ops) + their RevOps person + an engineer. Use HubSpot for CRM, want deal close in HubSpot to create client + billing schedule in our system automatically. Today it's manual re-entry by finance, error-prone. Showed API docs + webhooks, engineer happy w/ API, asked about rate limits and sandbox. Need sandbox for build. Need SSO too. Enterprise, 60 seats. QBO on accounting side. Current billing: FeeLedger, contract ends in ~5 months, not in a rush but want build done before then. Decision: Hannah + VP Finance, IT signs off on SSO + security. Objection: platform fee + impl fee together, VP Finance will want justification. Next: sandbox access for engineer, send rate limit docs, proposal in 2 wks once integration scope is clearer."
+OPP-42085,Achebe & Sinclair LLP,2026-09-09,Email,Grace Mbeki,"Hi Hannah, thanks to you and the team for the session. I've requested sandbox access for your engineer, they should get credentials within a day. Rate limit and webhook docs attached. Once your team has scoped the HubSpot integration a bit more, I'll put the Enterprise proposal together and include how implementation support covers the integration work, since I know that will come up with your VP Finance. Grace"
+OPP-42085,Achebe & Sinclair LLP,2026-09-13,Email,Hannah at Achebe & Sinclair LLP,Thanks. Engineer got the sandbox email. He'll spend next week on a proof of concept. I'll come back once he has a view on effort. If it's straightforward we'll want the proposal fairly quickly after.
+OPP-42085,Achebe & Sinclair LLP,2026-09-14,Email,Grace Mbeki,"Sounds good. If he hits anything in the sandbox, he can email our solutions engineer directly, I've copied her here. Talk soon, Grace"
+OPP-42085,Achebe & Sinclair LLP,2026-09-16,Email,Hannah at Achebe & Sinclair LLP,"Quick update, POC went well, he got deal close creating a client in about two days. Go ahead with the proposal, please send by end of next week."
+OPP-42102,Mercer & Eastman Advisory,2026-09-18,Call notes,Leila Haddad,"Demo, 45 min. Joel + other founding partner. Two of them, they disagree. Joel wants to modernize billing, other partner thinks current setup (Xero invoicing + bank transfer only) is fine. Real issue is milestone billing done by hand in spreadsheets, invoices late at project stages. Showed milestone billing on Growth, Joel loved it, other partner asked 'what does this cost us per year' and 'how long to set up'. Said proposal to follow, impl approx 2-3 wks. 25 seats, Growth. No competitors. Timeline none. Next: proposal + ROI-ish summary of late invoices. They need to agree with each other first."
+OPP-42102,Mercer & Eastman Advisory,2026-09-24,Email,Leila Haddad,"Hi Joel, thanks to you both for the time. Proposal for Growth at 25 seats is attached, along with a short note on how milestone billing would replace the spreadsheet step and roughly how long setup takes. If a second call with just your partner would help answer the cost and time questions, I'm happy to do that. Leila"
+OPP-42102,Mercer & Eastman Advisory,2026-09-27,Email,Joel at Mercer & Eastman Advisory,"Hi Leila, thanks. We've gone back and forth on this and we're not aligned yet. I think it's worth it, my partner wants to wait and see how the next few months go. Can we park it for now? I'll come back to you."
+OPP-42102,Mercer & Eastman Advisory,2026-10-02,Email,Leila Haddad,"Of course, Joel. I'll leave it with you and won't keep chasing. If it's useful, I can send a one page summary you can share internally when the time is right. Feel free to reach out anytime. Leila"
+OPP-42116,Abara & Whitlock Agency,2026-09-27,Call notes,Owen Castellano,"Third mtg. Theo = AR manager, champion. Finance team (controller + FP&A lead) on this time. They're on Tallyfirm today + a home-built approval process in Slack. Collections slow, DSO a known problem, board asking. Want card + bank transfer in portal, automated reminders, approval rules replacing the Slack thing. Multi-entity: two entities, so Enterprise. 23 seats. Controller asked a lot about QBO vs Xero, they're on QBO, one entity may move to Xero later, confirmed we can run one of each. Decision: finance team recommends, CFO approves, procurement handles contract and wants our paper reviewed by their counsel. Proposal sent last week, they have it. Now waiting on internal finance review, controller said 2-3 wks. Risk: Tallyfirm offering discount to stay, Theo told me directly. Next: check-in after their review, offer ROI walkthrough on DSO."
+OPP-42116,Abara & Whitlock Agency,2026-09-28,Email,Owen Castellano,"Hi Theo, checking in on the proposal for Enterprise. I know the finance team is reviewing over the next couple of weeks. If it would help, I can put together a short walkthrough of how other customers have used reminders and portal payments to bring down days to collect, using your own aged AR shape rather than generic numbers. Also happy to send our MSA early so procurement can get started on the legal side. Owen"
+OPP-42116,Abara & Whitlock Agency,2026-10-04,Email,Theo at Abara & Whitlock Agency,"Sending the MSA now would be smart, procurement is slow. The walkthrough would help with the CFO. I can share an anonymized aged AR summary. Fair warning, Tallyfirm came back with a renewal offer this week, so the controller is going to compare. I'd still like to move, but I need ammunition."
+OPP-42116,Abara & Whitlock Agency,2026-10-09,Email,Owen Castellano,"Thanks for the heads up, appreciated. MSA attached. Send the AR summary when you can and I'll build the walkthrough around it. If there are specific gaps the controller is weighing against Tallyfirm, tell me and I'll address them directly. Owen"
+OPP-42118,Castell Consulting,2026-09-24,Call notes,Nick Ferraro,"Disco. Noah = office mgr, came in via website demo request. Using QBO invoicing directly + paper checks, wants card + bank transfer, clients keep asking to pay online. Partners decide, she says 2 of them. No other vendors yet. Wants portal, reminders, maybe retainers later. Talked Core, 11 seats. Timeline vague, 'sometime this year'. Asked if we can import client list from QBO (yes). Seemed keen, partners unknown. Next: recap email, proposal, she'll take to partners mtg next Tue. Didn't get partner names, should have."
+OPP-42118,Castell Consulting,2026-09-26,Email,Nick Ferraro,"Hi Noah, great talking today. As discussed, Ledgerline would let your clients pay by card or bank transfer from the invoice, and we can pull your client list straight in from QuickBooks. Proposal for Core at 11 seats is attached for your partners meeting Tuesday. Happy to join for 10 minutes if useful. Nick"
+OPP-42118,Castell Consulting,2026-09-27,Email,Noah at Castell Consulting,Thanks Nick! I'll put it in front of the partners on Tuesday and let you know what they think. Probably no need for you to join this time but I'll let you know if they have questions.
+OPP-42118,Castell Consulting,2026-09-30,Email,Nick Ferraro,"Hi Noah, hope the partners meeting went well. Wanted to see if any questions came up on the proposal or the online payment piece. Glad to set up a short call with whoever is deciding. I'll try you by phone later this week too. Nick"
+OPP-42121,Moreau Quill Law,2026-09-25,Call notes,Leila Haddad,"Disco w/ Anika (ops mgr), managing partner joined last 10 min. Today: invoices built in Word templates, emailed from Outlook, tracked in a shared spreadsheet, QBO for the books. Anika says roughly a third of invoices go out late. AR follow-up = Anika chasing by hand every Friday. Pain is real but partner kept saying 'it works ok for us'. Decision = partner, Anika does legwork. No budget set aside, would come out of ops. Timeline 'this quarter maybe'. Most interested in portal + card payments + auto reminders, not retainers. Scoped Growth for 29 seats. Objections: change mgmt, staff won't log into another tool, partner worried clients will find portal confusing. Next: recap + proposal, Anika to get 30 min w/ partner for reminders demo. Risk: no compelling event."
+OPP-42121,Moreau Quill Law,2026-09-29,Email,Leila Haddad,"Hi Anika, thanks for the time today. Quick recap: invoices out of Word and Outlook, tracking in a spreadsheet, chasing late payments manually. We looked at the client portal, card and bank payments, and automatic reminders. I'll send over a proposal for Growth at 29 seats by Thursday. Would be great to get 30 minutes with your managing partner to walk through reminders specifically. Any times next week work? Thanks, Leila"
+OPP-42121,Moreau Quill Law,2026-10-02,Email,Anika at Moreau Quill Law,"Thanks Leila, got the proposal. Partner is buried until month end so the demo will have to wait. I'll try to grab him after the 1st. Honestly he's not convinced we need to change anything, so it'd help if you could send a short example of what a client sees when they get a reminder."
+OPP-42121,Moreau Quill Law,2026-10-05,Email,Leila Haddad,"Hi Anika, attached a couple of screenshots of the reminder email and the portal page a client lands on. Happy to do a 15 minute version for your partner if 30 is a stretch. I'll check in early next month unless I hear sooner. Leila"
+OPP-42121,Moreau Quill Law,2026-10-07,Email,Anika at Moreau Quill Law,"Hi Leila, sorry for the slow reply. We talked it over and we're going to leave things as they are for now. Not a no forever, just not a priority with everything else going on this year. I'll reach out if that changes. Thanks for your patience."
+OPP-42128,Eastman & Sterling Advisory,2026-10-04,Call notes,Leila Haddad,"Proposal review call w/ Hannah (COO). They have our proposal for Core 18 seats and Retainly's. Retainly cheaper on paper, Hannah said so plainly. Why still talking to us: our QBO sync looked more solid in the trial, approval rules more flexible, liked our portal better. Retainly has a time tracking add-on we don't, they don't currently need it. Decision: Hannah + managing partner, MP leaning Retainly on cost. Asked what we can do. Told her I'd look at implementation scope and see what's possible, no promises. Timeline: decide by end of month. Next: talk to my manager re options, send a side-by-side of what each includes so MP compares like for like."
+OPP-42128,Eastman & Sterling Advisory,2026-10-10,Email,Leila Haddad,"Hi Hannah, thanks for walking me through where things stand. I'm talking with my manager about the implementation piece and will come back to you by Thursday. Separately, I'll send a side-by-side of what's included in our proposal, so your managing partner can compare like for like, including sync, approvals and support. Updated proposal to follow. Leila"
+OPP-42128,Eastman & Sterling Advisory,2026-10-11,Email,Hannah at Eastman & Sterling Advisory,"Thanks. The side-by-side is a good idea, he's looking at the top-line number only. If you can include the QBO sync results from our trial that would help my case."
+OPP-42128,Eastman & Sterling Advisory,2026-10-16,Email,Leila Haddad,"Will do, I'll pull the sync log summary from your trial and include it. Updated proposal and comparison Thursday. Leila"
+OPP-42130,Lindqvist Engineering,2026-10-11,Call notes,Nick Ferraro,"Follow-up call w/ Alex (finance partner). Proposal for Core, 12 seats went out 2 wks ago. Went to partners mtg last Tues. Partners like it but put all new software spend on hold until they see Q results, about 4 wks out. Not a no, Alex was clear on that. Still on QBO + Retainly, Retainly fine for retainers but no milestone billing and they're winning more fixed-fee work. That's the reason to move. Asked if we can hold proposal terms, told him I'd check. Also asked about starting later in the yr w/ contract start delayed. Next: confirm proposal validity extension, check in after their Q close, send case study on fixed-fee billing in the meantime."
+OPP-42130,Lindqvist Engineering,2026-10-17,Email,Nick Ferraro,"Hi Alex, thanks for being straight with me about the spending pause. I've confirmed we can extend the proposal for Core so it stays valid through your next partners meeting, and we can set a later contract start if that helps with timing. Attached is a short case study from a customer that moved a lot of fixed-fee work onto milestone billing. I'll check in after your quarter close. Nick"
+OPP-42130,Lindqvist Engineering,2026-10-19,Email,Alex at Lindqvist Engineering,"Appreciated. The later start date could make this easier to approve, I'll mention it. Partners meet again on the 22nd. I'll let you know the outcome that week."
+OPP-42134,Farrow Consulting,2026-10-15,Call notes,Nick Ferraro,"first call. Anika, bookkeeper/office admin. all invoicing in Excel then exported to PDF and emailed, payments recorded in QBO by hand. no portal. retainers tracked on a separate tab. she found us via a Xero/QBO forum. owner decides, wasn't on call, she'll pitch it. seemed keen but no budget set. asked about Core vs Growth, retainers = Growth. talked Growth, 32 seats. timeline unclear, she said after the owner's back from leave in ~3 wks. next: send overview deck + plan comparison, follow up when owner back, try to get owner on a demo."
+OPP-42134,Farrow Consulting,2026-10-16,Email,Nick Ferraro,"Hi Anika, nice to meet you today. Attached is a short overview and a side-by-side of our plans so you can show the difference between Core and Growth for retainers. When your owner is back, I'd be glad to do a demo for both of you, about 30 minutes. A proposal can follow after that. Nick"
+OPP-42134,Farrow Consulting,2026-10-20,Email,Anika at Farrow Consulting,"Thanks Nick, this is great. I've put it in a folder for him. He's back on the 3rd, I'll try to get time on his calendar that week and let you know."
+OPP-42154,Underhill Thorne Chartered Accountants,2026-10-17,Call notes,Grace Mbeki,"Call w/ Ravi (Dir. of Finance Systems), IT security lead, controller. On FeeLedger, been there 5+ yrs. Running 3 legal entities, FeeLedger can't consolidate, so they run 3 separate instances and stitch reports in Excel. Big driver. Need SSO (they're on SAML, IT was firm on this), audit log, API to push invoice data into their data warehouse. All points to Enterprise, 39 seats. Security review required: questionnaire + SOC 2 report, IT lead says 4-6 wks typical. Procurement involved after that. Decision: CFO final, Ravi owns the eval. Timeline: want to go live start of next fiscal yr, so contract signed in ~3 months. Objection: platform fee, CFO will push on it. Also asked about one-hour support response, wants it in writing. Next: send security pack, schedule API session with their data eng, proposal after security review kicks off."
+OPP-42154,Underhill Thorne Chartered Accountants,2026-10-19,Email,Grace Mbeki,"Hi Ravi, thanks for bringing the full team to yesterday's session. I've shared our security pack with your IT lead through the secure link: SOC 2 report, pen test summary, and our standard questionnaire answers. If your team has its own questionnaire, send it over and we'll turn it around. I'm also setting up a technical session on the API with our solutions engineer. Proposal for Enterprise to follow once security is underway. Thanks, Grace"
+OPP-42154,Underhill Thorne Chartered Accountants,2026-10-24,Email,Ravi at Underhill Thorne Chartered Accountants,"Thanks Grace. IT has the pack. They'll send our questionnaire separately, it's long, sorry in advance. For the API session, our data engineer is free Tuesday or Wednesday next week mornings. Please make sure the proposal spells out support response terms and what the account manager actually covers, the CFO will ask."
+OPP-42154,Underhill Thorne Chartered Accountants,2026-10-28,Email,Grace Mbeki,"No problem on the questionnaire. Tuesday 10am works for the API session, invite coming. I'll make sure support terms and account manager scope are written out clearly in the proposal. Grace"
+OPP-42154,Underhill Thorne Chartered Accountants,2026-10-31,Email,Ravi at Underhill Thorne Chartered Accountants,Invite accepted. Questionnaire is on its way from IT today. I'll check in once they've had a first pass at the SOC 2 report.
+OPP-42156,Abbott Reyes Chartered Accountants,2026-10-20,Call notes,Leila Haddad,"Demo w/ Oscar, office manager, + 2 partners. On Tallyfirm 3 yrs. Main issue: no approval rules, junior staff send invoices partners haven't seen, had an awkward one go to a client w/ wrong amount. Partners want sign-off on anything above a threshold. Also want scheduled monthly AR report emailed to partners. QBO. Growth, 21 seats. Partners were engaged, asked good qs, one partner skeptical on switching cost (time, not money). Decision: partners decide together, Oscar runs it. Timeline: Tallyfirm renews in 4 months, they'd like to decide in next 6 wks. Next: proposal, migration overview, maybe a reference from a Tallyfirm switcher."
+OPP-42156,Abbott Reyes Chartered Accountants,2026-10-26,Email,Leila Haddad,"Hi Oscar, thanks for organizing today and please pass my thanks to the partners. I'll send the Growth proposal and a migration overview next week. Given the question about switching effort, the overview will lay out what your team does week by week versus what we handle. Would a call with a customer who moved from Tallyfirm be useful? Leila"
+OPP-42156,Abbott Reyes Chartered Accountants,2026-10-29,Email,Oscar at Abbott Reyes Chartered Accountants,"Yes, the reference would help, particularly for the partner who's worried about the time. He'd want to talk to another partner, not an admin, if possible."
+OPP-42156,Abbott Reyes Chartered Accountants,2026-10-31,Email,Leila Haddad,Makes sense. I'll find a partner at a customer who made the same move and send a few times. Proposal and migration overview to follow early next week. Leila
+OPP-42160,Kessler Strategy,2026-10-22,Call notes,Nick Ferraro,"Tomas, controller. Leaving Practico, they're unhappy w/ support (tickets open for weeks) and a price increase at renewal. Use Xero. Need retainers, scheduled reports, the client portal. Core 20 seats. She's done her homework, has a comparison sheet w/ us, Retainly, FeeLedger. Shortlisted us + Retainly. Decision: her rec, managing partner signs. Timeline tight, Practico contract ends in 7 wks, wants to overlap 2 wks max. Asked hard questions on support SLA for non-Enterprise, told her standard response times honestly. Asked about data export if they ever leave us, told her full export anytime. That landed well. Next: proposal by Tues, implementation timeline that fits her 7 wk window, intro to CS lead."
+OPP-42160,Kessler Strategy,2026-10-24,Email,Nick Ferraro,"Hi Tomas, appreciated how prepared you were today. The proposal for Core at 20 seats will be with you Tuesday, along with an implementation plan built backwards from your Practico end date. I've also asked our customer success lead to join a short call so you can hear directly how onboarding and support work day to day. Nick"
+OPP-42160,Kessler Strategy,2026-10-26,Email,Tomas at Kessler Strategy,Thank you. Please also include in writing what's covered in implementation and what's on us. With Practico we were surprised by what counted as extra. Retainly sends theirs Monday so I'll be comparing side by side.
+OPP-42160,Kessler Strategy,2026-10-31,Email,Nick Ferraro,"Will do, scope will be itemized with what we handle and what we'll need from your team. CS call is set for Wednesday at 11, invite coming. Nick"
+OPP-42161,Castellano Consulting,2026-10-27,Call notes,Nick Ferraro,"Disco. Grace co-founder, handles finance herself. Xero + Stripe. Invoices from Xero, Stripe links for card. Main q: card fees. Clients pay big invoices by card and the fees eat into margin. Wants bank transfer as default and card optional w/ surcharge where allowed. Showed payment settings, can set bank transfer first, card per invoice. Surcharging depends on jurisdiction, told her to check w/ her accountant. Small team using it, 31 seats, Growth probably enough, may want retainers later. She and other co-founder decide together, quick decision once they agree. Timeline: soon, next month ideally. Next: send payments FAQ, proposal after she talks w/ cofounder."
+OPP-42161,Castellano Consulting,2026-10-30,Email,Nick Ferraro,"Hi Grace, thanks for the chat. Attached is our payments FAQ covering bank transfer, card, per-invoice payment options and how fees work. On surcharging, the rules vary, so worth a quick check with your accountant before switching it on. Once you've talked it over with your co-founder, let me know and I'll send a proposal for Growth. Nick"
+OPP-42161,Castellano Consulting,2026-10-31,Email,Grace at Castellano Consulting,"Read it, helpful. Talked to my co-founder last night, he wants to see the portal himself before we decide. Could you do 30 min Friday? Also, if we start on Core can we move up later without re-doing setup?"
+OPP-42161,Castellano Consulting,2026-10-31,Email,Nick Ferraro,"Friday works, I'll send 11am. And yes, moving to Growth later is a plan change, your clients, invoices and settings carry over. No re-setup. Nick"
+OPP-42165,Iyer Engineering,2026-10-30,Call notes,Leila Haddad,"Demo, Priya (finance lead). Everything is milestone billing, big fixed-fee projects split into phases. Today: QBO + Excel tracker of milestones, invoices raised when PM emails finance saying phase done. Things get missed, found 2 unbilled milestones last qtr. Wants milestone schedule tied to project, PM approval triggers invoice draft. Showed milestone billing + approval rules, she liked it a lot. Growth, 18 seats (finance + PMs who approve). Asked if PMs need full seats just to approve, flagged this to check. Decision: Priya + COO. COO wasn't on, needs a 2nd demo. Timeline: wants live for new projects starting next qtr. Objections: none major yet, seat count for approvers will be the issue. Next: answer approver seat question, book COO demo."
+OPP-42165,Iyer Engineering,2026-10-31,Email,Leila Haddad,"Hi Priya, thanks for the time. On your question about project managers who only approve milestones: I'm confirming with our product team how we license approver-only users and will come back to you by Wednesday. In the meantime, could you suggest a couple of times for the COO? Forty-five minutes is enough and I'll focus on the milestone schedule and approval flow. Leila"
+OPP-42165,Iyer Engineering,2026-10-31,Email,Priya at Iyer Engineering,"Thanks. The approver question really matters, we have a lot of PMs who'd touch it once a month at most. COO is free Monday morning or Thursday late afternoon next week."
+OPP-42165,Iyer Engineering,2026-10-31,Email,Leila Haddad,"Got the answer: approver-only access is handled differently from full seats, and I'll lay out the options in the proposal so you and the COO can see the total clearly. Booked Thursday 4pm for the demo. Leila"
+OPP-42169,Novak + Ruiz Architects,2026-10-31,Call notes,Leila Haddad,"Demo w/ Marcus (practice manager) + one partner (partner joined late, left early). Current: QBO for accounting, Practico for time + billing. Practico billing is the problem, can't do retainers properly, they fake it with credit notes. Wants retainers + scheduled reports for partners (WIP + aged AR monthly). Core, 16 seats. Keep Practico for time tracking? Asked about time import, told them CSV import today, no native Practico integration. Partner seemed OK with CSV, Marcus less so, she'd be doing it. Decision: all partners vote, equity partners mtg every other month, next one in ~5 wks. Marcus has to present. Objections: CSV process, impl fee. Asked for a 1-page summary she can put in front of partners, not a long deck. Next: proposal + 1-pager, show CSV import workflow on a short follow-up call."
+OPP-42169,Novak + Ruiz Architects,2026-10-31,Email,Leila Haddad,"Hi Marcus, thanks again for today. I'll send the proposal for Core at 16 seats plus a one-page summary written for the partners. I'd also like to grab 20 minutes to show the time import from Practico end to end, so you can see exactly what the monthly step looks like before you commit to it. Would Wednesday or Thursday afternoon work? Leila"
+OPP-42169,Novak + Ruiz Architects,2026-10-31,Email,Marcus at Novak + Ruiz Architects,"Thursday afternoon please, after 2. Honestly the CSV piece is my biggest hesitation, if it's more than 15 minutes a month I'll struggle to sell it. Proposal and one-pager can come whenever, the partners meeting isn't for five weeks but I like to get the pack together early."
+OPP-42169,Novak + Ruiz Architects,2026-10-31,Email,Leila Haddad,"Understood, I'll use a sample export so you can time it yourself. Thursday 2:30 sent. Proposal and one-pager will be with you early next week. Leila"
+OPP-42171,Bramwell & Yates Agency,2026-10-30,Call notes,Leila Haddad,"Disco call w/ Mei (ops mgr). Invoicing today = QBO + Word templates for anything on retainer. Retainers tracked in a spreadsheet, drawdowns done by hand, Mei says min 2 days/month of her time just reconciling. Payments: checks + ACH only, no card. Clients keep asking to pay by card. Decision = Mei + managing partner, MP signs anything not already budgeted. No formal RFP. Looked at Retainly last yr, didn't go anywhere, found it clunky. Timeline: want live before year-end close, so realistically need a decision in ~6 wks. Talked Core, 20 seats. Objections: impl fee on Growth, wants to know what it actually buys. Also worried QBO sync will create duplicate customers (got burned by a previous tool). Next: demo w/ MP next wk, send QBO sync one-pager + impl outline beforehand."
+OPP-42171,Bramwell & Yates Agency,2026-10-31,Email,Leila Haddad,"Hi Mei, thanks for the time today. As promised, attached is the QuickBooks Online sync overview, which covers how we match existing customers so you don't end up with duplicates, plus a rough implementation outline for Core. Can you confirm Thursday at 2pm works for the demo with your managing partner? I'll focus on retainer drawdowns and card payments in the portal. Thanks, Leila"
+OPP-42171,Bramwell & Yates Agency,2026-10-31,Email,Mei at Bramwell & Yates Agency,"Thanks Leila. Thursday at 2 works, I've sent the invite on to him. One thing he'll ask: can we turn card payments on for some clients and not others? A few of our bigger clients we'd rather keep on ACH. Also can you show what a client sees when their retainer is running low?"
+OPP-42171,Bramwell & Yates Agency,2026-10-31,Email,Leila Haddad,"Yes to both. Card can be enabled per client, and you can set a low-balance alert that shows in the portal and optionally emails the client. I'll walk through both on Thursday. See you then, Leila"
+OPP-42172,Sinclair & Mott Agency,2026-10-31,Call notes,Leila Haddad,"Demo #2 with Ian (finance director) and her AR lead. Currently on Billwright, renewal in about 10 wks, they don't want to auto-renew. Pain: Billwright Xero sync breaks every month or two, AR lead re-keys payments manually. Portal looks dated, clients complain. Using milestone billing heavily, Billwright handles it but approvals happen over email. Wants approval rules (partner sign-off before invoice goes out). That pushes them to Core. 21 seats. Decision: Ian recommends, two partners approve at monthly partners mtg. Next mtg is in 3 wks. Asked for proposal by end of next week so it can go in the pack. Concerns: data migration from Billwright (open invoices + client history), and whether we can match their invoice template. Told her we can import open invoices + client list, history as PDF archive. Next steps: proposal + migration plan by Fri, ref customer on Xero if possible."
+OPP-42172,Sinclair & Mott Agency,2026-10-31,Email,Leila Haddad,"Hi Ian, thanks to you and your AR lead for the time yesterday. I'm putting together the proposal for Core at 21 seats along with a migration plan covering open invoices, client records and the PDF archive of past invoices. You'll have both by Friday so they can go into the partners pack. I'm also lining up a reference call with a customer who moved from Billwright and runs on Xero. Best, Leila"
+OPP-42172,Sinclair & Mott Agency,2026-10-31,Email,Ian at Sinclair & Mott Agency,"Great, thanks. Friday is fine but if it can come Thursday that gives me a day to write my cover note. Please include the implementation timeline in the proposal, the partners will want to know if we can be off Billwright before renewal. Happy to do the reference call any day next week."
+OPP-42172,Sinclair & Mott Agency,2026-10-31,Email,Leila Haddad,"Will aim for Thursday afternoon. The timeline will be in there, and based on what you described it fits inside your renewal window with some room. I'll send a couple of reference call slots shortly. Leila"
+OPP-42173,Delacroix Consulting,2026-10-30,Call notes,Leila Haddad,"1st call Caleb, owner/MP. Using Xero invoicing only + Stripe payment links pasted into emails. Wants a portal, wants to stop chasing. No retainers. Core makes sense, 14 seats. He decides, no one else. Said maybe next month, maybe after busy season, not urgent. Didn't love annual contract, asked about monthly, told him annual only. Didn't push back hard. Mentioned Tallyfirm quoted him, didn't say what. Next: send overview + short video of portal, follow up in 2 wks. Not a hot one but low effort, could close quick if he gets annoyed with chasing again."
+OPP-42173,Delacroix Consulting,2026-10-31,Email,Leila Haddad,"Hi Caleb, good speaking today. Here's the short video of the client portal and payment reminders I mentioned, about four minutes. It shows what your clients see and how reminders go out automatically so you're not chasing by hand. I'll check back in a couple of weeks, or reply here whenever you want a proposal. Leila"
+OPP-42173,Delacroix Consulting,2026-10-31,Email,Caleb at Delacroix Consulting,"Watched it, looks good. Reminders are the main thing honestly. Busy right now, ping me after the 15th."

@@ -1,0 +1,369 @@
+month,department,payroll_cost,note
+2023-01,Sales,55192,Salaries plus employer taxes and benefits
+2023-01,Product & Engineering,123163,Salaries plus employer taxes and benefits
+2023-01,Customer Success,40931,Salaries plus employer taxes and benefits
+2023-01,Support,30930,Salaries plus employer taxes and benefits
+2023-01,Finance,28429,Salaries plus employer taxes and benefits
+2023-01,People & Operations,8334,Salaries plus employer taxes and benefits
+2023-01,Executive,37968,Salaries plus employer taxes and benefits
+2023-01,Marketing,23892,Salaries plus employer taxes and benefits
+2023-02,Sales,55192,Salaries plus employer taxes and benefits
+2023-02,Product & Engineering,123163,Salaries plus employer taxes and benefits
+2023-02,Customer Success,40931,Salaries plus employer taxes and benefits
+2023-02,Support,30930,Salaries plus employer taxes and benefits
+2023-02,Finance,28429,Salaries plus employer taxes and benefits
+2023-02,People & Operations,8334,Salaries plus employer taxes and benefits
+2023-02,Executive,37968,Salaries plus employer taxes and benefits
+2023-02,Marketing,23892,Salaries plus employer taxes and benefits
+2023-03,Sales,55192,Salaries plus employer taxes and benefits
+2023-03,Product & Engineering,123163,Salaries plus employer taxes and benefits
+2023-03,Customer Success,40931,Salaries plus employer taxes and benefits
+2023-03,Support,30930,Salaries plus employer taxes and benefits
+2023-03,Finance,28429,Salaries plus employer taxes and benefits
+2023-03,People & Operations,8334,Salaries plus employer taxes and benefits
+2023-03,Executive,37968,Salaries plus employer taxes and benefits
+2023-03,Marketing,30744,Salaries plus employer taxes and benefits
+2023-04,Sales,55192,Salaries plus employer taxes and benefits
+2023-04,Product & Engineering,123163,Salaries plus employer taxes and benefits
+2023-04,Customer Success,40931,Salaries plus employer taxes and benefits
+2023-04,Support,30930,Salaries plus employer taxes and benefits
+2023-04,Finance,28429,Salaries plus employer taxes and benefits
+2023-04,People & Operations,8334,Salaries plus employer taxes and benefits
+2023-04,Executive,37968,Salaries plus employer taxes and benefits
+2023-04,Marketing,30744,Salaries plus employer taxes and benefits
+2023-05,Sales,55192,Salaries plus employer taxes and benefits
+2023-05,Product & Engineering,136128,Salaries plus employer taxes and benefits
+2023-05,Customer Success,40931,Salaries plus employer taxes and benefits
+2023-05,Support,30930,Salaries plus employer taxes and benefits
+2023-05,Finance,28429,Salaries plus employer taxes and benefits
+2023-05,People & Operations,8334,Salaries plus employer taxes and benefits
+2023-05,Executive,37968,Salaries plus employer taxes and benefits
+2023-05,Marketing,30744,Salaries plus employer taxes and benefits
+2023-06,Sales,55192,Salaries plus employer taxes and benefits
+2023-06,Product & Engineering,136128,Salaries plus employer taxes and benefits
+2023-06,Customer Success,40931,Salaries plus employer taxes and benefits
+2023-06,Support,30930,Salaries plus employer taxes and benefits
+2023-06,Finance,28429,Salaries plus employer taxes and benefits
+2023-06,People & Operations,8334,Salaries plus employer taxes and benefits
+2023-06,Executive,37968,Salaries plus employer taxes and benefits
+2023-06,Marketing,30744,Salaries plus employer taxes and benefits
+2023-07,Sales,55192,Salaries plus employer taxes and benefits
+2023-07,Product & Engineering,136128,Salaries plus employer taxes and benefits
+2023-07,Customer Success,40931,Salaries plus employer taxes and benefits
+2023-07,Support,30930,Salaries plus employer taxes and benefits
+2023-07,Finance,28429,Salaries plus employer taxes and benefits
+2023-07,People & Operations,8334,Salaries plus employer taxes and benefits
+2023-07,Executive,37968,Salaries plus employer taxes and benefits
+2023-07,Marketing,30744,Salaries plus employer taxes and benefits
+2023-08,Sales,55192,Salaries plus employer taxes and benefits
+2023-08,Product & Engineering,136128,Salaries plus employer taxes and benefits
+2023-08,Customer Success,40931,Salaries plus employer taxes and benefits
+2023-08,Support,30930,Salaries plus employer taxes and benefits
+2023-08,Finance,28429,Salaries plus employer taxes and benefits
+2023-08,People & Operations,8334,Salaries plus employer taxes and benefits
+2023-08,Executive,37968,Salaries plus employer taxes and benefits
+2023-08,Marketing,30744,Salaries plus employer taxes and benefits
+2023-09,Sales,62415,Salaries plus employer taxes and benefits
+2023-09,Product & Engineering,136128,Salaries plus employer taxes and benefits
+2023-09,Customer Success,40931,Salaries plus employer taxes and benefits
+2023-09,Support,30930,Salaries plus employer taxes and benefits
+2023-09,Finance,28429,Salaries plus employer taxes and benefits
+2023-09,People & Operations,8334,Salaries plus employer taxes and benefits
+2023-09,Executive,37968,Salaries plus employer taxes and benefits
+2023-09,Marketing,30744,Salaries plus employer taxes and benefits
+2023-10,Sales,62415,Salaries plus employer taxes and benefits
+2023-10,Product & Engineering,147240,Salaries plus employer taxes and benefits
+2023-10,Customer Success,40931,Salaries plus employer taxes and benefits
+2023-10,Support,30930,Salaries plus employer taxes and benefits
+2023-10,Finance,28429,Salaries plus employer taxes and benefits
+2023-10,People & Operations,8334,Salaries plus employer taxes and benefits
+2023-10,Executive,37968,Salaries plus employer taxes and benefits
+2023-10,Marketing,30744,Salaries plus employer taxes and benefits
+2023-11,Sales,62415,Salaries plus employer taxes and benefits
+2023-11,Product & Engineering,147240,Salaries plus employer taxes and benefits
+2023-11,Customer Success,40931,Salaries plus employer taxes and benefits
+2023-11,Support,30930,Salaries plus employer taxes and benefits
+2023-11,Finance,28429,Salaries plus employer taxes and benefits
+2023-11,People & Operations,8334,Salaries plus employer taxes and benefits
+2023-11,Executive,37968,Salaries plus employer taxes and benefits
+2023-11,Marketing,30744,Salaries plus employer taxes and benefits
+2023-12,Sales,62415,Salaries plus employer taxes and benefits
+2023-12,Product & Engineering,147240,Salaries plus employer taxes and benefits
+2023-12,Customer Success,40931,Salaries plus employer taxes and benefits
+2023-12,Support,30930,Salaries plus employer taxes and benefits
+2023-12,Finance,28429,Salaries plus employer taxes and benefits
+2023-12,People & Operations,8334,Salaries plus employer taxes and benefits
+2023-12,Executive,37968,Salaries plus employer taxes and benefits
+2023-12,Marketing,30744,Salaries plus employer taxes and benefits
+2024-01,Sales,64912,Salaries plus employer taxes and benefits
+2024-01,Product & Engineering,153130,Salaries plus employer taxes and benefits
+2024-01,Customer Success,50273,Salaries plus employer taxes and benefits
+2024-01,Support,32167,Salaries plus employer taxes and benefits
+2024-01,Finance,29567,Salaries plus employer taxes and benefits
+2024-01,People & Operations,8668,Salaries plus employer taxes and benefits
+2024-01,Executive,39486,Salaries plus employer taxes and benefits
+2024-01,Marketing,31974,Salaries plus employer taxes and benefits
+2024-02,Sales,64912,Salaries plus employer taxes and benefits
+2024-02,Product & Engineering,153130,Salaries plus employer taxes and benefits
+2024-02,Customer Success,50273,Salaries plus employer taxes and benefits
+2024-02,Support,32167,Salaries plus employer taxes and benefits
+2024-02,Finance,29567,Salaries plus employer taxes and benefits
+2024-02,People & Operations,8668,Salaries plus employer taxes and benefits
+2024-02,Executive,39486,Salaries plus employer taxes and benefits
+2024-02,Marketing,31974,Salaries plus employer taxes and benefits
+2024-03,Sales,64912,Salaries plus employer taxes and benefits
+2024-03,Product & Engineering,153130,Salaries plus employer taxes and benefits
+2024-03,Customer Success,50273,Salaries plus employer taxes and benefits
+2024-03,Support,32167,Salaries plus employer taxes and benefits
+2024-03,Finance,38042,Salaries plus employer taxes and benefits
+2024-03,People & Operations,8668,Salaries plus employer taxes and benefits
+2024-03,Executive,39486,Salaries plus employer taxes and benefits
+2024-03,Marketing,31974,Salaries plus employer taxes and benefits
+2024-04,Sales,64912,Salaries plus employer taxes and benefits
+2024-04,Product & Engineering,153130,Salaries plus employer taxes and benefits
+2024-04,Customer Success,50273,Salaries plus employer taxes and benefits
+2024-04,Support,32167,Salaries plus employer taxes and benefits
+2024-04,Finance,38042,Salaries plus employer taxes and benefits
+2024-04,People & Operations,8668,Salaries plus employer taxes and benefits
+2024-04,Executive,39486,Salaries plus employer taxes and benefits
+2024-04,Marketing,31974,Salaries plus employer taxes and benefits
+2024-05,Sales,64912,Salaries plus employer taxes and benefits
+2024-05,Product & Engineering,167383,Salaries plus employer taxes and benefits
+2024-05,Customer Success,50273,Salaries plus employer taxes and benefits
+2024-05,Support,32167,Salaries plus employer taxes and benefits
+2024-05,Finance,38042,Salaries plus employer taxes and benefits
+2024-05,People & Operations,8668,Salaries plus employer taxes and benefits
+2024-05,Executive,39486,Salaries plus employer taxes and benefits
+2024-05,Marketing,31974,Salaries plus employer taxes and benefits
+2024-06,Sales,64912,Salaries plus employer taxes and benefits
+2024-06,Product & Engineering,167383,Salaries plus employer taxes and benefits
+2024-06,Customer Success,50273,Salaries plus employer taxes and benefits
+2024-06,Support,32167,Salaries plus employer taxes and benefits
+2024-06,Finance,38042,Salaries plus employer taxes and benefits
+2024-06,People & Operations,8668,Salaries plus employer taxes and benefits
+2024-06,Executive,39486,Salaries plus employer taxes and benefits
+2024-06,Marketing,39294,Salaries plus employer taxes and benefits
+2024-07,Sales,64912,Salaries plus employer taxes and benefits
+2024-07,Product & Engineering,167383,Salaries plus employer taxes and benefits
+2024-07,Customer Success,50273,Salaries plus employer taxes and benefits
+2024-07,Support,32167,Salaries plus employer taxes and benefits
+2024-07,Finance,38042,Salaries plus employer taxes and benefits
+2024-07,People & Operations,8668,Salaries plus employer taxes and benefits
+2024-07,Executive,39486,Salaries plus employer taxes and benefits
+2024-07,Marketing,39294,Salaries plus employer taxes and benefits
+2024-08,Sales,64912,Salaries plus employer taxes and benefits
+2024-08,Product & Engineering,156404,Salaries plus employer taxes and benefits
+2024-08,Customer Success,50273,Salaries plus employer taxes and benefits
+2024-08,Support,32167,Salaries plus employer taxes and benefits
+2024-08,Finance,38042,Salaries plus employer taxes and benefits
+2024-08,People & Operations,8668,Salaries plus employer taxes and benefits
+2024-08,Executive,39486,Salaries plus employer taxes and benefits
+2024-08,Marketing,39294,Salaries plus employer taxes and benefits
+2024-09,Sales,64912,Salaries plus employer taxes and benefits
+2024-09,Product & Engineering,167768,Salaries plus employer taxes and benefits
+2024-09,Customer Success,50273,Salaries plus employer taxes and benefits
+2024-09,Support,37175,Salaries plus employer taxes and benefits
+2024-09,Finance,38042,Salaries plus employer taxes and benefits
+2024-09,People & Operations,8668,Salaries plus employer taxes and benefits
+2024-09,Executive,39486,Salaries plus employer taxes and benefits
+2024-09,Marketing,39294,Salaries plus employer taxes and benefits
+2024-10,Sales,64912,Salaries plus employer taxes and benefits
+2024-10,Product & Engineering,167768,Salaries plus employer taxes and benefits
+2024-10,Customer Success,42953,Salaries plus employer taxes and benefits
+2024-10,Support,37175,Salaries plus employer taxes and benefits
+2024-10,Finance,38042,Salaries plus employer taxes and benefits
+2024-10,People & Operations,8668,Salaries plus employer taxes and benefits
+2024-10,Executive,39486,Salaries plus employer taxes and benefits
+2024-10,Marketing,39294,Salaries plus employer taxes and benefits
+2024-11,Sales,64912,Salaries plus employer taxes and benefits
+2024-11,Product & Engineering,167768,Salaries plus employer taxes and benefits
+2024-11,Customer Success,50658,Salaries plus employer taxes and benefits
+2024-11,Support,37175,Salaries plus employer taxes and benefits
+2024-11,Finance,38042,Salaries plus employer taxes and benefits
+2024-11,People & Operations,8668,Salaries plus employer taxes and benefits
+2024-11,Executive,39486,Salaries plus employer taxes and benefits
+2024-11,Marketing,39294,Salaries plus employer taxes and benefits
+2024-12,Sales,64912,Salaries plus employer taxes and benefits
+2024-12,Product & Engineering,154093,Salaries plus employer taxes and benefits
+2024-12,Customer Success,50658,Salaries plus employer taxes and benefits
+2024-12,Support,37175,Salaries plus employer taxes and benefits
+2024-12,Finance,38042,Salaries plus employer taxes and benefits
+2024-12,People & Operations,8668,Salaries plus employer taxes and benefits
+2024-12,Executive,39486,Salaries plus employer taxes and benefits
+2024-12,Marketing,39294,Salaries plus employer taxes and benefits
+2025-01,Sales,67508,Salaries plus employer taxes and benefits
+2025-01,Product & Engineering,174880,Salaries plus employer taxes and benefits
+2025-01,Customer Success,52684,Salaries plus employer taxes and benefits
+2025-01,Support,38662,Salaries plus employer taxes and benefits
+2025-01,Finance,39563,Salaries plus employer taxes and benefits
+2025-01,People & Operations,9014,Salaries plus employer taxes and benefits
+2025-01,Executive,41066,Salaries plus employer taxes and benefits
+2025-01,Marketing,40865,Salaries plus employer taxes and benefits
+2025-02,Sales,67508,Salaries plus employer taxes and benefits
+2025-02,Product & Engineering,185697,Salaries plus employer taxes and benefits
+2025-02,Customer Success,52684,Salaries plus employer taxes and benefits
+2025-02,Support,38662,Salaries plus employer taxes and benefits
+2025-02,Finance,39563,Salaries plus employer taxes and benefits
+2025-02,People & Operations,9014,Salaries plus employer taxes and benefits
+2025-02,Executive,41066,Salaries plus employer taxes and benefits
+2025-02,Marketing,40865,Salaries plus employer taxes and benefits
+2025-03,Sales,67508,Salaries plus employer taxes and benefits
+2025-03,Product & Engineering,185697,Salaries plus employer taxes and benefits
+2025-03,Customer Success,52684,Salaries plus employer taxes and benefits
+2025-03,Support,38662,Salaries plus employer taxes and benefits
+2025-03,Finance,39563,Salaries plus employer taxes and benefits
+2025-03,People & Operations,9014,Salaries plus employer taxes and benefits
+2025-03,Executive,41066,Salaries plus employer taxes and benefits
+2025-03,Marketing,40865,Salaries plus employer taxes and benefits
+2025-04,Sales,67508,Salaries plus employer taxes and benefits
+2025-04,Product & Engineering,185697,Salaries plus employer taxes and benefits
+2025-04,Customer Success,59295,Salaries plus employer taxes and benefits
+2025-04,Support,38662,Salaries plus employer taxes and benefits
+2025-04,Finance,39563,Salaries plus employer taxes and benefits
+2025-04,People & Operations,9014,Salaries plus employer taxes and benefits
+2025-04,Executive,41066,Salaries plus employer taxes and benefits
+2025-04,Marketing,40865,Salaries plus employer taxes and benefits
+2025-05,Sales,67508,Salaries plus employer taxes and benefits
+2025-05,Product & Engineering,185697,Salaries plus employer taxes and benefits
+2025-05,Customer Success,59295,Salaries plus employer taxes and benefits
+2025-05,Support,38662,Salaries plus employer taxes and benefits
+2025-05,Finance,39563,Salaries plus employer taxes and benefits
+2025-05,People & Operations,9014,Salaries plus employer taxes and benefits
+2025-05,Executive,41066,Salaries plus employer taxes and benefits
+2025-05,Marketing,40865,Salaries plus employer taxes and benefits
+2025-06,Sales,67508,Salaries plus employer taxes and benefits
+2025-06,Product & Engineering,185697,Salaries plus employer taxes and benefits
+2025-06,Customer Success,59295,Salaries plus employer taxes and benefits
+2025-06,Support,38662,Salaries plus employer taxes and benefits
+2025-06,Finance,39563,Salaries plus employer taxes and benefits
+2025-06,People & Operations,9014,Salaries plus employer taxes and benefits
+2025-06,Executive,41066,Salaries plus employer taxes and benefits
+2025-06,Marketing,40865,Salaries plus employer taxes and benefits
+2025-07,Sales,67508,Salaries plus employer taxes and benefits
+2025-07,Product & Engineering,185697,Salaries plus employer taxes and benefits
+2025-07,Customer Success,59295,Salaries plus employer taxes and benefits
+2025-07,Support,38662,Salaries plus employer taxes and benefits
+2025-07,Finance,39563,Salaries plus employer taxes and benefits
+2025-07,People & Operations,9014,Salaries plus employer taxes and benefits
+2025-07,Executive,41066,Salaries plus employer taxes and benefits
+2025-07,Marketing,40865,Salaries plus employer taxes and benefits
+2025-08,Sales,67508,Salaries plus employer taxes and benefits
+2025-08,Product & Engineering,185697,Salaries plus employer taxes and benefits
+2025-08,Customer Success,52684,Salaries plus employer taxes and benefits
+2025-08,Support,38662,Salaries plus employer taxes and benefits
+2025-08,Finance,39563,Salaries plus employer taxes and benefits
+2025-08,People & Operations,15024,Salaries plus employer taxes and benefits
+2025-08,Executive,41066,Salaries plus employer taxes and benefits
+2025-08,Marketing,40865,Salaries plus employer taxes and benefits
+2025-09,Sales,67508,Salaries plus employer taxes and benefits
+2025-09,Product & Engineering,185697,Salaries plus employer taxes and benefits
+2025-09,Customer Success,59696,Salaries plus employer taxes and benefits
+2025-09,Support,38662,Salaries plus employer taxes and benefits
+2025-09,Finance,39563,Salaries plus employer taxes and benefits
+2025-09,People & Operations,15024,Salaries plus employer taxes and benefits
+2025-09,Executive,41066,Salaries plus employer taxes and benefits
+2025-09,Marketing,40865,Salaries plus employer taxes and benefits
+2025-10,Sales,67508,Salaries plus employer taxes and benefits
+2025-10,Product & Engineering,185697,Salaries plus employer taxes and benefits
+2025-10,Customer Success,59696,Salaries plus employer taxes and benefits
+2025-10,Support,38662,Salaries plus employer taxes and benefits
+2025-10,Finance,39563,Salaries plus employer taxes and benefits
+2025-10,People & Operations,15024,Salaries plus employer taxes and benefits
+2025-10,Executive,41066,Salaries plus employer taxes and benefits
+2025-10,Marketing,40865,Salaries plus employer taxes and benefits
+2025-11,Sales,67508,Salaries plus employer taxes and benefits
+2025-11,Product & Engineering,185697,Salaries plus employer taxes and benefits
+2025-11,Customer Success,59696,Salaries plus employer taxes and benefits
+2025-11,Support,38662,Salaries plus employer taxes and benefits
+2025-11,Finance,39563,Salaries plus employer taxes and benefits
+2025-11,People & Operations,15024,Salaries plus employer taxes and benefits
+2025-11,Executive,41066,Salaries plus employer taxes and benefits
+2025-11,Marketing,40865,Salaries plus employer taxes and benefits
+2025-12,Sales,67508,Salaries plus employer taxes and benefits
+2025-12,Product & Engineering,185697,Salaries plus employer taxes and benefits
+2025-12,Customer Success,59696,Salaries plus employer taxes and benefits
+2025-12,Support,33854,Salaries plus employer taxes and benefits
+2025-12,Finance,39563,Salaries plus employer taxes and benefits
+2025-12,People & Operations,15024,Salaries plus employer taxes and benefits
+2025-12,Executive,41066,Salaries plus employer taxes and benefits
+2025-12,Marketing,40865,Salaries plus employer taxes and benefits
+2026-01,Sales,70208,Salaries plus employer taxes and benefits
+2026-01,Product & Engineering,193125,Salaries plus employer taxes and benefits
+2026-01,Customer Success,62083,Salaries plus employer taxes and benefits
+2026-01,Support,40625,Salaries plus employer taxes and benefits
+2026-01,Finance,41146,Salaries plus employer taxes and benefits
+2026-01,People & Operations,15625,Salaries plus employer taxes and benefits
+2026-01,Executive,42708,Salaries plus employer taxes and benefits
+2026-01,Marketing,42500,Salaries plus employer taxes and benefits
+2026-02,Sales,70208,Salaries plus employer taxes and benefits
+2026-02,Product & Engineering,193125,Salaries plus employer taxes and benefits
+2026-02,Customer Success,62083,Salaries plus employer taxes and benefits
+2026-02,Support,40625,Salaries plus employer taxes and benefits
+2026-02,Finance,41146,Salaries plus employer taxes and benefits
+2026-02,People & Operations,15625,Salaries plus employer taxes and benefits
+2026-02,Executive,42708,Salaries plus employer taxes and benefits
+2026-02,Marketing,42500,Salaries plus employer taxes and benefits
+2026-03,Sales,70208,Salaries plus employer taxes and benefits
+2026-03,Product & Engineering,193125,Salaries plus employer taxes and benefits
+2026-03,Customer Success,62083,Salaries plus employer taxes and benefits
+2026-03,Support,40625,Salaries plus employer taxes and benefits
+2026-03,Finance,41146,Salaries plus employer taxes and benefits
+2026-03,People & Operations,15625,Salaries plus employer taxes and benefits
+2026-03,Executive,42708,Salaries plus employer taxes and benefits
+2026-03,Marketing,42500,Salaries plus employer taxes and benefits
+2026-04,Sales,70208,Salaries plus employer taxes and benefits
+2026-04,Product & Engineering,193125,Salaries plus employer taxes and benefits
+2026-04,Customer Success,62083,Salaries plus employer taxes and benefits
+2026-04,Support,40625,Salaries plus employer taxes and benefits
+2026-04,Finance,41146,Salaries plus employer taxes and benefits
+2026-04,People & Operations,15625,Salaries plus employer taxes and benefits
+2026-04,Executive,42708,Salaries plus employer taxes and benefits
+2026-04,Marketing,42500,Salaries plus employer taxes and benefits
+2026-05,Sales,70208,Salaries plus employer taxes and benefits
+2026-05,Product & Engineering,193125,Salaries plus employer taxes and benefits
+2026-05,Customer Success,62083,Salaries plus employer taxes and benefits
+2026-05,Support,40625,Salaries plus employer taxes and benefits
+2026-05,Finance,41146,Salaries plus employer taxes and benefits
+2026-05,People & Operations,15625,Salaries plus employer taxes and benefits
+2026-05,Executive,42708,Salaries plus employer taxes and benefits
+2026-05,Marketing,42500,Salaries plus employer taxes and benefits
+2026-06,Sales,70208,Salaries plus employer taxes and benefits
+2026-06,Product & Engineering,193125,Salaries plus employer taxes and benefits
+2026-06,Customer Success,62083,Salaries plus employer taxes and benefits
+2026-06,Support,40625,Salaries plus employer taxes and benefits
+2026-06,Finance,41146,Salaries plus employer taxes and benefits
+2026-06,People & Operations,15625,Salaries plus employer taxes and benefits
+2026-06,Executive,42708,Salaries plus employer taxes and benefits
+2026-06,Marketing,42500,Salaries plus employer taxes and benefits
+2026-07,Sales,70208,Salaries plus employer taxes and benefits
+2026-07,Product & Engineering,193125,Salaries plus employer taxes and benefits
+2026-07,Customer Success,62083,Salaries plus employer taxes and benefits
+2026-07,Support,40625,Salaries plus employer taxes and benefits
+2026-07,Finance,41146,Salaries plus employer taxes and benefits
+2026-07,People & Operations,15625,Salaries plus employer taxes and benefits
+2026-07,Executive,42708,Salaries plus employer taxes and benefits
+2026-07,Marketing,42500,Salaries plus employer taxes and benefits
+2026-08,Sales,70208,Salaries plus employer taxes and benefits
+2026-08,Product & Engineering,193125,Salaries plus employer taxes and benefits
+2026-08,Customer Success,62083,Salaries plus employer taxes and benefits
+2026-08,Support,40625,Salaries plus employer taxes and benefits
+2026-08,Finance,41146,Salaries plus employer taxes and benefits
+2026-08,People & Operations,15625,Salaries plus employer taxes and benefits
+2026-08,Executive,42708,Salaries plus employer taxes and benefits
+2026-08,Marketing,42500,Salaries plus employer taxes and benefits
+2026-09,Sales,70208,Salaries plus employer taxes and benefits
+2026-09,Product & Engineering,193125,Salaries plus employer taxes and benefits
+2026-09,Customer Success,62083,Salaries plus employer taxes and benefits
+2026-09,Support,40625,Salaries plus employer taxes and benefits
+2026-09,Finance,41146,Salaries plus employer taxes and benefits
+2026-09,People & Operations,15625,Salaries plus employer taxes and benefits
+2026-09,Executive,42708,Salaries plus employer taxes and benefits
+2026-09,Marketing,42500,Salaries plus employer taxes and benefits
+2026-10,Sales,70208,Salaries plus employer taxes and benefits
+2026-10,Product & Engineering,193125,Salaries plus employer taxes and benefits
+2026-10,Customer Success,62083,Salaries plus employer taxes and benefits
+2026-10,Support,40625,Salaries plus employer taxes and benefits
+2026-10,Finance,41146,Salaries plus employer taxes and benefits
+2026-10,People & Operations,15625,Salaries plus employer taxes and benefits
+2026-10,Executive,42708,Salaries plus employer taxes and benefits
+2026-10,Marketing,42500,Salaries plus employer taxes and benefits

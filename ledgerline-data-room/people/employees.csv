@@ -1,0 +1,53 @@
+employee_id,name,title,department,manager,start_date,end_date,location,base_salary_usd
+E101,Owen Castellano,Account Executive,Sales,Renata Kowalczyk,2018-01-17,,"Remote, US",95000
+E102,Noah Stanhope,Engineer,Product & Engineering,Ravi Mercer,2018-05-22,,"Austin, TX",112000
+E103,Rhys Devlin,Engineer,Product & Engineering,Ravi Mercer,2018-06-03,,"London, UK",116000
+E104,Lucia Bell,Implementation Specialist,Customer Success,Daniel Banerjee,2018-06-17,,"Remote, US",70000
+E105,Samuel Nakamura,Senior Engineer,Product & Engineering,Ravi Mercer,2018-07-15,,"Remote, US",144000
+E106,Renata Kowalczyk,Head of Sales,Sales,Maya Lindqvist,2018-07-19,,"Remote, US",170000
+E107,Anders Marsh,Senior Engineer,Product & Engineering,Ravi Mercer,2018-08-28,2024-11-18,"Austin, TX",142000
+E108,Sam Whitfield,Head of Support,Support,Maya Lindqvist,2018-12-13,,"Austin, TX",112000
+E109,Oscar Lindqvist,Product Manager,Product & Engineering,Ravi Mercer,2019-01-15,,"Remote, US",124000
+E110,Priya Nair,AR Specialist,Finance,Dana Ruiz,2019-03-08,,"Remote, US",66000
+E111,Grace Mbeki,Account Executive,Sales,Renata Kowalczyk,2019-03-20,,"Remote, US",95000
+E112,Odette Whitlock,People Operations Manager,People & Operations,Maya Lindqvist,2019-03-24,,"Austin, TX",90000
+E113,Dev Malhotra,Technical Support Specialist,Support,Sam Whitfield,2019-04-06,,"Remote, US",66000
+E114,Ana Duarte,Billing Support Specialist,Support,Sam Whitfield,2019-04-09,,"Austin, TX",58000
+E115,Jules Tan,Sales Development Rep,Sales,Renata Kowalczyk,2019-11-16,,"London, UK",56000
+E116,Ravi Mercer,Chief Technology Officer,Product & Engineering,Alan Brandt,2019-12-15,,"London, UK",200000
+E117,Nadia Sinclair,Account Manager,Customer Success,Daniel Banerjee,2020-01-08,,"Austin, TX",78000
+E118,Alan Brandt,Chief Executive Officer,Executive,,2020-05-06,,"Remote, US",225000
+E119,Emma Eastman,Demand Gen Manager,Marketing,Tom Okafor,2020-06-09,,"Austin, TX",98000
+E120,Daniel Banerjee,Head of Customer Success,Customer Success,Maya Lindqvist,2020-06-23,,"Austin, TX",140000
+E121,Maria Devlin,Support Agent,Support,Sam Whitfield,2020-07-01,2025-11-07,"Austin, TX",48000
+E122,Dana Ruiz,VP Finance,Finance,Alan Brandt,2020-08-10,,"Austin, TX",165000
+E123,Tom Okafor,VP Marketing,Marketing,Maya Lindqvist,2020-11-09,,"Remote, US",160000
+E124,Jonas Rosales,Product Manager,Product & Engineering,Ravi Mercer,2021-01-22,,"Austin, TX",128000
+E125,Marcus Bell,Staff Accountant,Finance,Dana Ruiz,2021-04-02,,"Austin, TX",76000
+E126,Renee Whitlock,Account Manager,Customer Success,Daniel Banerjee,2021-05-20,2024-09-23,"Remote, US",76000
+E127,Nick Ferraro,Account Executive,Sales,Renata Kowalczyk,2021-06-05,,"Austin, TX",90000
+E128,Nadia Upton,Account Manager,Customer Success,Daniel Banerjee,2021-06-08,,"Austin, TX",78000
+E129,Pablo Thorne,Engineer,Product & Engineering,Ravi Mercer,2021-10-07,2024-07-25,"Austin, TX",114000
+E130,Leila Haddad,Account Executive,Sales,Renata Kowalczyk,2021-10-13,,"Austin, TX",90000
+E131,Maria Calloway,Engineering Manager,Product & Engineering,Ravi Mercer,2022-03-06,,"Austin, TX",160000
+E132,Harriet Hume,Support Agent,Support,Sam Whitfield,2022-07-04,,"Austin, TX",50000
+E133,Leo Achebe,QA Engineer,Product & Engineering,Ravi Mercer,2022-09-01,,"Remote, US",90000
+E134,Maya Lindqvist,Chief Operating Officer,Executive,Alan Brandt,2022-09-15,,"Austin, TX",185000
+E135,Leo Kowalczyk,Content Marketer,Marketing,Tom Okafor,2023-03-06,2023-02-02,"Remote, US",70000
+E136,Noah Yardley,Content Marketer,Marketing,Tom Okafor,2023-03-11,,"Remote, US",74000
+E137,Tomas Underhill,DevOps Engineer,Product & Engineering,Ravi Mercer,2023-05-15,,"Austin, TX",140000
+E138,Dalia Sterling,Sales Ops Analyst,Sales,Renata Kowalczyk,2023-09-11,,"Remote, US",78000
+E139,Quentin Yates,Engineer,Product & Engineering,Ravi Mercer,2023-10-02,,"Austin, TX",120000
+E140,Maria Yardley,Account Manager,Customer Success,Daniel Banerjee,2024-01-08,,"Austin, TX",80000
+E141,Ravi Quill,FP&A Analyst,Finance,Dana Ruiz,2024-03-04,,"Austin, TX",88000
+E142,Pablo Tan,Senior Engineer,Product & Engineering,Ravi Mercer,2024-05-13,,"Austin, TX",148000
+E143,Nico Abbott,Marketing Ops Specialist,Marketing,Tom Okafor,2024-06-03,,"Austin, TX",76000
+E144,Ethan Finch,Support Agent,Support,Sam Whitfield,2024-09-09,,"London, UK",52000
+E145,Ravi Glover,Engineer,Product & Engineering,Ravi Mercer,2024-09-22,,"Remote, US",118000
+E146,Hannah Drummond,Account Manager,Customer Success,Daniel Banerjee,2024-11-15,,"Austin, TX",80000
+E147,Victor Malhotra,Senior Engineer,Product & Engineering,Ravi Mercer,2025-01-07,,"Remote, US",146000
+E148,Elena Ellery,Product Designer,Product & Engineering,Ravi Mercer,2025-02-10,,"Austin, TX",108000
+E149,Amara Prior,Implementation Specialist,Customer Success,Daniel Banerjee,2025-04-07,2025-07-07,"Austin, TX",66000
+E150,Oscar Mbeki,IT & Office Coordinator,People & Operations,Maya Lindqvist,2025-08-18,,"Austin, TX",60000
+E151,Renee Nakamura,Implementation Specialist,Customer Success,Daniel Banerjee,2025-09-05,,"Remote, US",70000
+E152,Nico Thackeray,Support Agent,Support,Sam Whitfield,2026-01-08,,"Austin, TX",52000

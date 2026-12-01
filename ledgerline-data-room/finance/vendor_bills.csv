@@ -1,0 +1,1652 @@
+bill_id,month,bill_date,vendor,category,department,amount
+B30001,2023-01,2023-01-14,Amazon Web Services,Hosting,Product & Engineering,28156
+B30002,2023-01,2023-01-09,Datadog,Hosting,Product & Engineering,2204
+B30003,2023-01,2023-01-09,GitHub,Software,Product & Engineering,874
+B30004,2023-01,2023-01-08,Sentry,Software,Product & Engineering,471
+B30005,2023-01,2023-01-12,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1049
+B30006,2023-01,2023-01-05,Figma,Software,Product & Engineering,342
+B30007,2023-01,2023-01-15,HubSpot,Software,Marketing,3952
+B30008,2023-01,2023-01-26,Zendesk,Software,Support,2356
+B30009,2023-01,2023-01-06,Slack,Software,People & Operations,798
+B30010,2023-01,2023-01-24,Google Workspace,Software,People & Operations,669
+B30011,2023-01,2023-01-01,Zoom,Software,People & Operations,486
+B30012,2023-01,2023-01-07,Notion,Software,People & Operations,395
+B30013,2023-01,2023-01-20,1Password,Software,People & Operations,236
+B30014,2023-01,2023-01-19,Loom,Software,People & Operations,289
+B30015,2023-01,2023-01-20,ZoomInfo,Software,Sales,1824
+B30016,2023-01,2023-01-17,DocuSign,Software,Sales,410
+B30017,2023-01,2023-01-11,Calendly,Software,Sales,144
+B30018,2023-01,2023-01-08,Clearbit,Software,Marketing,1368
+B30019,2023-01,2023-01-25,QuickBooks Online,Software,Finance,236
+B30020,2023-01,2023-01-27,Expensify,Software,Finance,319
+B30021,2023-01,2023-01-14,Gusto,Software,People & Operations,524
+B30022,2023-01,2023-01-01,Google Ads,Marketing programs,Marketing,11713
+B30023,2023-01,2023-01-23,LinkedIn Ads,Marketing programs,Marketing,7892
+B30024,2023-01,2023-01-15,Inkwell Studio (content agency),Marketing programs,Marketing,4399
+B30025,2023-01,2023-01-13,Semrush,Marketing programs,Marketing,327
+B30026,2023-01,2023-01-14,G2,Marketing programs,Marketing,1794
+B30027,2023-01,2023-01-26,Webinar platform (ON24),Marketing programs,Marketing,894
+B30028,2023-01,2023-01-16,Regus (Austin office),Rent and office,People & Operations,10488
+B30029,2023-01,2023-01-06,Office supplies and services,Rent and office,People & Operations,1444
+B30030,2023-01,2023-01-22,Hartley & Poole (accountants),Professional fees,Finance,2888
+B30031,2023-01,2023-01-08,Insurance (Vantage Mutual),Professional fees,Finance,2204
+B30032,2023-01,2023-01-27,Thorne Legal,Professional fees,Finance,2124
+B30033,2023-01,2023-01-05,Corporate card: travel and meals,Travel and entertainment,Sales,7271
+B30034,2023-01,2023-01-19,Recruitment fees,Professional fees,People & Operations,3129
+B30035,2023-02,2023-02-06,Amazon Web Services,Hosting,Product & Engineering,27995
+B30036,2023-02,2023-02-14,Datadog,Hosting,Product & Engineering,2219
+B30037,2023-02,2023-02-04,GitHub,Software,Product & Engineering,880
+B30038,2023-02,2023-02-12,Sentry,Software,Product & Engineering,475
+B30039,2023-02,2023-02-15,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1056
+B30040,2023-02,2023-02-25,Figma,Software,Product & Engineering,344
+B30041,2023-02,2023-02-21,HubSpot,Software,Marketing,3980
+B30042,2023-02,2023-02-25,Zendesk,Software,Support,2373
+B30043,2023-02,2023-02-22,Slack,Software,People & Operations,804
+B30044,2023-02,2023-02-19,Google Workspace,Software,People & Operations,673
+B30045,2023-02,2023-02-01,Zoom,Software,People & Operations,490
+B30046,2023-02,2023-02-06,Notion,Software,People & Operations,398
+B30047,2023-02,2023-02-14,1Password,Software,People & Operations,237
+B30048,2023-02,2023-02-20,Loom,Software,People & Operations,291
+B30049,2023-02,2023-02-08,ZoomInfo,Software,Sales,1837
+B30050,2023-02,2023-02-15,DocuSign,Software,Sales,413
+B30051,2023-02,2023-02-23,Calendly,Software,Sales,145
+B30052,2023-02,2023-02-05,Clearbit,Software,Marketing,1378
+B30053,2023-02,2023-02-24,QuickBooks Online,Software,Finance,237
+B30054,2023-02,2023-02-14,Expensify,Software,Finance,321
+B30055,2023-02,2023-02-07,Gusto,Software,People & Operations,528
+B30056,2023-02,2023-02-25,Google Ads,Marketing programs,Marketing,9811
+B30057,2023-02,2023-02-21,LinkedIn Ads,Marketing programs,Marketing,7273
+B30058,2023-02,2023-02-14,Inkwell Studio (content agency),Marketing programs,Marketing,3921
+B30059,2023-02,2023-02-01,Semrush,Marketing programs,Marketing,404
+B30060,2023-02,2023-02-08,G2,Marketing programs,Marketing,1998
+B30061,2023-02,2023-02-11,Webinar platform (ON24),Marketing programs,Marketing,965
+B30062,2023-02,2023-02-22,Regus (Austin office),Rent and office,People & Operations,10562
+B30063,2023-02,2023-02-03,Office supplies and services,Rent and office,People & Operations,1454
+B30064,2023-02,2023-02-17,Hartley & Poole (accountants),Professional fees,Finance,2908
+B30065,2023-02,2023-02-08,Insurance (Vantage Mutual),Professional fees,Finance,2219
+B30066,2023-02,2023-02-06,Corporate card: travel and meals,Travel and entertainment,Sales,8744
+B30067,2023-02,2023-02-26,Recruitment fees,Professional fees,People & Operations,2018
+B30068,2023-03,2023-03-01,Amazon Web Services,Hosting,Product & Engineering,30711
+B30069,2023-03,2023-03-05,Datadog,Hosting,Product & Engineering,2235
+B30070,2023-03,2023-03-16,GitHub,Software,Product & Engineering,886
+B30071,2023-03,2023-03-14,Sentry,Software,Product & Engineering,478
+B30072,2023-03,2023-03-26,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1064
+B30073,2023-03,2023-03-17,Figma,Software,Product & Engineering,347
+B30074,2023-03,2023-03-07,HubSpot,Software,Marketing,4007
+B30075,2023-03,2023-03-04,Zendesk,Software,Support,2389
+B30076,2023-03,2023-03-11,Slack,Software,People & Operations,809
+B30077,2023-03,2023-03-19,Google Workspace,Software,People & Operations,678
+B30078,2023-03,2023-03-04,Zoom,Software,People & Operations,493
+B30079,2023-03,2023-03-02,Notion,Software,People & Operations,401
+B30080,2023-03,2023-03-04,1Password,Software,People & Operations,239
+B30081,2023-03,2023-03-21,Loom,Software,People & Operations,293
+B30082,2023-03,2023-03-20,ZoomInfo,Software,Sales,1850
+B30083,2023-03,2023-03-01,DocuSign,Software,Sales,416
+B30084,2023-03,2023-03-21,Calendly,Software,Sales,146
+B30085,2023-03,2023-03-22,Clearbit,Software,Marketing,1387
+B30086,2023-03,2023-03-03,QuickBooks Online,Software,Finance,239
+B30087,2023-03,2023-03-08,Expensify,Software,Finance,324
+B30088,2023-03,2023-03-04,Gusto,Software,People & Operations,532
+B30089,2023-03,2023-03-21,Google Ads,Marketing programs,Marketing,11798
+B30090,2023-03,2023-03-03,LinkedIn Ads,Marketing programs,Marketing,7018
+B30091,2023-03,2023-03-03,Inkwell Studio (content agency),Marketing programs,Marketing,3918
+B30092,2023-03,2023-03-10,Semrush,Marketing programs,Marketing,401
+B30093,2023-03,2023-03-09,G2,Marketing programs,Marketing,1889
+B30094,2023-03,2023-03-15,Webinar platform (ON24),Marketing programs,Marketing,983
+B30095,2023-03,2023-03-09,Regus (Austin office),Rent and office,People & Operations,10635
+B30096,2023-03,2023-03-18,Office supplies and services,Rent and office,People & Operations,1464
+B30097,2023-03,2023-03-26,Hartley & Poole (accountants),Professional fees,Finance,2929
+B30098,2023-03,2023-03-08,Insurance (Vantage Mutual),Professional fees,Finance,2235
+B30099,2023-03,2023-03-21,Trade shows and sponsorships,Marketing programs,Marketing,24964
+B30100,2023-03,2023-03-12,Mercer Abbott LLP (audit),Professional fees,Finance,36300
+B30101,2023-03,2023-03-11,Corporate card: travel and meals,Travel and entertainment,Sales,7531
+B30102,2023-04,2023-04-12,Amazon Web Services,Hosting,Product & Engineering,28237
+B30103,2023-04,2023-04-06,Datadog,Hosting,Product & Engineering,2250
+B30104,2023-04,2023-04-10,GitHub,Software,Product & Engineering,892
+B30105,2023-04,2023-04-12,Sentry,Software,Product & Engineering,481
+B30106,2023-04,2023-04-14,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1071
+B30107,2023-04,2023-04-07,Figma,Software,Product & Engineering,349
+B30108,2023-04,2023-04-26,HubSpot,Software,Marketing,4035
+B30109,2023-04,2023-04-21,Zendesk,Software,Support,2406
+B30110,2023-04,2023-04-18,Intercom,Software,Support,1668
+B30111,2023-04,2023-04-11,Slack,Software,People & Operations,815
+B30112,2023-04,2023-04-20,Google Workspace,Software,People & Operations,683
+B30113,2023-04,2023-04-17,Zoom,Software,People & Operations,497
+B30114,2023-04,2023-04-01,Notion,Software,People & Operations,404
+B30115,2023-04,2023-04-08,1Password,Software,People & Operations,241
+B30116,2023-04,2023-04-13,Loom,Software,People & Operations,295
+B30117,2023-04,2023-04-20,ZoomInfo,Software,Sales,1862
+B30118,2023-04,2023-04-01,DocuSign,Software,Sales,419
+B30119,2023-04,2023-04-01,Calendly,Software,Sales,147
+B30120,2023-04,2023-04-23,Clearbit,Software,Marketing,1397
+B30121,2023-04,2023-04-20,QuickBooks Online,Software,Finance,241
+B30122,2023-04,2023-04-14,Expensify,Software,Finance,326
+B30123,2023-04,2023-04-06,Gusto,Software,People & Operations,535
+B30124,2023-04,2023-04-07,Google Ads,Marketing programs,Marketing,11488
+B30125,2023-04,2023-04-16,LinkedIn Ads,Marketing programs,Marketing,7606
+B30126,2023-04,2023-04-13,Inkwell Studio (content agency),Marketing programs,Marketing,4206
+B30127,2023-04,2023-04-21,Semrush,Marketing programs,Marketing,363
+B30128,2023-04,2023-04-09,G2,Marketing programs,Marketing,1880
+B30129,2023-04,2023-04-26,Webinar platform (ON24),Marketing programs,Marketing,1076
+B30130,2023-04,2023-04-27,Regus (Austin office),Rent and office,People & Operations,10709
+B30131,2023-04,2023-04-25,Office supplies and services,Rent and office,People & Operations,1474
+B30132,2023-04,2023-04-11,Hartley & Poole (accountants),Professional fees,Finance,2949
+B30133,2023-04,2023-04-05,Insurance (Vantage Mutual),Professional fees,Finance,2250
+B30134,2023-04,2023-04-09,Corporate card: travel and meals,Travel and entertainment,Sales,8220
+B30135,2023-04,2023-04-11,Recruitment fees,Professional fees,People & Operations,1980
+B30136,2023-05,2023-05-15,Amazon Web Services,Hosting,Product & Engineering,29559
+B30137,2023-05,2023-05-19,Datadog,Hosting,Product & Engineering,2266
+B30138,2023-05,2023-05-20,GitHub,Software,Product & Engineering,899
+B30139,2023-05,2023-05-16,Sentry,Software,Product & Engineering,484
+B30140,2023-05,2023-05-26,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1078
+B30141,2023-05,2023-05-15,Figma,Software,Product & Engineering,352
+B30142,2023-05,2023-05-05,HubSpot,Software,Marketing,4063
+B30143,2023-05,2023-05-02,Zendesk,Software,Support,2422
+B30144,2023-05,2023-05-16,Intercom,Software,Support,1680
+B30145,2023-05,2023-05-07,Slack,Software,People & Operations,820
+B30146,2023-05,2023-05-12,Google Workspace,Software,People & Operations,688
+B30147,2023-05,2023-05-07,Zoom,Software,People & Operations,500
+B30148,2023-05,2023-05-13,Notion,Software,People & Operations,406
+B30149,2023-05,2023-05-23,1Password,Software,People & Operations,242
+B30150,2023-05,2023-05-24,Loom,Software,People & Operations,297
+B30151,2023-05,2023-05-25,ZoomInfo,Software,Sales,1875
+B30152,2023-05,2023-05-25,DocuSign,Software,Sales,422
+B30153,2023-05,2023-05-10,Calendly,Software,Sales,148
+B30154,2023-05,2023-05-22,Clearbit,Software,Marketing,1406
+B30155,2023-05,2023-05-24,QuickBooks Online,Software,Finance,242
+B30156,2023-05,2023-05-20,Expensify,Software,Finance,328
+B30157,2023-05,2023-05-20,Gusto,Software,People & Operations,539
+B30158,2023-05,2023-05-21,Google Ads,Marketing programs,Marketing,12748
+B30159,2023-05,2023-05-09,LinkedIn Ads,Marketing programs,Marketing,8608
+B30160,2023-05,2023-05-26,Inkwell Studio (content agency),Marketing programs,Marketing,5050
+B30161,2023-05,2023-05-20,Semrush,Marketing programs,Marketing,392
+B30162,2023-05,2023-05-02,G2,Marketing programs,Marketing,1839
+B30163,2023-05,2023-05-26,Webinar platform (ON24),Marketing programs,Marketing,1152
+B30164,2023-05,2023-05-04,Regus (Austin office),Rent and office,People & Operations,10782
+B30165,2023-05,2023-05-27,Office supplies and services,Rent and office,People & Operations,1485
+B30166,2023-05,2023-05-02,Hartley & Poole (accountants),Professional fees,Finance,2969
+B30167,2023-05,2023-05-03,Insurance (Vantage Mutual),Professional fees,Finance,2266
+B30168,2023-05,2023-05-25,Corporate card: travel and meals,Travel and entertainment,Sales,10703
+B30169,2023-06,2023-06-07,Amazon Web Services,Hosting,Product & Engineering,32163
+B30170,2023-06,2023-06-20,Datadog,Hosting,Product & Engineering,2281
+B30171,2023-06,2023-06-22,GitHub,Software,Product & Engineering,905
+B30172,2023-06,2023-06-06,Sentry,Software,Product & Engineering,488
+B30173,2023-06,2023-06-03,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1086
+B30174,2023-06,2023-06-01,Figma,Software,Product & Engineering,354
+B30175,2023-06,2023-06-26,HubSpot,Software,Marketing,4091
+B30176,2023-06,2023-06-09,Zendesk,Software,Support,2439
+B30177,2023-06,2023-06-15,Intercom,Software,Support,1691
+B30178,2023-06,2023-06-06,Slack,Software,People & Operations,826
+B30179,2023-06,2023-06-19,Google Workspace,Software,People & Operations,692
+B30180,2023-06,2023-06-10,Zoom,Software,People & Operations,503
+B30181,2023-06,2023-06-23,Notion,Software,People & Operations,409
+B30182,2023-06,2023-06-17,1Password,Software,People & Operations,244
+B30183,2023-06,2023-06-11,Loom,Software,People & Operations,299
+B30184,2023-06,2023-06-27,Gong,Software,Sales,2163
+B30185,2023-06,2023-06-05,ZoomInfo,Software,Sales,1888
+B30186,2023-06,2023-06-10,DocuSign,Software,Sales,425
+B30187,2023-06,2023-06-06,Calendly,Software,Sales,149
+B30188,2023-06,2023-06-24,Clearbit,Software,Marketing,1416
+B30189,2023-06,2023-06-08,QuickBooks Online,Software,Finance,244
+B30190,2023-06,2023-06-25,Expensify,Software,Finance,330
+B30191,2023-06,2023-06-04,Gusto,Software,People & Operations,543
+B30192,2023-06,2023-06-23,Google Ads,Marketing programs,Marketing,10853
+B30193,2023-06,2023-06-26,LinkedIn Ads,Marketing programs,Marketing,8444
+B30194,2023-06,2023-06-02,Inkwell Studio (content agency),Marketing programs,Marketing,3938
+B30195,2023-06,2023-06-22,Semrush,Marketing programs,Marketing,356
+B30196,2023-06,2023-06-20,G2,Marketing programs,Marketing,1789
+B30197,2023-06,2023-06-11,Webinar platform (ON24),Marketing programs,Marketing,1135
+B30198,2023-06,2023-06-16,Regus (Austin office),Rent and office,People & Operations,10856
+B30199,2023-06,2023-06-07,Office supplies and services,Rent and office,People & Operations,1495
+B30200,2023-06,2023-06-06,Hartley & Poole (accountants),Professional fees,Finance,2989
+B30201,2023-06,2023-06-14,Insurance (Vantage Mutual),Professional fees,Finance,2281
+B30202,2023-06,2023-06-17,Trade shows and sponsorships,Marketing programs,Marketing,28010
+B30203,2023-06,2023-06-08,Corporate card: travel and meals,Travel and entertainment,Sales,8801
+B30204,2023-07,2023-07-27,Amazon Web Services,Hosting,Product & Engineering,32099
+B30205,2023-07,2023-07-12,Datadog,Hosting,Product & Engineering,2297
+B30206,2023-07,2023-07-26,GitHub,Software,Product & Engineering,911
+B30207,2023-07,2023-07-14,Sentry,Software,Product & Engineering,491
+B30208,2023-07,2023-07-01,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1093
+B30209,2023-07,2023-07-13,Figma,Software,Product & Engineering,356
+B30210,2023-07,2023-07-12,HubSpot,Software,Marketing,4118
+B30211,2023-07,2023-07-07,Zendesk,Software,Support,2455
+B30212,2023-07,2023-07-20,Intercom,Software,Support,1703
+B30213,2023-07,2023-07-14,Slack,Software,People & Operations,832
+B30214,2023-07,2023-07-25,Google Workspace,Software,People & Operations,697
+B30215,2023-07,2023-07-10,Zoom,Software,People & Operations,507
+B30216,2023-07,2023-07-25,Notion,Software,People & Operations,412
+B30217,2023-07,2023-07-06,1Password,Software,People & Operations,246
+B30218,2023-07,2023-07-05,Loom,Software,People & Operations,301
+B30219,2023-07,2023-07-14,Gong,Software,Sales,2178
+B30220,2023-07,2023-07-26,ZoomInfo,Software,Sales,1901
+B30221,2023-07,2023-07-03,DocuSign,Software,Sales,428
+B30222,2023-07,2023-07-14,Calendly,Software,Sales,150
+B30223,2023-07,2023-07-25,Clearbit,Software,Marketing,1426
+B30224,2023-07,2023-07-04,QuickBooks Online,Software,Finance,246
+B30225,2023-07,2023-07-15,Expensify,Software,Finance,333
+B30226,2023-07,2023-07-24,Gusto,Software,People & Operations,546
+B30227,2023-07,2023-07-15,Google Ads,Marketing programs,Marketing,12999
+B30228,2023-07,2023-07-27,LinkedIn Ads,Marketing programs,Marketing,9280
+B30229,2023-07,2023-07-10,Inkwell Studio (content agency),Marketing programs,Marketing,4662
+B30230,2023-07,2023-07-18,Semrush,Marketing programs,Marketing,325
+B30231,2023-07,2023-07-02,G2,Marketing programs,Marketing,1819
+B30232,2023-07,2023-07-22,Webinar platform (ON24),Marketing programs,Marketing,1140
+B30233,2023-07,2023-07-24,Regus (Austin office),Rent and office,People & Operations,10930
+B30234,2023-07,2023-07-04,Office supplies and services,Rent and office,People & Operations,1505
+B30235,2023-07,2023-07-08,Hartley & Poole (accountants),Professional fees,Finance,3010
+B30236,2023-07,2023-07-19,Insurance (Vantage Mutual),Professional fees,Finance,2297
+B30237,2023-07,2023-07-11,Corporate card: travel and meals,Travel and entertainment,Sales,7303
+B30238,2023-08,2023-08-26,Amazon Web Services,Hosting,Product & Engineering,30807
+B30239,2023-08,2023-08-04,Datadog,Hosting,Product & Engineering,2312
+B30240,2023-08,2023-08-18,GitHub,Software,Product & Engineering,917
+B30241,2023-08,2023-08-18,Sentry,Software,Product & Engineering,494
+B30242,2023-08,2023-08-03,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1100
+B30243,2023-08,2023-08-08,Figma,Software,Product & Engineering,359
+B30244,2023-08,2023-08-04,HubSpot,Software,Marketing,4146
+B30245,2023-08,2023-08-02,Zendesk,Software,Support,2472
+B30246,2023-08,2023-08-26,Intercom,Software,Support,1714
+B30247,2023-08,2023-08-13,Slack,Software,People & Operations,837
+B30248,2023-08,2023-08-08,Google Workspace,Software,People & Operations,702
+B30249,2023-08,2023-08-19,Zoom,Software,People & Operations,510
+B30250,2023-08,2023-08-21,Notion,Software,People & Operations,415
+B30251,2023-08,2023-08-09,1Password,Software,People & Operations,247
+B30252,2023-08,2023-08-10,Loom,Software,People & Operations,303
+B30253,2023-08,2023-08-27,Gong,Software,Sales,2193
+B30254,2023-08,2023-08-15,ZoomInfo,Software,Sales,1914
+B30255,2023-08,2023-08-16,DocuSign,Software,Sales,431
+B30256,2023-08,2023-08-10,Calendly,Software,Sales,151
+B30257,2023-08,2023-08-09,Clearbit,Software,Marketing,1435
+B30258,2023-08,2023-08-09,QuickBooks Online,Software,Finance,247
+B30259,2023-08,2023-08-24,Expensify,Software,Finance,335
+B30260,2023-08,2023-08-04,Gusto,Software,People & Operations,550
+B30261,2023-08,2023-08-25,Google Ads,Marketing programs,Marketing,10151
+B30262,2023-08,2023-08-01,LinkedIn Ads,Marketing programs,Marketing,8973
+B30263,2023-08,2023-08-01,Inkwell Studio (content agency),Marketing programs,Marketing,4044
+B30264,2023-08,2023-08-08,Semrush,Marketing programs,Marketing,384
+B30265,2023-08,2023-08-01,G2,Marketing programs,Marketing,2200
+B30266,2023-08,2023-08-27,Webinar platform (ON24),Marketing programs,Marketing,1049
+B30267,2023-08,2023-08-26,Regus (Austin office),Rent and office,People & Operations,11003
+B30268,2023-08,2023-08-12,Office supplies and services,Rent and office,People & Operations,1515
+B30269,2023-08,2023-08-02,Hartley & Poole (accountants),Professional fees,Finance,3030
+B30270,2023-08,2023-08-19,Insurance (Vantage Mutual),Professional fees,Finance,2312
+B30271,2023-08,2023-08-09,Thorne Legal,Professional fees,Finance,1814
+B30272,2023-08,2023-08-08,Corporate card: travel and meals,Travel and entertainment,Sales,6820
+B30273,2023-09,2023-09-12,Amazon Web Services,Hosting,Product & Engineering,31296
+B30274,2023-09,2023-09-06,Datadog,Hosting,Product & Engineering,2328
+B30275,2023-09,2023-09-03,GitHub,Software,Product & Engineering,923
+B30276,2023-09,2023-09-08,Sentry,Software,Product & Engineering,498
+B30277,2023-09,2023-09-25,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1108
+B30278,2023-09,2023-09-22,Figma,Software,Product & Engineering,361
+B30279,2023-09,2023-09-06,HubSpot,Software,Marketing,4174
+B30280,2023-09,2023-09-11,Zendesk,Software,Support,2488
+B30281,2023-09,2023-09-09,Intercom,Software,Support,1726
+B30282,2023-09,2023-09-23,Slack,Software,People & Operations,843
+B30283,2023-09,2023-09-08,Google Workspace,Software,People & Operations,706
+B30284,2023-09,2023-09-16,Zoom,Software,People & Operations,514
+B30285,2023-09,2023-09-06,Notion,Software,People & Operations,417
+B30286,2023-09,2023-09-09,1Password,Software,People & Operations,249
+B30287,2023-09,2023-09-04,Loom,Software,People & Operations,305
+B30288,2023-09,2023-09-19,Gong,Software,Sales,2207
+B30289,2023-09,2023-09-16,ZoomInfo,Software,Sales,1926
+B30290,2023-09,2023-09-22,DocuSign,Software,Sales,433
+B30291,2023-09,2023-09-12,Calendly,Software,Sales,153
+B30292,2023-09,2023-09-21,Clearbit,Software,Marketing,1445
+B30293,2023-09,2023-09-20,QuickBooks Online,Software,Finance,249
+B30294,2023-09,2023-09-14,Expensify,Software,Finance,337
+B30295,2023-09,2023-09-12,Gusto,Software,People & Operations,554
+B30296,2023-09,2023-09-03,Google Ads,Marketing programs,Marketing,11638
+B30297,2023-09,2023-09-22,LinkedIn Ads,Marketing programs,Marketing,9307
+B30298,2023-09,2023-09-23,Inkwell Studio (content agency),Marketing programs,Marketing,4537
+B30299,2023-09,2023-09-01,Semrush,Marketing programs,Marketing,414
+B30300,2023-09,2023-09-17,G2,Marketing programs,Marketing,1700
+B30301,2023-09,2023-09-09,Webinar platform (ON24),Marketing programs,Marketing,1134
+B30302,2023-09,2023-09-20,Regus (Austin office),Rent and office,People & Operations,11077
+B30303,2023-09,2023-09-05,Office supplies and services,Rent and office,People & Operations,1525
+B30304,2023-09,2023-09-12,Hartley & Poole (accountants),Professional fees,Finance,3050
+B30305,2023-09,2023-09-12,Insurance (Vantage Mutual),Professional fees,Finance,2328
+B30306,2023-09,2023-09-13,Trade shows and sponsorships,Marketing programs,Marketing,26862
+B30307,2023-09,2023-09-04,Corporate card: travel and meals,Travel and entertainment,Sales,9344
+B30308,2023-09,2023-09-15,Recruitment fees,Professional fees,People & Operations,11037
+B30309,2023-10,2023-10-16,Amazon Web Services,Hosting,Product & Engineering,32050
+B30310,2023-10,2023-10-15,Datadog,Hosting,Product & Engineering,2343
+B30311,2023-10,2023-10-22,GitHub,Software,Product & Engineering,929
+B30312,2023-10,2023-10-19,Sentry,Software,Product & Engineering,501
+B30313,2023-10,2023-10-04,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1115
+B30314,2023-10,2023-10-09,Figma,Software,Product & Engineering,364
+B30315,2023-10,2023-10-15,HubSpot,Software,Marketing,4202
+B30316,2023-10,2023-10-04,Zendesk,Software,Support,2505
+B30317,2023-10,2023-10-14,Intercom,Software,Support,1737
+B30318,2023-10,2023-10-16,Slack,Software,People & Operations,848
+B30319,2023-10,2023-10-17,Google Workspace,Software,People & Operations,711
+B30320,2023-10,2023-10-24,Zoom,Software,People & Operations,517
+B30321,2023-10,2023-10-07,Notion,Software,People & Operations,420
+B30322,2023-10,2023-10-03,1Password,Software,People & Operations,250
+B30323,2023-10,2023-10-06,Loom,Software,People & Operations,307
+B30324,2023-10,2023-10-15,Gong,Software,Sales,2222
+B30325,2023-10,2023-10-27,ZoomInfo,Software,Sales,1939
+B30326,2023-10,2023-10-04,DocuSign,Software,Sales,436
+B30327,2023-10,2023-10-16,Calendly,Software,Sales,154
+B30328,2023-10,2023-10-09,Clearbit,Software,Marketing,1454
+B30329,2023-10,2023-10-24,QuickBooks Online,Software,Finance,250
+B30330,2023-10,2023-10-22,Expensify,Software,Finance,339
+B30331,2023-10,2023-10-19,Gusto,Software,People & Operations,558
+B30332,2023-10,2023-10-09,Google Ads,Marketing programs,Marketing,11716
+B30333,2023-10,2023-10-10,LinkedIn Ads,Marketing programs,Marketing,8416
+B30334,2023-10,2023-10-09,Inkwell Studio (content agency),Marketing programs,Marketing,4108
+B30335,2023-10,2023-10-07,Semrush,Marketing programs,Marketing,414
+B30336,2023-10,2023-10-22,G2,Marketing programs,Marketing,2117
+B30337,2023-10,2023-10-15,Webinar platform (ON24),Marketing programs,Marketing,1023
+B30338,2023-10,2023-10-17,Regus (Austin office),Rent and office,People & Operations,11150
+B30339,2023-10,2023-10-16,Office supplies and services,Rent and office,People & Operations,1535
+B30340,2023-10,2023-10-02,Hartley & Poole (accountants),Professional fees,Finance,3070
+B30341,2023-10,2023-10-20,Insurance (Vantage Mutual),Professional fees,Finance,2343
+B30342,2023-10,2023-10-04,Thorne Legal,Professional fees,Finance,9027
+B30343,2023-10,2023-10-11,Corporate card: travel and meals,Travel and entertainment,Sales,11385
+B30344,2023-11,2023-11-01,Amazon Web Services,Hosting,Product & Engineering,31482
+B30345,2023-11,2023-11-25,Datadog,Hosting,Product & Engineering,2359
+B30346,2023-11,2023-11-26,GitHub,Software,Product & Engineering,935
+B30347,2023-11,2023-11-24,Sentry,Software,Product & Engineering,504
+B30348,2023-11,2023-11-06,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1122
+B30349,2023-11,2023-11-15,Figma,Software,Product & Engineering,366
+B30350,2023-11,2023-11-21,HubSpot,Software,Marketing,4229
+B30351,2023-11,2023-11-16,Zendesk,Software,Support,2521
+B30352,2023-11,2023-11-08,Intercom,Software,Support,1749
+B30353,2023-11,2023-11-22,Slack,Software,People & Operations,854
+B30354,2023-11,2023-11-14,Google Workspace,Software,People & Operations,716
+B30355,2023-11,2023-11-08,Zoom,Software,People & Operations,521
+B30356,2023-11,2023-11-03,Notion,Software,People & Operations,423
+B30357,2023-11,2023-11-13,1Password,Software,People & Operations,252
+B30358,2023-11,2023-11-02,Loom,Software,People & Operations,309
+B30359,2023-11,2023-11-07,Gong,Software,Sales,2237
+B30360,2023-11,2023-11-27,ZoomInfo,Software,Sales,1952
+B30361,2023-11,2023-11-20,DocuSign,Software,Sales,439
+B30362,2023-11,2023-11-27,Calendly,Software,Sales,155
+B30363,2023-11,2023-11-21,Clearbit,Software,Marketing,1464
+B30364,2023-11,2023-11-24,QuickBooks Online,Software,Finance,252
+B30365,2023-11,2023-11-17,Expensify,Software,Finance,342
+B30366,2023-11,2023-11-26,Gusto,Software,People & Operations,561
+B30367,2023-11,2023-11-12,Google Ads,Marketing programs,Marketing,12566
+B30368,2023-11,2023-11-24,LinkedIn Ads,Marketing programs,Marketing,9159
+B30369,2023-11,2023-11-14,Inkwell Studio (content agency),Marketing programs,Marketing,4834
+B30370,2023-11,2023-11-02,Semrush,Marketing programs,Marketing,402
+B30371,2023-11,2023-11-19,G2,Marketing programs,Marketing,2003
+B30372,2023-11,2023-11-22,Webinar platform (ON24),Marketing programs,Marketing,1079
+B30373,2023-11,2023-11-04,Regus (Austin office),Rent and office,People & Operations,11224
+B30374,2023-11,2023-11-15,Office supplies and services,Rent and office,People & Operations,1545
+B30375,2023-11,2023-11-16,Hartley & Poole (accountants),Professional fees,Finance,3091
+B30376,2023-11,2023-11-11,Insurance (Vantage Mutual),Professional fees,Finance,2359
+B30377,2023-11,2023-11-05,Trade shows and sponsorships,Marketing programs,Marketing,31731
+B30378,2023-11,2023-11-10,Corporate card: travel and meals,Travel and entertainment,Sales,10443
+B30379,2023-11,2023-11-06,Recruitment fees,Professional fees,People & Operations,12724
+B30380,2023-12,2023-12-15,Amazon Web Services,Hosting,Product & Engineering,31408
+B30381,2023-12,2023-12-10,Datadog,Hosting,Product & Engineering,2374
+B30382,2023-12,2023-12-01,GitHub,Software,Product & Engineering,941
+B30383,2023-12,2023-12-04,Sentry,Software,Product & Engineering,508
+B30384,2023-12,2023-12-09,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1130
+B30385,2023-12,2023-12-22,Figma,Software,Product & Engineering,368
+B30386,2023-12,2023-12-19,HubSpot,Software,Marketing,4257
+B30387,2023-12,2023-12-14,Zendesk,Software,Support,2538
+B30388,2023-12,2023-12-13,Intercom,Software,Support,1760
+B30389,2023-12,2023-12-10,Slack,Software,People & Operations,860
+B30390,2023-12,2023-12-12,Google Workspace,Software,People & Operations,720
+B30391,2023-12,2023-12-01,Zoom,Software,People & Operations,524
+B30392,2023-12,2023-12-07,Notion,Software,People & Operations,426
+B30393,2023-12,2023-12-20,1Password,Software,People & Operations,254
+B30394,2023-12,2023-12-26,Loom,Software,People & Operations,311
+B30395,2023-12,2023-12-10,Gong,Software,Sales,2251
+B30396,2023-12,2023-12-27,ZoomInfo,Software,Sales,1965
+B30397,2023-12,2023-12-12,DocuSign,Software,Sales,442
+B30398,2023-12,2023-12-08,Calendly,Software,Sales,156
+B30399,2023-12,2023-12-10,Clearbit,Software,Marketing,1474
+B30400,2023-12,2023-12-01,QuickBooks Online,Software,Finance,254
+B30401,2023-12,2023-12-01,Expensify,Software,Finance,344
+B30402,2023-12,2023-12-05,Gusto,Software,People & Operations,565
+B30403,2023-12,2023-12-24,Google Ads,Marketing programs,Marketing,11982
+B30404,2023-12,2023-12-11,LinkedIn Ads,Marketing programs,Marketing,9501
+B30405,2023-12,2023-12-07,Inkwell Studio (content agency),Marketing programs,Marketing,5054
+B30406,2023-12,2023-12-19,Semrush,Marketing programs,Marketing,392
+B30407,2023-12,2023-12-13,G2,Marketing programs,Marketing,1932
+B30408,2023-12,2023-12-09,Webinar platform (ON24),Marketing programs,Marketing,949
+B30409,2023-12,2023-12-20,Regus (Austin office),Rent and office,People & Operations,11298
+B30410,2023-12,2023-12-25,Office supplies and services,Rent and office,People & Operations,1555
+B30411,2023-12,2023-12-25,Hartley & Poole (accountants),Professional fees,Finance,3111
+B30412,2023-12,2023-12-27,Insurance (Vantage Mutual),Professional fees,Finance,2374
+B30413,2023-12,2023-12-10,Corporate card: travel and meals,Travel and entertainment,Sales,5715
+B30414,2023-12,2023-12-27,Recruitment fees,Professional fees,People & Operations,11105
+B30415,2024-01,2024-01-11,Amazon Web Services,Hosting,Product & Engineering,32476
+B30416,2024-01,2024-01-07,Datadog,Hosting,Product & Engineering,2390
+B30417,2024-01,2024-01-03,GitHub,Software,Product & Engineering,948
+B30418,2024-01,2024-01-27,Sentry,Software,Product & Engineering,511
+B30419,2024-01,2024-01-25,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1137
+B30420,2024-01,2024-01-23,Figma,Software,Product & Engineering,371
+B30421,2024-01,2024-01-21,HubSpot,Software,Marketing,4285
+B30422,2024-01,2024-01-07,Zendesk,Software,Support,2554
+B30423,2024-01,2024-01-26,Intercom,Software,Support,1772
+B30424,2024-01,2024-01-20,Slack,Software,People & Operations,865
+B30425,2024-01,2024-01-14,Google Workspace,Software,People & Operations,725
+B30426,2024-01,2024-01-22,Zoom,Software,People & Operations,527
+B30427,2024-01,2024-01-23,Notion,Software,People & Operations,428
+B30428,2024-01,2024-01-25,1Password,Software,People & Operations,255
+B30429,2024-01,2024-01-03,Loom,Software,People & Operations,313
+B30430,2024-01,2024-01-18,Gong,Software,Sales,2266
+B30431,2024-01,2024-01-09,ZoomInfo,Software,Sales,1978
+B30432,2024-01,2024-01-02,DocuSign,Software,Sales,445
+B30433,2024-01,2024-01-03,Calendly,Software,Sales,157
+B30434,2024-01,2024-01-02,Clearbit,Software,Marketing,1483
+B30435,2024-01,2024-01-19,Drift,Software,Marketing,1978
+B30436,2024-01,2024-01-09,QuickBooks Online,Software,Finance,255
+B30437,2024-01,2024-01-11,Expensify,Software,Finance,346
+B30438,2024-01,2024-01-08,Gusto,Software,People & Operations,569
+B30439,2024-01,2024-01-21,Google Ads,Marketing programs,Marketing,13726
+B30440,2024-01,2024-01-22,LinkedIn Ads,Marketing programs,Marketing,8681
+B30441,2024-01,2024-01-17,Inkwell Studio (content agency),Marketing programs,Marketing,4971
+B30442,2024-01,2024-01-15,Semrush,Marketing programs,Marketing,367
+B30443,2024-01,2024-01-14,G2,Marketing programs,Marketing,2136
+B30444,2024-01,2024-01-11,Webinar platform (ON24),Marketing programs,Marketing,1176
+B30445,2024-01,2024-01-04,Regus (Austin office),Rent and office,People & Operations,11371
+B30446,2024-01,2024-01-01,Office supplies and services,Rent and office,People & Operations,1566
+B30447,2024-01,2024-01-17,Hartley & Poole (accountants),Professional fees,Finance,3131
+B30448,2024-01,2024-01-27,Insurance (Vantage Mutual),Professional fees,Finance,2390
+B30449,2024-01,2024-01-18,Corporate card: travel and meals,Travel and entertainment,Sales,9988
+B30450,2024-02,2024-02-17,Amazon Web Services,Hosting,Product & Engineering,33990
+B30451,2024-02,2024-02-24,Datadog,Hosting,Product & Engineering,2405
+B30452,2024-02,2024-02-01,GitHub,Software,Product & Engineering,954
+B30453,2024-02,2024-02-05,Sentry,Software,Product & Engineering,514
+B30454,2024-02,2024-02-07,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1144
+B30455,2024-02,2024-02-12,Figma,Software,Product & Engineering,373
+B30456,2024-02,2024-02-13,HubSpot,Software,Marketing,4313
+B30457,2024-02,2024-02-05,Zendesk,Software,Support,2571
+B30458,2024-02,2024-02-25,Intercom,Software,Support,1783
+B30459,2024-02,2024-02-04,Slack,Software,People & Operations,871
+B30460,2024-02,2024-02-10,Google Workspace,Software,People & Operations,730
+B30461,2024-02,2024-02-02,Zoom,Software,People & Operations,531
+B30462,2024-02,2024-02-16,Notion,Software,People & Operations,431
+B30463,2024-02,2024-02-11,1Password,Software,People & Operations,257
+B30464,2024-02,2024-02-05,Loom,Software,People & Operations,315
+B30465,2024-02,2024-02-08,Gong,Software,Sales,2281
+B30466,2024-02,2024-02-17,ZoomInfo,Software,Sales,1990
+B30467,2024-02,2024-02-05,Apollo,Software,Sales,912
+B30468,2024-02,2024-02-27,DocuSign,Software,Sales,448
+B30469,2024-02,2024-02-21,Calendly,Software,Sales,158
+B30470,2024-02,2024-02-12,Clearbit,Software,Marketing,1493
+B30471,2024-02,2024-02-04,Drift,Software,Marketing,1990
+B30472,2024-02,2024-02-12,QuickBooks Online,Software,Finance,257
+B30473,2024-02,2024-02-05,Expensify,Software,Finance,348
+B30474,2024-02,2024-02-13,Gusto,Software,People & Operations,572
+B30475,2024-02,2024-02-12,Google Ads,Marketing programs,Marketing,12797
+B30476,2024-02,2024-02-14,LinkedIn Ads,Marketing programs,Marketing,8624
+B30477,2024-02,2024-02-06,Inkwell Studio (content agency),Marketing programs,Marketing,5528
+B30478,2024-02,2024-02-12,Semrush,Marketing programs,Marketing,392
+B30479,2024-02,2024-02-05,G2,Marketing programs,Marketing,1715
+B30480,2024-02,2024-02-27,Webinar platform (ON24),Marketing programs,Marketing,921
+B30481,2024-02,2024-02-27,Regus (Austin office),Rent and office,People & Operations,11445
+B30482,2024-02,2024-02-21,Office supplies and services,Rent and office,People & Operations,1576
+B30483,2024-02,2024-02-24,Hartley & Poole (accountants),Professional fees,Finance,3151
+B30484,2024-02,2024-02-11,Insurance (Vantage Mutual),Professional fees,Finance,2405
+B30485,2024-02,2024-02-17,Corporate card: travel and meals,Travel and entertainment,Sales,10380
+B30486,2024-02,2024-02-25,Recruitment fees,Professional fees,People & Operations,9105
+B30487,2024-03,2024-03-21,Amazon Web Services,Hosting,Product & Engineering,33602
+B30488,2024-03,2024-03-04,Datadog,Hosting,Product & Engineering,2421
+B30489,2024-03,2024-03-10,GitHub,Software,Product & Engineering,960
+B30490,2024-03,2024-03-09,Sentry,Software,Product & Engineering,517
+B30491,2024-03,2024-03-17,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1152
+B30492,2024-03,2024-03-22,Figma,Software,Product & Engineering,376
+B30493,2024-03,2024-03-13,HubSpot,Software,Marketing,4340
+B30494,2024-03,2024-03-21,Zendesk,Software,Support,2587
+B30495,2024-03,2024-03-08,Intercom,Software,Support,1795
+B30496,2024-03,2024-03-03,Slack,Software,People & Operations,876
+B30497,2024-03,2024-03-20,Google Workspace,Software,People & Operations,735
+B30498,2024-03,2024-03-25,Zoom,Software,People & Operations,534
+B30499,2024-03,2024-03-26,Notion,Software,People & Operations,434
+B30500,2024-03,2024-03-18,1Password,Software,People & Operations,259
+B30501,2024-03,2024-03-14,Loom,Software,People & Operations,317
+B30502,2024-03,2024-03-13,Gong,Software,Sales,2295
+B30503,2024-03,2024-03-01,ZoomInfo,Software,Sales,2003
+B30504,2024-03,2024-03-07,Apollo,Software,Sales,918
+B30505,2024-03,2024-03-16,DocuSign,Software,Sales,451
+B30506,2024-03,2024-03-20,Calendly,Software,Sales,159
+B30507,2024-03,2024-03-05,Clearbit,Software,Marketing,1502
+B30508,2024-03,2024-03-16,Drift,Software,Marketing,2003
+B30509,2024-03,2024-03-08,QuickBooks Online,Software,Finance,259
+B30510,2024-03,2024-03-24,Expensify,Software,Finance,351
+B30511,2024-03,2024-03-09,Gusto,Software,People & Operations,576
+B30512,2024-03,2024-03-26,Google Ads,Marketing programs,Marketing,11937
+B30513,2024-03,2024-03-13,LinkedIn Ads,Marketing programs,Marketing,7917
+B30514,2024-03,2024-03-19,Inkwell Studio (content agency),Marketing programs,Marketing,5175
+B30515,2024-03,2024-03-09,Semrush,Marketing programs,Marketing,343
+B30516,2024-03,2024-03-15,G2,Marketing programs,Marketing,2139
+B30517,2024-03,2024-03-07,Webinar platform (ON24),Marketing programs,Marketing,962
+B30518,2024-03,2024-03-08,Regus (Austin office),Rent and office,People & Operations,11518
+B30519,2024-03,2024-03-20,Office supplies and services,Rent and office,People & Operations,1586
+B30520,2024-03,2024-03-07,Hartley & Poole (accountants),Professional fees,Finance,3172
+B30521,2024-03,2024-03-05,Insurance (Vantage Mutual),Professional fees,Finance,2421
+B30522,2024-03,2024-03-08,Trade shows and sponsorships,Marketing programs,Marketing,33759
+B30523,2024-03,2024-03-11,Mercer Abbott LLP (audit),Professional fees,Finance,38100
+B30524,2024-03,2024-03-06,Thorne Legal,Professional fees,Finance,3886
+B30525,2024-03,2024-03-09,Corporate card: travel and meals,Travel and entertainment,Sales,11631
+B30526,2024-04,2024-04-13,Amazon Web Services,Hosting,Product & Engineering,34602
+B30527,2024-04,2024-04-16,Datadog,Hosting,Product & Engineering,2436
+B30528,2024-04,2024-04-06,GitHub,Software,Product & Engineering,966
+B30529,2024-04,2024-04-15,Sentry,Software,Product & Engineering,521
+B30530,2024-04,2024-04-23,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1159
+B30531,2024-04,2024-04-14,Figma,Software,Product & Engineering,378
+B30532,2024-04,2024-04-25,HubSpot,Software,Marketing,4368
+B30533,2024-04,2024-04-11,Zendesk,Software,Support,2604
+B30534,2024-04,2024-04-09,Intercom,Software,Support,1806
+B30535,2024-04,2024-04-08,Slack,Software,People & Operations,882
+B30536,2024-04,2024-04-08,Google Workspace,Software,People & Operations,739
+B30537,2024-04,2024-04-20,Zoom,Software,People & Operations,538
+B30538,2024-04,2024-04-11,Notion,Software,People & Operations,437
+B30539,2024-04,2024-04-15,1Password,Software,People & Operations,260
+B30540,2024-04,2024-04-24,Loom,Software,People & Operations,319
+B30541,2024-04,2024-04-24,Gong,Software,Sales,2310
+B30542,2024-04,2024-04-02,ZoomInfo,Software,Sales,2016
+B30543,2024-04,2024-04-22,Apollo,Software,Sales,924
+B30544,2024-04,2024-04-20,DocuSign,Software,Sales,454
+B30545,2024-04,2024-04-08,Calendly,Software,Sales,160
+B30546,2024-04,2024-04-25,Clearbit,Software,Marketing,1512
+B30547,2024-04,2024-04-11,Drift,Software,Marketing,2016
+B30548,2024-04,2024-04-23,QuickBooks Online,Software,Finance,260
+B30549,2024-04,2024-04-17,Expensify,Software,Finance,353
+B30550,2024-04,2024-04-16,Gusto,Software,People & Operations,580
+B30551,2024-04,2024-04-06,Google Ads,Marketing programs,Marketing,11197
+B30552,2024-04,2024-04-12,LinkedIn Ads,Marketing programs,Marketing,7883
+B30553,2024-04,2024-04-01,Inkwell Studio (content agency),Marketing programs,Marketing,4411
+B30554,2024-04,2024-04-13,Semrush,Marketing programs,Marketing,431
+B30555,2024-04,2024-04-06,G2,Marketing programs,Marketing,2230
+B30556,2024-04,2024-04-27,Webinar platform (ON24),Marketing programs,Marketing,1128
+B30557,2024-04,2024-04-14,Regus (Austin office),Rent and office,People & Operations,11592
+B30558,2024-04,2024-04-01,Office supplies and services,Rent and office,People & Operations,1596
+B30559,2024-04,2024-04-04,Hartley & Poole (accountants),Professional fees,Finance,3192
+B30560,2024-04,2024-04-22,Insurance (Vantage Mutual),Professional fees,Finance,2436
+B30561,2024-04,2024-04-20,Thorne Legal,Professional fees,Finance,7414
+B30562,2024-04,2024-04-08,Corporate card: travel and meals,Travel and entertainment,Sales,7341
+B30563,2024-04,2024-04-19,Recruitment fees,Professional fees,People & Operations,3601
+B30564,2024-05,2024-05-12,Amazon Web Services,Hosting,Product & Engineering,35568
+B30565,2024-05,2024-05-10,Datadog,Hosting,Product & Engineering,2451
+B30566,2024-05,2024-05-27,GitHub,Software,Product & Engineering,972
+B30567,2024-05,2024-05-04,Sentry,Software,Product & Engineering,524
+B30568,2024-05,2024-05-18,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1167
+B30569,2024-05,2024-05-15,Figma,Software,Product & Engineering,380
+B30570,2024-05,2024-05-21,HubSpot,Software,Marketing,4396
+B30571,2024-05,2024-05-05,Zendesk,Software,Support,2621
+B30572,2024-05,2024-05-03,Intercom,Software,Support,1817
+B30573,2024-05,2024-05-07,Slack,Software,People & Operations,888
+B30574,2024-05,2024-05-24,Google Workspace,Software,People & Operations,744
+B30575,2024-05,2024-05-15,Zoom,Software,People & Operations,541
+B30576,2024-05,2024-05-16,Notion,Software,People & Operations,440
+B30577,2024-05,2024-05-16,1Password,Software,People & Operations,262
+B30578,2024-05,2024-05-12,Loom,Software,People & Operations,321
+B30579,2024-05,2024-05-12,Gong,Software,Sales,2325
+B30580,2024-05,2024-05-24,ZoomInfo,Software,Sales,2029
+B30581,2024-05,2024-05-06,Apollo,Software,Sales,930
+B30582,2024-05,2024-05-25,DocuSign,Software,Sales,456
+B30583,2024-05,2024-05-03,Calendly,Software,Sales,161
+B30584,2024-05,2024-05-16,Clearbit,Software,Marketing,1522
+B30585,2024-05,2024-05-07,Drift,Software,Marketing,2029
+B30586,2024-05,2024-05-13,QuickBooks Online,Software,Finance,262
+B30587,2024-05,2024-05-26,Expensify,Software,Finance,355
+B30588,2024-05,2024-05-05,Gusto,Software,People & Operations,583
+B30589,2024-05,2024-05-13,Google Ads,Marketing programs,Marketing,11478
+B30590,2024-05,2024-05-03,LinkedIn Ads,Marketing programs,Marketing,8500
+B30591,2024-05,2024-05-03,Inkwell Studio (content agency),Marketing programs,Marketing,4184
+B30592,2024-05,2024-05-24,Semrush,Marketing programs,Marketing,349
+B30593,2024-05,2024-05-24,G2,Marketing programs,Marketing,1923
+B30594,2024-05,2024-05-23,Webinar platform (ON24),Marketing programs,Marketing,1058
+B30595,2024-05,2024-05-27,Regus (Austin office),Rent and office,People & Operations,11666
+B30596,2024-05,2024-05-04,Office supplies and services,Rent and office,People & Operations,1606
+B30597,2024-05,2024-05-02,Hartley & Poole (accountants),Professional fees,Finance,3212
+B30598,2024-05,2024-05-12,Insurance (Vantage Mutual),Professional fees,Finance,2451
+B30599,2024-05,2024-05-06,Corporate card: travel and meals,Travel and entertainment,Sales,10513
+B30600,2024-06,2024-06-12,Amazon Web Services,Hosting,Product & Engineering,34068
+B30601,2024-06,2024-06-26,Datadog,Hosting,Product & Engineering,2467
+B30602,2024-06,2024-06-02,GitHub,Software,Product & Engineering,978
+B30603,2024-06,2024-06-16,Sentry,Software,Product & Engineering,527
+B30604,2024-06,2024-06-10,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1174
+B30605,2024-06,2024-06-27,Figma,Software,Product & Engineering,383
+B30606,2024-06,2024-06-26,HubSpot,Software,Marketing,4423
+B30607,2024-06,2024-06-11,Zendesk,Software,Support,2637
+B30608,2024-06,2024-06-03,Intercom,Software,Support,1829
+B30609,2024-06,2024-06-04,Slack,Software,People & Operations,893
+B30610,2024-06,2024-06-26,Google Workspace,Software,People & Operations,749
+B30611,2024-06,2024-06-26,Zoom,Software,People & Operations,544
+B30612,2024-06,2024-06-10,Notion,Software,People & Operations,442
+B30613,2024-06,2024-06-23,1Password,Software,People & Operations,264
+B30614,2024-06,2024-06-22,Loom,Software,People & Operations,323
+B30615,2024-06,2024-06-22,Gong,Software,Sales,2339
+B30616,2024-06,2024-06-14,ZoomInfo,Software,Sales,2042
+B30617,2024-06,2024-06-12,Apollo,Software,Sales,936
+B30618,2024-06,2024-06-09,DocuSign,Software,Sales,459
+B30619,2024-06,2024-06-13,Calendly,Software,Sales,162
+B30620,2024-06,2024-06-13,Clearbit,Software,Marketing,1531
+B30621,2024-06,2024-06-20,Drift,Software,Marketing,2042
+B30622,2024-06,2024-06-23,QuickBooks Online,Software,Finance,264
+B30623,2024-06,2024-06-20,Expensify,Software,Finance,357
+B30624,2024-06,2024-06-11,Gusto,Software,People & Operations,587
+B30625,2024-06,2024-06-04,Google Ads,Marketing programs,Marketing,13645
+B30626,2024-06,2024-06-06,LinkedIn Ads,Marketing programs,Marketing,7717
+B30627,2024-06,2024-06-19,Inkwell Studio (content agency),Marketing programs,Marketing,5256
+B30628,2024-06,2024-06-14,Semrush,Marketing programs,Marketing,469
+B30629,2024-06,2024-06-23,G2,Marketing programs,Marketing,1853
+B30630,2024-06,2024-06-17,Webinar platform (ON24),Marketing programs,Marketing,1163
+B30631,2024-06,2024-06-08,Regus (Austin office),Rent and office,People & Operations,11739
+B30632,2024-06,2024-06-19,Office supplies and services,Rent and office,People & Operations,1616
+B30633,2024-06,2024-06-08,Hartley & Poole (accountants),Professional fees,Finance,3233
+B30634,2024-06,2024-06-20,Insurance (Vantage Mutual),Professional fees,Finance,2467
+B30635,2024-06,2024-06-17,Trade shows and sponsorships,Marketing programs,Marketing,35296
+B30636,2024-06,2024-06-01,Thorne Legal,Professional fees,Finance,7330
+B30637,2024-06,2024-06-07,Corporate card: travel and meals,Travel and entertainment,Sales,10359
+B30638,2024-06,2024-06-03,Recruitment fees,Professional fees,People & Operations,12615
+B30639,2024-07,2024-07-07,Amazon Web Services,Hosting,Product & Engineering,34508
+B30640,2024-07,2024-07-14,Datadog,Hosting,Product & Engineering,2482
+B30641,2024-07,2024-07-11,GitHub,Software,Product & Engineering,984
+B30642,2024-07,2024-07-12,Sentry,Software,Product & Engineering,531
+B30643,2024-07,2024-07-23,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1181
+B30644,2024-07,2024-07-10,Figma,Software,Product & Engineering,385
+B30645,2024-07,2024-07-27,HubSpot,Software,Marketing,4451
+B30646,2024-07,2024-07-02,Zendesk,Software,Support,2654
+B30647,2024-07,2024-07-04,Intercom,Software,Support,1840
+B30648,2024-07,2024-07-27,Slack,Software,People & Operations,899
+B30649,2024-07,2024-07-05,Google Workspace,Software,People & Operations,753
+B30650,2024-07,2024-07-14,Zoom,Software,People & Operations,548
+B30651,2024-07,2024-07-12,Notion,Software,People & Operations,445
+B30652,2024-07,2024-07-01,1Password,Software,People & Operations,265
+B30653,2024-07,2024-07-05,Loom,Software,People & Operations,325
+B30654,2024-07,2024-07-10,Gong,Software,Sales,2354
+B30655,2024-07,2024-07-07,ZoomInfo,Software,Sales,2054
+B30656,2024-07,2024-07-16,Apollo,Software,Sales,942
+B30657,2024-07,2024-07-15,DocuSign,Software,Sales,462
+B30658,2024-07,2024-07-02,Calendly,Software,Sales,163
+B30659,2024-07,2024-07-05,Clearbit,Software,Marketing,1541
+B30660,2024-07,2024-07-02,Drift,Software,Marketing,2054
+B30661,2024-07,2024-07-26,QuickBooks Online,Software,Finance,265
+B30662,2024-07,2024-07-24,Expensify,Software,Finance,360
+B30663,2024-07,2024-07-20,Gusto,Software,People & Operations,591
+B30664,2024-07,2024-07-06,Google Ads,Marketing programs,Marketing,13880
+B30665,2024-07,2024-07-10,LinkedIn Ads,Marketing programs,Marketing,9707
+B30666,2024-07,2024-07-08,Inkwell Studio (content agency),Marketing programs,Marketing,4928
+B30667,2024-07,2024-07-20,Semrush,Marketing programs,Marketing,359
+B30668,2024-07,2024-07-09,G2,Marketing programs,Marketing,1807
+B30669,2024-07,2024-07-18,Webinar platform (ON24),Marketing programs,Marketing,1095
+B30670,2024-07,2024-07-01,Regus (Austin office),Rent and office,People & Operations,11813
+B30671,2024-07,2024-07-24,Office supplies and services,Rent and office,People & Operations,1626
+B30672,2024-07,2024-07-12,Hartley & Poole (accountants),Professional fees,Finance,3253
+B30673,2024-07,2024-07-21,Insurance (Vantage Mutual),Professional fees,Finance,2482
+B30674,2024-07,2024-07-19,Corporate card: travel and meals,Travel and entertainment,Sales,9280
+B30675,2024-07,2024-07-11,Recruitment fees,Professional fees,People & Operations,2328
+B30676,2024-08,2024-08-22,Amazon Web Services,Hosting,Product & Engineering,34510
+B30677,2024-08,2024-08-07,Datadog,Hosting,Product & Engineering,2498
+B30678,2024-08,2024-08-03,GitHub,Software,Product & Engineering,991
+B30679,2024-08,2024-08-14,Sentry,Software,Product & Engineering,534
+B30680,2024-08,2024-08-01,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1189
+B30681,2024-08,2024-08-23,Figma,Software,Product & Engineering,388
+B30682,2024-08,2024-08-04,HubSpot,Software,Marketing,4479
+B30683,2024-08,2024-08-27,Zendesk,Software,Support,2670
+B30684,2024-08,2024-08-20,Intercom,Software,Support,1852
+B30685,2024-08,2024-08-11,Slack,Software,People & Operations,904
+B30686,2024-08,2024-08-25,Google Workspace,Software,People & Operations,758
+B30687,2024-08,2024-08-20,Zoom,Software,People & Operations,551
+B30688,2024-08,2024-08-10,Notion,Software,People & Operations,448
+B30689,2024-08,2024-08-03,1Password,Software,People & Operations,267
+B30690,2024-08,2024-08-10,Loom,Software,People & Operations,327
+B30691,2024-08,2024-08-02,Gong,Software,Sales,2369
+B30692,2024-08,2024-08-21,ZoomInfo,Software,Sales,2067
+B30693,2024-08,2024-08-19,Apollo,Software,Sales,947
+B30694,2024-08,2024-08-16,DocuSign,Software,Sales,465
+B30695,2024-08,2024-08-23,Calendly,Software,Sales,164
+B30696,2024-08,2024-08-02,Clearbit,Software,Marketing,1550
+B30697,2024-08,2024-08-25,Drift,Software,Marketing,2067
+B30698,2024-08,2024-08-08,QuickBooks Online,Software,Finance,267
+B30699,2024-08,2024-08-12,Expensify,Software,Finance,362
+B30700,2024-08,2024-08-04,Gusto,Software,People & Operations,594
+B30701,2024-08,2024-08-03,Google Ads,Marketing programs,Marketing,13679
+B30702,2024-08,2024-08-16,LinkedIn Ads,Marketing programs,Marketing,9966
+B30703,2024-08,2024-08-01,Inkwell Studio (content agency),Marketing programs,Marketing,4673
+B30704,2024-08,2024-08-01,Semrush,Marketing programs,Marketing,376
+B30705,2024-08,2024-08-27,G2,Marketing programs,Marketing,2083
+B30706,2024-08,2024-08-06,Webinar platform (ON24),Marketing programs,Marketing,956
+B30707,2024-08,2024-08-12,Regus (Austin office),Rent and office,People & Operations,11886
+B30708,2024-08,2024-08-04,Office supplies and services,Rent and office,People & Operations,1637
+B30709,2024-08,2024-08-13,Hartley & Poole (accountants),Professional fees,Finance,3273
+B30710,2024-08,2024-08-05,Insurance (Vantage Mutual),Professional fees,Finance,2498
+B30711,2024-08,2024-08-13,Thorne Legal,Professional fees,Finance,4783
+B30712,2024-08,2024-08-22,Corporate card: travel and meals,Travel and entertainment,Sales,7089
+B30713,2024-08,2024-08-18,Recruitment fees,Professional fees,People & Operations,3961
+B30714,2024-09,2024-09-10,Amazon Web Services,Hosting,Product & Engineering,33962
+B30715,2024-09,2024-09-10,Datadog,Hosting,Product & Engineering,2513
+B30716,2024-09,2024-09-01,GitHub,Software,Product & Engineering,997
+B30717,2024-09,2024-09-05,Sentry,Software,Product & Engineering,537
+B30718,2024-09,2024-09-26,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1196
+B30719,2024-09,2024-09-11,Figma,Software,Product & Engineering,390
+B30720,2024-09,2024-09-22,HubSpot,Software,Marketing,4507
+B30721,2024-09,2024-09-02,Zendesk,Software,Support,2687
+B30722,2024-09,2024-09-02,Intercom,Software,Support,1863
+B30723,2024-09,2024-09-18,Slack,Software,People & Operations,910
+B30724,2024-09,2024-09-26,Google Workspace,Software,People & Operations,763
+B30725,2024-09,2024-09-06,Zoom,Software,People & Operations,555
+B30726,2024-09,2024-09-07,Notion,Software,People & Operations,451
+B30727,2024-09,2024-09-11,1Password,Software,People & Operations,269
+B30728,2024-09,2024-09-09,Loom,Software,People & Operations,329
+B30729,2024-09,2024-09-15,Gong,Software,Sales,2383
+B30730,2024-09,2024-09-01,ZoomInfo,Software,Sales,2080
+B30731,2024-09,2024-09-06,Apollo,Software,Sales,953
+B30732,2024-09,2024-09-22,DocuSign,Software,Sales,468
+B30733,2024-09,2024-09-15,Calendly,Software,Sales,165
+B30734,2024-09,2024-09-24,Clearbit,Software,Marketing,1560
+B30735,2024-09,2024-09-16,Drift,Software,Marketing,2080
+B30736,2024-09,2024-09-12,QuickBooks Online,Software,Finance,269
+B30737,2024-09,2024-09-08,Expensify,Software,Finance,364
+B30738,2024-09,2024-09-25,Gusto,Software,People & Operations,598
+B30739,2024-09,2024-09-03,Google Ads,Marketing programs,Marketing,11941
+B30740,2024-09,2024-09-13,LinkedIn Ads,Marketing programs,Marketing,9061
+B30741,2024-09,2024-09-27,Inkwell Studio (content agency),Marketing programs,Marketing,5006
+B30742,2024-09,2024-09-05,Semrush,Marketing programs,Marketing,396
+B30743,2024-09,2024-09-02,G2,Marketing programs,Marketing,1845
+B30744,2024-09,2024-09-08,Webinar platform (ON24),Marketing programs,Marketing,1001
+B30745,2024-09,2024-09-06,Regus (Austin office),Rent and office,People & Operations,11960
+B30746,2024-09,2024-09-10,Office supplies and services,Rent and office,People & Operations,1647
+B30747,2024-09,2024-09-16,Hartley & Poole (accountants),Professional fees,Finance,3293
+B30748,2024-09,2024-09-16,Insurance (Vantage Mutual),Professional fees,Finance,2513
+B30749,2024-09,2024-09-26,Trade shows and sponsorships,Marketing programs,Marketing,33709
+B30750,2024-09,2024-09-25,Corporate card: travel and meals,Travel and entertainment,Sales,6445
+B30751,2024-10,2024-10-12,Amazon Web Services,Hosting,Product & Engineering,34637
+B30752,2024-10,2024-10-27,Datadog,Hosting,Product & Engineering,2529
+B30753,2024-10,2024-10-13,GitHub,Software,Product & Engineering,1003
+B30754,2024-10,2024-10-05,Sentry,Software,Product & Engineering,541
+B30755,2024-10,2024-10-01,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1203
+B30756,2024-10,2024-10-03,Figma,Software,Product & Engineering,392
+B30757,2024-10,2024-10-13,HubSpot,Software,Marketing,4534
+B30758,2024-10,2024-10-21,Zendesk,Software,Support,2703
+B30759,2024-10,2024-10-09,Intercom,Software,Support,1875
+B30760,2024-10,2024-10-22,Slack,Software,People & Operations,916
+B30761,2024-10,2024-10-09,Google Workspace,Software,People & Operations,767
+B30762,2024-10,2024-10-02,Zoom,Software,People & Operations,558
+B30763,2024-10,2024-10-19,Notion,Software,People & Operations,453
+B30764,2024-10,2024-10-27,1Password,Software,People & Operations,270
+B30765,2024-10,2024-10-25,Loom,Software,People & Operations,331
+B30766,2024-10,2024-10-20,Gong,Software,Sales,2398
+B30767,2024-10,2024-10-13,ZoomInfo,Software,Sales,2093
+B30768,2024-10,2024-10-15,Apollo,Software,Sales,959
+B30769,2024-10,2024-10-19,DocuSign,Software,Sales,471
+B30770,2024-10,2024-10-06,Calendly,Software,Sales,166
+B30771,2024-10,2024-10-14,Clearbit,Software,Marketing,1570
+B30772,2024-10,2024-10-03,QuickBooks Online,Software,Finance,270
+B30773,2024-10,2024-10-21,Expensify,Software,Finance,366
+B30774,2024-10,2024-10-17,Gusto,Software,People & Operations,602
+B30775,2024-10,2024-10-06,Google Ads,Marketing programs,Marketing,11652
+B30776,2024-10,2024-10-25,LinkedIn Ads,Marketing programs,Marketing,8221
+B30777,2024-10,2024-10-18,Inkwell Studio (content agency),Marketing programs,Marketing,5753
+B30778,2024-10,2024-10-11,Semrush,Marketing programs,Marketing,407
+B30779,2024-10,2024-10-03,G2,Marketing programs,Marketing,2202
+B30780,2024-10,2024-10-23,Webinar platform (ON24),Marketing programs,Marketing,1290
+B30781,2024-10,2024-10-08,Regus (Austin office),Rent and office,People & Operations,12034
+B30782,2024-10,2024-10-24,Office supplies and services,Rent and office,People & Operations,1657
+B30783,2024-10,2024-10-14,Hartley & Poole (accountants),Professional fees,Finance,3314
+B30784,2024-10,2024-10-05,Insurance (Vantage Mutual),Professional fees,Finance,2529
+B30785,2024-10,2024-10-11,Thorne Legal,Professional fees,Finance,7190
+B30786,2024-10,2024-10-26,Corporate card: travel and meals,Travel and entertainment,Sales,9131
+B30787,2024-11,2024-11-07,Amazon Web Services,Hosting,Product & Engineering,35196
+B30788,2024-11,2024-11-24,Datadog,Hosting,Product & Engineering,2544
+B30789,2024-11,2024-11-22,GitHub,Software,Product & Engineering,1009
+B30790,2024-11,2024-11-22,Sentry,Software,Product & Engineering,544
+B30791,2024-11,2024-11-01,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1211
+B30792,2024-11,2024-11-01,Figma,Software,Product & Engineering,395
+B30793,2024-11,2024-11-25,HubSpot,Software,Marketing,4562
+B30794,2024-11,2024-11-08,Zendesk,Software,Support,2720
+B30795,2024-11,2024-11-13,Intercom,Software,Support,1886
+B30796,2024-11,2024-11-21,Slack,Software,People & Operations,921
+B30797,2024-11,2024-11-26,Google Workspace,Software,People & Operations,772
+B30798,2024-11,2024-11-05,Zoom,Software,People & Operations,561
+B30799,2024-11,2024-11-12,Notion,Software,People & Operations,456
+B30800,2024-11,2024-11-01,1Password,Software,People & Operations,272
+B30801,2024-11,2024-11-19,Loom,Software,People & Operations,333
+B30802,2024-11,2024-11-11,Gong,Software,Sales,2413
+B30803,2024-11,2024-11-14,ZoomInfo,Software,Sales,2106
+B30804,2024-11,2024-11-26,Apollo,Software,Sales,965
+B30805,2024-11,2024-11-19,DocuSign,Software,Sales,474
+B30806,2024-11,2024-11-14,Calendly,Software,Sales,167
+B30807,2024-11,2024-11-19,Clearbit,Software,Marketing,1579
+B30808,2024-11,2024-11-07,QuickBooks Online,Software,Finance,272
+B30809,2024-11,2024-11-23,Expensify,Software,Finance,368
+B30810,2024-11,2024-11-02,Gusto,Software,People & Operations,605
+B30811,2024-11,2024-11-18,Google Ads,Marketing programs,Marketing,14172
+B30812,2024-11,2024-11-25,LinkedIn Ads,Marketing programs,Marketing,8765
+B30813,2024-11,2024-11-16,Inkwell Studio (content agency),Marketing programs,Marketing,4711
+B30814,2024-11,2024-11-22,Semrush,Marketing programs,Marketing,458
+B30815,2024-11,2024-11-25,G2,Marketing programs,Marketing,2063
+B30816,2024-11,2024-11-07,Webinar platform (ON24),Marketing programs,Marketing,1294
+B30817,2024-11,2024-11-23,Regus (Austin office),Rent and office,People & Operations,12107
+B30818,2024-11,2024-11-07,Office supplies and services,Rent and office,People & Operations,1667
+B30819,2024-11,2024-11-13,Hartley & Poole (accountants),Professional fees,Finance,3334
+B30820,2024-11,2024-11-19,Insurance (Vantage Mutual),Professional fees,Finance,2544
+B30821,2024-11,2024-11-18,Trade shows and sponsorships,Marketing programs,Marketing,24975
+B30822,2024-11,2024-11-18,Corporate card: travel and meals,Travel and entertainment,Sales,8777
+B30823,2024-12,2024-12-23,Amazon Web Services,Hosting,Product & Engineering,34716
+B30824,2024-12,2024-12-04,Datadog,Hosting,Product & Engineering,2560
+B30825,2024-12,2024-12-01,GitHub,Software,Product & Engineering,1015
+B30826,2024-12,2024-12-15,Sentry,Software,Product & Engineering,547
+B30827,2024-12,2024-12-18,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1218
+B30828,2024-12,2024-12-23,Figma,Software,Product & Engineering,397
+B30829,2024-12,2024-12-08,HubSpot,Software,Marketing,4590
+B30830,2024-12,2024-12-08,Zendesk,Software,Support,2736
+B30831,2024-12,2024-12-04,Intercom,Software,Support,1898
+B30832,2024-12,2024-12-05,Slack,Software,People & Operations,927
+B30833,2024-12,2024-12-11,Google Workspace,Software,People & Operations,777
+B30834,2024-12,2024-12-26,Zoom,Software,People & Operations,565
+B30835,2024-12,2024-12-11,Notion,Software,People & Operations,459
+B30836,2024-12,2024-12-19,1Password,Software,People & Operations,274
+B30837,2024-12,2024-12-12,Loom,Software,People & Operations,335
+B30838,2024-12,2024-12-24,Gong,Software,Sales,2427
+B30839,2024-12,2024-12-22,ZoomInfo,Software,Sales,2118
+B30840,2024-12,2024-12-27,Apollo,Software,Sales,971
+B30841,2024-12,2024-12-18,DocuSign,Software,Sales,477
+B30842,2024-12,2024-12-12,Calendly,Software,Sales,168
+B30843,2024-12,2024-12-21,Clearbit,Software,Marketing,1589
+B30844,2024-12,2024-12-01,QuickBooks Online,Software,Finance,274
+B30845,2024-12,2024-12-01,Expensify,Software,Finance,371
+B30846,2024-12,2024-12-14,Gusto,Software,People & Operations,609
+B30847,2024-12,2024-12-11,Google Ads,Marketing programs,Marketing,13101
+B30848,2024-12,2024-12-01,LinkedIn Ads,Marketing programs,Marketing,9404
+B30849,2024-12,2024-12-03,Inkwell Studio (content agency),Marketing programs,Marketing,5150
+B30850,2024-12,2024-12-24,Semrush,Marketing programs,Marketing,393
+B30851,2024-12,2024-12-18,G2,Marketing programs,Marketing,2193
+B30852,2024-12,2024-12-07,Webinar platform (ON24),Marketing programs,Marketing,1299
+B30853,2024-12,2024-12-01,Regus (Austin office),Rent and office,People & Operations,12181
+B30854,2024-12,2024-12-14,Office supplies and services,Rent and office,People & Operations,1677
+B30855,2024-12,2024-12-06,Hartley & Poole (accountants),Professional fees,Finance,3354
+B30856,2024-12,2024-12-24,Insurance (Vantage Mutual),Professional fees,Finance,2560
+B30857,2024-12,2024-12-27,Corporate card: travel and meals,Travel and entertainment,Sales,8462
+B30858,2025-01,2025-01-24,Amazon Web Services,Hosting,Product & Engineering,33976
+B30859,2025-01,2025-01-08,Datadog,Hosting,Product & Engineering,2575
+B30860,2025-01,2025-01-15,GitHub,Software,Product & Engineering,1021
+B30861,2025-01,2025-01-02,Sentry,Software,Product & Engineering,551
+B30862,2025-01,2025-01-02,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1225
+B30863,2025-01,2025-01-20,Figma,Software,Product & Engineering,400
+B30864,2025-01,2025-01-20,HubSpot,Software,Marketing,4618
+B30865,2025-01,2025-01-06,Zendesk,Software,Support,2753
+B30866,2025-01,2025-01-19,Intercom,Software,Support,1909
+B30867,2025-01,2025-01-02,Slack,Software,People & Operations,932
+B30868,2025-01,2025-01-19,Google Workspace,Software,People & Operations,781
+B30869,2025-01,2025-01-19,Zoom,Software,People & Operations,568
+B30870,2025-01,2025-01-02,Notion,Software,People & Operations,462
+B30871,2025-01,2025-01-18,1Password,Software,People & Operations,275
+B30872,2025-01,2025-01-17,Loom,Software,People & Operations,337
+B30873,2025-01,2025-01-07,Gong,Software,Sales,2442
+B30874,2025-01,2025-01-05,ZoomInfo,Software,Sales,2131
+B30875,2025-01,2025-01-13,Apollo,Software,Sales,977
+B30876,2025-01,2025-01-05,DocuSign,Software,Sales,480
+B30877,2025-01,2025-01-26,Calendly,Software,Sales,169
+B30878,2025-01,2025-01-23,Clearbit,Software,Marketing,1598
+B30879,2025-01,2025-01-15,QuickBooks Online,Software,Finance,275
+B30880,2025-01,2025-01-22,Expensify,Software,Finance,373
+B30881,2025-01,2025-01-01,Gusto,Software,People & Operations,613
+B30882,2025-01,2025-01-21,Google Ads,Marketing programs,Marketing,11448
+B30883,2025-01,2025-01-19,LinkedIn Ads,Marketing programs,Marketing,10256
+B30884,2025-01,2025-01-24,Inkwell Studio (content agency),Marketing programs,Marketing,5491
+B30885,2025-01,2025-01-24,Semrush,Marketing programs,Marketing,447
+B30886,2025-01,2025-01-14,G2,Marketing programs,Marketing,2445
+B30887,2025-01,2025-01-06,Webinar platform (ON24),Marketing programs,Marketing,1104
+B30888,2025-01,2025-01-10,Regus (Austin office),Rent and office,People & Operations,12254
+B30889,2025-01,2025-01-11,Office supplies and services,Rent and office,People & Operations,1687
+B30890,2025-01,2025-01-24,Hartley & Poole (accountants),Professional fees,Finance,3374
+B30891,2025-01,2025-01-05,Insurance (Vantage Mutual),Professional fees,Finance,2575
+B30892,2025-01,2025-01-18,Thorne Legal,Professional fees,Finance,2510
+B30893,2025-01,2025-01-14,Corporate card: travel and meals,Travel and entertainment,Sales,8393
+B30894,2025-01,2025-01-26,Recruitment fees,Professional fees,People & Operations,11679
+B30895,2025-02,2025-02-02,Amazon Web Services,Hosting,Product & Engineering,34568
+B30896,2025-02,2025-02-18,Datadog,Hosting,Product & Engineering,2591
+B30897,2025-02,2025-02-17,GitHub,Software,Product & Engineering,1027
+B30898,2025-02,2025-02-24,Sentry,Software,Product & Engineering,554
+B30899,2025-02,2025-02-19,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1233
+B30900,2025-02,2025-02-10,Figma,Software,Product & Engineering,402
+B30901,2025-02,2025-02-23,HubSpot,Software,Marketing,4645
+B30902,2025-02,2025-02-19,Zendesk,Software,Support,2769
+B30903,2025-02,2025-02-10,Intercom,Software,Support,1921
+B30904,2025-02,2025-02-07,Slack,Software,People & Operations,938
+B30905,2025-02,2025-02-19,Google Workspace,Software,People & Operations,786
+B30906,2025-02,2025-02-11,Zoom,Software,People & Operations,572
+B30907,2025-02,2025-02-22,Notion,Software,People & Operations,465
+B30908,2025-02,2025-02-12,1Password,Software,People & Operations,277
+B30909,2025-02,2025-02-07,Loom,Software,People & Operations,339
+B30910,2025-02,2025-02-04,Gong,Software,Sales,2457
+B30911,2025-02,2025-02-17,ZoomInfo,Software,Sales,2144
+B30912,2025-02,2025-02-19,Apollo,Software,Sales,983
+B30913,2025-02,2025-02-22,DocuSign,Software,Sales,482
+B30914,2025-02,2025-02-27,Calendly,Software,Sales,170
+B30915,2025-02,2025-02-07,Clearbit,Software,Marketing,1608
+B30916,2025-02,2025-02-20,QuickBooks Online,Software,Finance,277
+B30917,2025-02,2025-02-21,Expensify,Software,Finance,375
+B30918,2025-02,2025-02-25,Gusto,Software,People & Operations,616
+B30919,2025-02,2025-02-12,Google Ads,Marketing programs,Marketing,14128
+B30920,2025-02,2025-02-23,LinkedIn Ads,Marketing programs,Marketing,9891
+B30921,2025-02,2025-02-13,Inkwell Studio (content agency),Marketing programs,Marketing,5484
+B30922,2025-02,2025-02-12,Semrush,Marketing programs,Marketing,377
+B30923,2025-02,2025-02-27,G2,Marketing programs,Marketing,2047
+B30924,2025-02,2025-02-23,Webinar platform (ON24),Marketing programs,Marketing,1327
+B30925,2025-02,2025-02-21,Regus (Austin office),Rent and office,People & Operations,12328
+B30926,2025-02,2025-02-19,Office supplies and services,Rent and office,People & Operations,1697
+B30927,2025-02,2025-02-26,Hartley & Poole (accountants),Professional fees,Finance,3395
+B30928,2025-02,2025-02-26,Insurance (Vantage Mutual),Professional fees,Finance,2591
+B30929,2025-02,2025-02-24,Corporate card: travel and meals,Travel and entertainment,Sales,11385
+B30930,2025-03,2025-03-06,Amazon Web Services,Hosting,Product & Engineering,35502
+B30931,2025-03,2025-03-16,Datadog,Hosting,Product & Engineering,2606
+B30932,2025-03,2025-03-11,GitHub,Software,Product & Engineering,1033
+B30933,2025-03,2025-03-17,Sentry,Software,Product & Engineering,557
+B30934,2025-03,2025-03-13,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1240
+B30935,2025-03,2025-03-13,Figma,Software,Product & Engineering,404
+B30936,2025-03,2025-03-18,HubSpot,Software,Marketing,4673
+B30937,2025-03,2025-03-15,Zendesk,Software,Support,2786
+B30938,2025-03,2025-03-08,Intercom,Software,Support,1932
+B30939,2025-03,2025-03-22,Slack,Software,People & Operations,944
+B30940,2025-03,2025-03-16,Google Workspace,Software,People & Operations,791
+B30941,2025-03,2025-03-01,Zoom,Software,People & Operations,575
+B30942,2025-03,2025-03-25,Notion,Software,People & Operations,467
+B30943,2025-03,2025-03-25,1Password,Software,People & Operations,279
+B30944,2025-03,2025-03-27,Loom,Software,People & Operations,341
+B30945,2025-03,2025-03-27,Gong,Software,Sales,2471
+B30946,2025-03,2025-03-23,ZoomInfo,Software,Sales,2157
+B30947,2025-03,2025-03-05,Apollo,Software,Sales,989
+B30948,2025-03,2025-03-24,DocuSign,Software,Sales,485
+B30949,2025-03,2025-03-05,Calendly,Software,Sales,171
+B30950,2025-03,2025-03-03,Clearbit,Software,Marketing,1618
+B30951,2025-03,2025-03-15,QuickBooks Online,Software,Finance,279
+B30952,2025-03,2025-03-04,Expensify,Software,Finance,377
+B30953,2025-03,2025-03-02,Gusto,Software,People & Operations,620
+B30954,2025-03,2025-03-09,Google Ads,Marketing programs,Marketing,12257
+B30955,2025-03,2025-03-26,LinkedIn Ads,Marketing programs,Marketing,8420
+B30956,2025-03,2025-03-20,Inkwell Studio (content agency),Marketing programs,Marketing,5888
+B30957,2025-03,2025-03-08,Semrush,Marketing programs,Marketing,469
+B30958,2025-03,2025-03-03,G2,Marketing programs,Marketing,2264
+B30959,2025-03,2025-03-10,Webinar platform (ON24),Marketing programs,Marketing,1063
+B30960,2025-03,2025-03-27,Regus (Austin office),Rent and office,People & Operations,12402
+B30961,2025-03,2025-03-04,Office supplies and services,Rent and office,People & Operations,1707
+B30962,2025-03,2025-03-05,Hartley & Poole (accountants),Professional fees,Finance,3415
+B30963,2025-03,2025-03-04,Insurance (Vantage Mutual),Professional fees,Finance,2606
+B30964,2025-03,2025-03-14,Trade shows and sponsorships,Marketing programs,Marketing,31840
+B30965,2025-03,2025-03-05,Mercer Abbott LLP (audit),Professional fees,Finance,39900
+B30966,2025-03,2025-03-06,Thorne Legal,Professional fees,Finance,2954
+B30967,2025-03,2025-03-20,Corporate card: travel and meals,Travel and entertainment,Sales,8526
+B30968,2025-04,2025-04-17,Amazon Web Services,Hosting,Product & Engineering,35619
+B30969,2025-04,2025-04-22,Datadog,Hosting,Product & Engineering,2622
+B30970,2025-04,2025-04-22,GitHub,Software,Product & Engineering,1040
+B30971,2025-04,2025-04-04,Sentry,Software,Product & Engineering,560
+B30972,2025-04,2025-04-14,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1248
+B30973,2025-04,2025-04-04,Figma,Software,Product & Engineering,407
+B30974,2025-04,2025-04-12,HubSpot,Software,Marketing,4701
+B30975,2025-04,2025-04-19,Zendesk,Software,Support,2802
+B30976,2025-04,2025-04-16,Intercom,Software,Support,1944
+B30977,2025-04,2025-04-03,Slack,Software,People & Operations,949
+B30978,2025-04,2025-04-10,Google Workspace,Software,People & Operations,796
+B30979,2025-04,2025-04-12,Zoom,Software,People & Operations,579
+B30980,2025-04,2025-04-27,Notion,Software,People & Operations,470
+B30981,2025-04,2025-04-08,1Password,Software,People & Operations,280
+B30982,2025-04,2025-04-03,Loom,Software,People & Operations,344
+B30983,2025-04,2025-04-01,Gong,Software,Sales,2486
+B30984,2025-04,2025-04-09,ZoomInfo,Software,Sales,2170
+B30985,2025-04,2025-04-07,Apollo,Software,Sales,994
+B30986,2025-04,2025-04-23,DocuSign,Software,Sales,488
+B30987,2025-04,2025-04-25,Calendly,Software,Sales,172
+B30988,2025-04,2025-04-25,Clearbit,Software,Marketing,1627
+B30989,2025-04,2025-04-14,QuickBooks Online,Software,Finance,280
+B30990,2025-04,2025-04-04,Expensify,Software,Finance,380
+B30991,2025-04,2025-04-09,Gusto,Software,People & Operations,624
+B30992,2025-04,2025-04-27,Google Ads,Marketing programs,Marketing,11167
+B30993,2025-04,2025-04-12,LinkedIn Ads,Marketing programs,Marketing,9811
+B30994,2025-04,2025-04-01,Inkwell Studio (content agency),Marketing programs,Marketing,5893
+B30995,2025-04,2025-04-02,Semrush,Marketing programs,Marketing,467
+B30996,2025-04,2025-04-09,G2,Marketing programs,Marketing,1981
+B30997,2025-04,2025-04-16,Webinar platform (ON24),Marketing programs,Marketing,1338
+B30998,2025-04,2025-04-20,Regus (Austin office),Rent and office,People & Operations,12475
+B30999,2025-04,2025-04-23,Office supplies and services,Rent and office,People & Operations,1718
+B31000,2025-04,2025-04-14,Hartley & Poole (accountants),Professional fees,Finance,3435
+B31001,2025-04,2025-04-26,Insurance (Vantage Mutual),Professional fees,Finance,2622
+B31002,2025-04,2025-04-20,Thorne Legal,Professional fees,Finance,3779
+B31003,2025-04,2025-04-18,Corporate card: travel and meals,Travel and entertainment,Sales,11112
+B31004,2025-05,2025-05-03,Amazon Web Services,Hosting,Product & Engineering,35120
+B31005,2025-05,2025-05-17,Datadog,Hosting,Product & Engineering,2637
+B31006,2025-05,2025-05-04,GitHub,Software,Product & Engineering,1046
+B31007,2025-05,2025-05-21,Sentry,Software,Product & Engineering,564
+B31008,2025-05,2025-05-23,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1255
+B31009,2025-05,2025-05-14,Figma,Software,Product & Engineering,409
+B31010,2025-05,2025-05-27,HubSpot,Software,Marketing,4729
+B31011,2025-05,2025-05-11,Zendesk,Software,Support,2819
+B31012,2025-05,2025-05-23,Intercom,Software,Support,1955
+B31013,2025-05,2025-05-25,Slack,Software,People & Operations,955
+B31014,2025-05,2025-05-01,Google Workspace,Software,People & Operations,800
+B31015,2025-05,2025-05-01,Zoom,Software,People & Operations,582
+B31016,2025-05,2025-05-22,Notion,Software,People & Operations,473
+B31017,2025-05,2025-05-04,1Password,Software,People & Operations,282
+B31018,2025-05,2025-05-03,Loom,Software,People & Operations,346
+B31019,2025-05,2025-05-11,Gong,Software,Sales,2501
+B31020,2025-05,2025-05-13,ZoomInfo,Software,Sales,2182
+B31021,2025-05,2025-05-17,Apollo,Software,Sales,1000
+B31022,2025-05,2025-05-01,DocuSign,Software,Sales,491
+B31023,2025-05,2025-05-19,Calendly,Software,Sales,173
+B31024,2025-05,2025-05-14,Clearbit,Software,Marketing,1637
+B31025,2025-05,2025-05-08,Paidly,Software,Finance,1364
+B31026,2025-05,2025-05-26,QuickBooks Online,Software,Finance,282
+B31027,2025-05,2025-05-10,Expensify,Software,Finance,382
+B31028,2025-05,2025-05-26,Gusto,Software,People & Operations,627
+B31029,2025-05,2025-05-25,Google Ads,Marketing programs,Marketing,14701
+B31030,2025-05,2025-05-07,LinkedIn Ads,Marketing programs,Marketing,8498
+B31031,2025-05,2025-05-16,Inkwell Studio (content agency),Marketing programs,Marketing,5394
+B31032,2025-05,2025-05-08,Semrush,Marketing programs,Marketing,430
+B31033,2025-05,2025-05-22,G2,Marketing programs,Marketing,1895
+B31034,2025-05,2025-05-06,Webinar platform (ON24),Marketing programs,Marketing,1324
+B31035,2025-05,2025-05-11,Regus (Austin office),Rent and office,People & Operations,12549
+B31036,2025-05,2025-05-05,Office supplies and services,Rent and office,People & Operations,1728
+B31037,2025-05,2025-05-11,Hartley & Poole (accountants),Professional fees,Finance,3455
+B31038,2025-05,2025-05-01,Insurance (Vantage Mutual),Professional fees,Finance,2637
+B31039,2025-05,2025-05-13,Corporate card: travel and meals,Travel and entertainment,Sales,9592
+B31040,2025-06,2025-06-03,Amazon Web Services,Hosting,Product & Engineering,37446
+B31041,2025-06,2025-06-25,Datadog,Hosting,Product & Engineering,2653
+B31042,2025-06,2025-06-10,GitHub,Software,Product & Engineering,1052
+B31043,2025-06,2025-06-21,Sentry,Software,Product & Engineering,567
+B31044,2025-06,2025-06-03,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1262
+B31045,2025-06,2025-06-19,Figma,Software,Product & Engineering,412
+B31046,2025-06,2025-06-15,HubSpot,Software,Marketing,4756
+B31047,2025-06,2025-06-23,Zendesk,Software,Support,2835
+B31048,2025-06,2025-06-04,Intercom,Software,Support,1967
+B31049,2025-06,2025-06-20,Slack,Software,People & Operations,960
+B31050,2025-06,2025-06-03,Google Workspace,Software,People & Operations,805
+B31051,2025-06,2025-06-24,Zoom,Software,People & Operations,585
+B31052,2025-06,2025-06-21,Notion,Software,People & Operations,476
+B31053,2025-06,2025-06-17,1Password,Software,People & Operations,284
+B31054,2025-06,2025-06-11,Loom,Software,People & Operations,348
+B31055,2025-06,2025-06-20,Gong,Software,Sales,2515
+B31056,2025-06,2025-06-06,ZoomInfo,Software,Sales,2195
+B31057,2025-06,2025-06-10,Apollo,Software,Sales,1006
+B31058,2025-06,2025-06-20,DocuSign,Software,Sales,494
+B31059,2025-06,2025-06-27,Calendly,Software,Sales,174
+B31060,2025-06,2025-06-14,Clearbit,Software,Marketing,1646
+B31061,2025-06,2025-06-01,Paidly,Software,Finance,1372
+B31062,2025-06,2025-06-25,QuickBooks Online,Software,Finance,284
+B31063,2025-06,2025-06-03,Expensify,Software,Finance,384
+B31064,2025-06,2025-06-19,Gusto,Software,People & Operations,631
+B31065,2025-06,2025-06-16,Google Ads,Marketing programs,Marketing,12700
+B31066,2025-06,2025-06-07,LinkedIn Ads,Marketing programs,Marketing,8249
+B31067,2025-06,2025-06-20,Inkwell Studio (content agency),Marketing programs,Marketing,5389
+B31068,2025-06,2025-06-19,Semrush,Marketing programs,Marketing,383
+B31069,2025-06,2025-06-23,G2,Marketing programs,Marketing,2237
+B31070,2025-06,2025-06-23,Webinar platform (ON24),Marketing programs,Marketing,1227
+B31071,2025-06,2025-06-07,Regus (Austin office),Rent and office,People & Operations,12622
+B31072,2025-06,2025-06-01,Office supplies and services,Rent and office,People & Operations,1738
+B31073,2025-06,2025-06-25,Hartley & Poole (accountants),Professional fees,Finance,3476
+B31074,2025-06,2025-06-24,Insurance (Vantage Mutual),Professional fees,Finance,2653
+B31075,2025-06,2025-06-14,Trade shows and sponsorships,Marketing programs,Marketing,33850
+B31076,2025-06,2025-06-08,Corporate card: travel and meals,Travel and entertainment,Sales,9225
+B31077,2025-07,2025-07-12,Amazon Web Services,Hosting,Product & Engineering,37001
+B31078,2025-07,2025-07-22,Datadog,Hosting,Product & Engineering,2668
+B31079,2025-07,2025-07-05,GitHub,Software,Product & Engineering,1058
+B31080,2025-07,2025-07-18,Sentry,Software,Product & Engineering,570
+B31081,2025-07,2025-07-10,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1270
+B31082,2025-07,2025-07-04,Figma,Software,Product & Engineering,414
+B31083,2025-07,2025-07-09,HubSpot,Software,Marketing,4784
+B31084,2025-07,2025-07-02,Zendesk,Software,Support,2852
+B31085,2025-07,2025-07-05,Intercom,Software,Support,1978
+B31086,2025-07,2025-07-04,Slack,Software,People & Operations,966
+B31087,2025-07,2025-07-04,Google Workspace,Software,People & Operations,810
+B31088,2025-07,2025-07-25,Zoom,Software,People & Operations,589
+B31089,2025-07,2025-07-06,Notion,Software,People & Operations,478
+B31090,2025-07,2025-07-04,1Password,Software,People & Operations,285
+B31091,2025-07,2025-07-26,Loom,Software,People & Operations,350
+B31092,2025-07,2025-07-04,Gong,Software,Sales,2530
+B31093,2025-07,2025-07-17,ZoomInfo,Software,Sales,2208
+B31094,2025-07,2025-07-08,Apollo,Software,Sales,1012
+B31095,2025-07,2025-07-08,DocuSign,Software,Sales,497
+B31096,2025-07,2025-07-12,Calendly,Software,Sales,175
+B31097,2025-07,2025-07-02,Clearbit,Software,Marketing,1656
+B31098,2025-07,2025-07-18,QuickBooks Online,Software,Finance,285
+B31099,2025-07,2025-07-19,Expensify,Software,Finance,386
+B31100,2025-07,2025-07-16,Gusto,Software,People & Operations,635
+B31101,2025-07,2025-07-02,Google Ads,Marketing programs,Marketing,13753
+B31102,2025-07,2025-07-27,LinkedIn Ads,Marketing programs,Marketing,8739
+B31103,2025-07,2025-07-20,Inkwell Studio (content agency),Marketing programs,Marketing,5887
+B31104,2025-07,2025-07-17,Semrush,Marketing programs,Marketing,405
+B31105,2025-07,2025-07-11,G2,Marketing programs,Marketing,2404
+B31106,2025-07,2025-07-25,Webinar platform (ON24),Marketing programs,Marketing,1087
+B31107,2025-07,2025-07-08,Regus (Austin office),Rent and office,People & Operations,12696
+B31108,2025-07,2025-07-02,Office supplies and services,Rent and office,People & Operations,1748
+B31109,2025-07,2025-07-18,Hartley & Poole (accountants),Professional fees,Finance,3496
+B31110,2025-07,2025-07-10,Insurance (Vantage Mutual),Professional fees,Finance,2668
+B31111,2025-07,2025-07-24,Thorne Legal,Professional fees,Finance,8167
+B31112,2025-07,2025-07-27,Corporate card: travel and meals,Travel and entertainment,Sales,5243
+B31113,2025-08,2025-08-05,Amazon Web Services,Hosting,Product & Engineering,36841
+B31114,2025-08,2025-08-23,Datadog,Hosting,Product & Engineering,2683
+B31115,2025-08,2025-08-15,GitHub,Software,Product & Engineering,1064
+B31116,2025-08,2025-08-04,Sentry,Software,Product & Engineering,574
+B31117,2025-08,2025-08-24,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1277
+B31118,2025-08,2025-08-05,Figma,Software,Product & Engineering,416
+B31119,2025-08,2025-08-22,HubSpot,Software,Marketing,4812
+B31120,2025-08,2025-08-24,Zendesk,Software,Support,2869
+B31121,2025-08,2025-08-27,Intercom,Software,Support,1989
+B31122,2025-08,2025-08-02,Slack,Software,People & Operations,972
+B31123,2025-08,2025-08-11,Google Workspace,Software,People & Operations,814
+B31124,2025-08,2025-08-08,Zoom,Software,People & Operations,592
+B31125,2025-08,2025-08-10,Notion,Software,People & Operations,481
+B31126,2025-08,2025-08-26,1Password,Software,People & Operations,287
+B31127,2025-08,2025-08-06,Loom,Software,People & Operations,352
+B31128,2025-08,2025-08-17,Gong,Software,Sales,2545
+B31129,2025-08,2025-08-01,ZoomInfo,Software,Sales,2221
+B31130,2025-08,2025-08-20,Apollo,Software,Sales,1018
+B31131,2025-08,2025-08-26,DocuSign,Software,Sales,500
+B31132,2025-08,2025-08-20,Calendly,Software,Sales,176
+B31133,2025-08,2025-08-01,Clearbit,Software,Marketing,1666
+B31134,2025-08,2025-08-12,QuickBooks Online,Software,Finance,287
+B31135,2025-08,2025-08-24,Expensify,Software,Finance,389
+B31136,2025-08,2025-08-16,Gusto,Software,People & Operations,638
+B31137,2025-08,2025-08-01,Google Ads,Marketing programs,Marketing,14567
+B31138,2025-08,2025-08-10,LinkedIn Ads,Marketing programs,Marketing,8805
+B31139,2025-08,2025-08-11,Inkwell Studio (content agency),Marketing programs,Marketing,5128
+B31140,2025-08,2025-08-19,Semrush,Marketing programs,Marketing,450
+B31141,2025-08,2025-08-24,G2,Marketing programs,Marketing,2396
+B31142,2025-08,2025-08-14,Webinar platform (ON24),Marketing programs,Marketing,1150
+B31143,2025-08,2025-08-19,Regus (Austin office),Rent and office,People & Operations,12770
+B31144,2025-08,2025-08-14,Office supplies and services,Rent and office,People & Operations,1758
+B31145,2025-08,2025-08-21,Hartley & Poole (accountants),Professional fees,Finance,3516
+B31146,2025-08,2025-08-16,Insurance (Vantage Mutual),Professional fees,Finance,2683
+B31147,2025-08,2025-08-23,Corporate card: travel and meals,Travel and entertainment,Sales,5457
+B31148,2025-09,2025-09-08,Amazon Web Services,Hosting,Product & Engineering,37075
+B31149,2025-09,2025-09-24,Datadog,Hosting,Product & Engineering,2699
+B31150,2025-09,2025-09-07,GitHub,Software,Product & Engineering,1070
+B31151,2025-09,2025-09-16,Sentry,Software,Product & Engineering,577
+B31152,2025-09,2025-09-23,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1284
+B31153,2025-09,2025-09-13,Figma,Software,Product & Engineering,419
+B31154,2025-09,2025-09-11,HubSpot,Software,Marketing,4839
+B31155,2025-09,2025-09-07,Zendesk,Software,Support,2885
+B31156,2025-09,2025-09-04,Intercom,Software,Support,2001
+B31157,2025-09,2025-09-02,Slack,Software,People & Operations,977
+B31158,2025-09,2025-09-18,Google Workspace,Software,People & Operations,819
+B31159,2025-09,2025-09-23,Zoom,Software,People & Operations,596
+B31160,2025-09,2025-09-14,Notion,Software,People & Operations,484
+B31161,2025-09,2025-09-01,1Password,Software,People & Operations,289
+B31162,2025-09,2025-09-06,Loom,Software,People & Operations,354
+B31163,2025-09,2025-09-03,Gong,Software,Sales,2559
+B31164,2025-09,2025-09-19,ZoomInfo,Software,Sales,2234
+B31165,2025-09,2025-09-22,Apollo,Software,Sales,1024
+B31166,2025-09,2025-09-17,DocuSign,Software,Sales,503
+B31167,2025-09,2025-09-10,Calendly,Software,Sales,177
+B31168,2025-09,2025-09-21,Clearbit,Software,Marketing,1675
+B31169,2025-09,2025-09-17,QuickBooks Online,Software,Finance,289
+B31170,2025-09,2025-09-06,Expensify,Software,Finance,391
+B31171,2025-09,2025-09-06,Gusto,Software,People & Operations,642
+B31172,2025-09,2025-09-12,Google Ads,Marketing programs,Marketing,14007
+B31173,2025-09,2025-09-18,LinkedIn Ads,Marketing programs,Marketing,10848
+B31174,2025-09,2025-09-18,Inkwell Studio (content agency),Marketing programs,Marketing,5907
+B31175,2025-09,2025-09-08,Semrush,Marketing programs,Marketing,488
+B31176,2025-09,2025-09-15,G2,Marketing programs,Marketing,2239
+B31177,2025-09,2025-09-25,Webinar platform (ON24),Marketing programs,Marketing,1069
+B31178,2025-09,2025-09-14,Regus (Austin office),Rent and office,People & Operations,12843
+B31179,2025-09,2025-09-13,Office supplies and services,Rent and office,People & Operations,1768
+B31180,2025-09,2025-09-17,Hartley & Poole (accountants),Professional fees,Finance,3537
+B31181,2025-09,2025-09-25,Insurance (Vantage Mutual),Professional fees,Finance,2699
+B31182,2025-09,2025-09-16,Trade shows and sponsorships,Marketing programs,Marketing,27946
+B31183,2025-09,2025-09-23,Corporate card: travel and meals,Travel and entertainment,Sales,9780
+B31184,2025-10,2025-10-17,Amazon Web Services,Hosting,Product & Engineering,37597
+B31185,2025-10,2025-10-13,Datadog,Hosting,Product & Engineering,2714
+B31186,2025-10,2025-10-02,GitHub,Software,Product & Engineering,1076
+B31187,2025-10,2025-10-26,Sentry,Software,Product & Engineering,580
+B31188,2025-10,2025-10-17,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1292
+B31189,2025-10,2025-10-22,Figma,Software,Product & Engineering,421
+B31190,2025-10,2025-10-19,HubSpot,Software,Marketing,4867
+B31191,2025-10,2025-10-12,Zendesk,Software,Support,2902
+B31192,2025-10,2025-10-14,Intercom,Software,Support,2012
+B31193,2025-10,2025-10-09,Slack,Software,People & Operations,983
+B31194,2025-10,2025-10-19,Google Workspace,Software,People & Operations,824
+B31195,2025-10,2025-10-14,Zoom,Software,People & Operations,599
+B31196,2025-10,2025-10-01,Notion,Software,People & Operations,487
+B31197,2025-10,2025-10-12,1Password,Software,People & Operations,290
+B31198,2025-10,2025-10-03,Loom,Software,People & Operations,356
+B31199,2025-10,2025-10-25,Gong,Software,Sales,2574
+B31200,2025-10,2025-10-10,ZoomInfo,Software,Sales,2246
+B31201,2025-10,2025-10-23,Apollo,Software,Sales,1030
+B31202,2025-10,2025-10-25,DocuSign,Software,Sales,505
+B31203,2025-10,2025-10-04,Calendly,Software,Sales,178
+B31204,2025-10,2025-10-16,Clearbit,Software,Marketing,1685
+B31205,2025-10,2025-10-14,QuickBooks Online,Software,Finance,290
+B31206,2025-10,2025-10-23,Expensify,Software,Finance,393
+B31207,2025-10,2025-10-22,Gusto,Software,People & Operations,646
+B31208,2025-10,2025-10-22,Google Ads,Marketing programs,Marketing,14362
+B31209,2025-10,2025-10-09,LinkedIn Ads,Marketing programs,Marketing,10590
+B31210,2025-10,2025-10-13,Inkwell Studio (content agency),Marketing programs,Marketing,4791
+B31211,2025-10,2025-10-20,Semrush,Marketing programs,Marketing,397
+B31212,2025-10,2025-10-22,G2,Marketing programs,Marketing,2302
+B31213,2025-10,2025-10-11,Webinar platform (ON24),Marketing programs,Marketing,1399
+B31214,2025-10,2025-10-03,Regus (Austin office),Rent and office,People & Operations,12917
+B31215,2025-10,2025-10-12,Office supplies and services,Rent and office,People & Operations,1778
+B31216,2025-10,2025-10-15,Hartley & Poole (accountants),Professional fees,Finance,3557
+B31217,2025-10,2025-10-09,Insurance (Vantage Mutual),Professional fees,Finance,2714
+B31218,2025-10,2025-10-07,Corporate card: travel and meals,Travel and entertainment,Sales,11138
+B31219,2025-11,2025-11-22,Amazon Web Services,Hosting,Product & Engineering,40129
+B31220,2025-11,2025-11-14,Datadog,Hosting,Product & Engineering,2730
+B31221,2025-11,2025-11-25,GitHub,Software,Product & Engineering,1083
+B31222,2025-11,2025-11-09,Sentry,Software,Product & Engineering,584
+B31223,2025-11,2025-11-26,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1299
+B31224,2025-11,2025-11-20,Figma,Software,Product & Engineering,424
+B31225,2025-11,2025-11-14,HubSpot,Software,Marketing,4895
+B31226,2025-11,2025-11-01,Zendesk,Software,Support,2918
+B31227,2025-11,2025-11-10,Intercom,Software,Support,2024
+B31228,2025-11,2025-11-24,Slack,Software,People & Operations,988
+B31229,2025-11,2025-11-14,Google Workspace,Software,People & Operations,828
+B31230,2025-11,2025-11-04,Zoom,Software,People & Operations,602
+B31231,2025-11,2025-11-12,Notion,Software,People & Operations,489
+B31232,2025-11,2025-11-25,1Password,Software,People & Operations,292
+B31233,2025-11,2025-11-01,Loom,Software,People & Operations,358
+B31234,2025-11,2025-11-15,Gong,Software,Sales,2589
+B31235,2025-11,2025-11-10,ZoomInfo,Software,Sales,2259
+B31236,2025-11,2025-11-27,Apollo,Software,Sales,1035
+B31237,2025-11,2025-11-08,DocuSign,Software,Sales,508
+B31238,2025-11,2025-11-13,Calendly,Software,Sales,179
+B31239,2025-11,2025-11-07,Clearbit,Software,Marketing,1694
+B31240,2025-11,2025-11-12,QuickBooks Online,Software,Finance,292
+B31241,2025-11,2025-11-05,Expensify,Software,Finance,395
+B31242,2025-11,2025-11-01,Gusto,Software,People & Operations,650
+B31243,2025-11,2025-11-03,Google Ads,Marketing programs,Marketing,13178
+B31244,2025-11,2025-11-02,LinkedIn Ads,Marketing programs,Marketing,10822
+B31245,2025-11,2025-11-23,Inkwell Studio (content agency),Marketing programs,Marketing,5087
+B31246,2025-11,2025-11-10,Semrush,Marketing programs,Marketing,486
+B31247,2025-11,2025-11-24,G2,Marketing programs,Marketing,2310
+B31248,2025-11,2025-11-15,Webinar platform (ON24),Marketing programs,Marketing,1339
+B31249,2025-11,2025-11-01,Regus (Austin office),Rent and office,People & Operations,12990
+B31250,2025-11,2025-11-04,Office supplies and services,Rent and office,People & Operations,1789
+B31251,2025-11,2025-11-07,Hartley & Poole (accountants),Professional fees,Finance,3577
+B31252,2025-11,2025-11-15,Insurance (Vantage Mutual),Professional fees,Finance,2730
+B31253,2025-11,2025-11-15,Trade shows and sponsorships,Marketing programs,Marketing,27177
+B31254,2025-11,2025-11-14,Thorne Legal,Professional fees,Finance,8307
+B31255,2025-11,2025-11-17,Corporate card: travel and meals,Travel and entertainment,Sales,11391
+B31256,2025-11,2025-11-25,Recruitment fees,Professional fees,People & Operations,13829
+B31257,2025-12,2025-12-09,Amazon Web Services,Hosting,Product & Engineering,41453
+B31258,2025-12,2025-12-13,Datadog,Hosting,Product & Engineering,2745
+B31259,2025-12,2025-12-03,GitHub,Software,Product & Engineering,1089
+B31260,2025-12,2025-12-16,Sentry,Software,Product & Engineering,587
+B31261,2025-12,2025-12-21,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1306
+B31262,2025-12,2025-12-21,Figma,Software,Product & Engineering,426
+B31263,2025-12,2025-12-14,HubSpot,Software,Marketing,4923
+B31264,2025-12,2025-12-03,Zendesk,Software,Support,2935
+B31265,2025-12,2025-12-03,Intercom,Software,Support,2035
+B31266,2025-12,2025-12-22,Slack,Software,People & Operations,994
+B31267,2025-12,2025-12-04,Google Workspace,Software,People & Operations,833
+B31268,2025-12,2025-12-19,Zoom,Software,People & Operations,606
+B31269,2025-12,2025-12-26,Notion,Software,People & Operations,492
+B31270,2025-12,2025-12-03,1Password,Software,People & Operations,293
+B31271,2025-12,2025-12-10,Loom,Software,People & Operations,360
+B31272,2025-12,2025-12-19,Gong,Software,Sales,2603
+B31273,2025-12,2025-12-26,ZoomInfo,Software,Sales,2272
+B31274,2025-12,2025-12-18,Apollo,Software,Sales,1041
+B31275,2025-12,2025-12-17,DocuSign,Software,Sales,511
+B31276,2025-12,2025-12-12,Calendly,Software,Sales,180
+B31277,2025-12,2025-12-16,Clearbit,Software,Marketing,1704
+B31278,2025-12,2025-12-17,QuickBooks Online,Software,Finance,293
+B31279,2025-12,2025-12-02,Expensify,Software,Finance,398
+B31280,2025-12,2025-12-25,Gusto,Software,People & Operations,653
+B31281,2025-12,2025-12-17,Google Ads,Marketing programs,Marketing,15412
+B31282,2025-12,2025-12-10,LinkedIn Ads,Marketing programs,Marketing,10009
+B31283,2025-12,2025-12-22,Inkwell Studio (content agency),Marketing programs,Marketing,4922
+B31284,2025-12,2025-12-04,Semrush,Marketing programs,Marketing,447
+B31285,2025-12,2025-12-01,G2,Marketing programs,Marketing,2295
+B31286,2025-12,2025-12-15,Webinar platform (ON24),Marketing programs,Marketing,1283
+B31287,2025-12,2025-12-07,Regus (Austin office),Rent and office,People & Operations,13064
+B31288,2025-12,2025-12-05,Office supplies and services,Rent and office,People & Operations,1799
+B31289,2025-12,2025-12-26,Hartley & Poole (accountants),Professional fees,Finance,3597
+B31290,2025-12,2025-12-22,Insurance (Vantage Mutual),Professional fees,Finance,2745
+B31291,2025-12,2025-12-07,Corporate card: travel and meals,Travel and entertainment,Sales,10811
+B31292,2025-12,2025-12-05,Recruitment fees,Professional fees,People & Operations,10232
+B31293,2026-01,2026-01-10,Amazon Web Services,Hosting,Product & Engineering,38204
+B31294,2026-01,2026-01-26,Datadog,Hosting,Product & Engineering,2761
+B31295,2026-01,2026-01-07,GitHub,Software,Product & Engineering,1095
+B31296,2026-01,2026-01-15,Sentry,Software,Product & Engineering,590
+B31297,2026-01,2026-01-22,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1314
+B31298,2026-01,2026-01-19,Figma,Software,Product & Engineering,428
+B31299,2026-01,2026-01-19,HubSpot,Software,Marketing,4950
+B31300,2026-01,2026-01-14,Zendesk,Software,Support,2951
+B31301,2026-01,2026-01-25,Intercom,Software,Support,2047
+B31302,2026-01,2026-01-07,Slack,Software,People & Operations,1000
+B31303,2026-01,2026-01-11,Google Workspace,Software,People & Operations,838
+B31304,2026-01,2026-01-25,Zoom,Software,People & Operations,609
+B31305,2026-01,2026-01-14,Notion,Software,People & Operations,495
+B31306,2026-01,2026-01-11,1Password,Software,People & Operations,295
+B31307,2026-01,2026-01-08,Loom,Software,People & Operations,362
+B31308,2026-01,2026-01-10,Gong,Software,Sales,2618
+B31309,2026-01,2026-01-14,ZoomInfo,Software,Sales,2285
+B31310,2026-01,2026-01-25,Apollo,Software,Sales,1047
+B31311,2026-01,2026-01-07,DocuSign,Software,Sales,514
+B31312,2026-01,2026-01-02,Calendly,Software,Sales,181
+B31313,2026-01,2026-01-03,Clearbit,Software,Marketing,1714
+B31314,2026-01,2026-01-03,QuickBooks Online,Software,Finance,295
+B31315,2026-01,2026-01-21,Expensify,Software,Finance,400
+B31316,2026-01,2026-01-11,Gusto,Software,People & Operations,657
+B31317,2026-01,2026-01-11,Google Ads,Marketing programs,Marketing,13318
+B31318,2026-01,2026-01-15,LinkedIn Ads,Marketing programs,Marketing,9684
+B31319,2026-01,2026-01-21,Inkwell Studio (content agency),Marketing programs,Marketing,5211
+B31320,2026-01,2026-01-04,Semrush,Marketing programs,Marketing,449
+B31321,2026-01,2026-01-10,G2,Marketing programs,Marketing,2480
+B31322,2026-01,2026-01-11,Webinar platform (ON24),Marketing programs,Marketing,1090
+B31323,2026-01,2026-01-27,Regus (Austin office),Rent and office,People & Operations,13138
+B31324,2026-01,2026-01-06,Office supplies and services,Rent and office,People & Operations,1809
+B31325,2026-01,2026-01-20,Hartley & Poole (accountants),Professional fees,Finance,3618
+B31326,2026-01,2026-01-26,Insurance (Vantage Mutual),Professional fees,Finance,2761
+B31327,2026-01,2026-01-06,Thorne Legal,Professional fees,Finance,4725
+B31328,2026-01,2026-01-19,Corporate card: travel and meals,Travel and entertainment,Sales,9807
+B31329,2026-01,2026-01-03,Recruitment fees,Professional fees,People & Operations,2793
+B31330,2026-02,2026-02-21,Amazon Web Services,Hosting,Product & Engineering,41734
+B31331,2026-02,2026-02-26,Datadog,Hosting,Product & Engineering,2776
+B31332,2026-02,2026-02-03,GitHub,Software,Product & Engineering,1101
+B31333,2026-02,2026-02-23,Sentry,Software,Product & Engineering,594
+B31334,2026-02,2026-02-12,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1321
+B31335,2026-02,2026-02-03,Figma,Software,Product & Engineering,431
+B31336,2026-02,2026-02-03,HubSpot,Software,Marketing,4978
+B31337,2026-02,2026-02-03,Zendesk,Software,Support,2968
+B31338,2026-02,2026-02-07,Intercom,Software,Support,2058
+B31339,2026-02,2026-02-14,Slack,Software,People & Operations,1005
+B31340,2026-02,2026-02-09,Google Workspace,Software,People & Operations,842
+B31341,2026-02,2026-02-06,Zoom,Software,People & Operations,613
+B31342,2026-02,2026-02-27,Notion,Software,People & Operations,498
+B31343,2026-02,2026-02-14,1Password,Software,People & Operations,297
+B31344,2026-02,2026-02-26,Loom,Software,People & Operations,364
+B31345,2026-02,2026-02-27,Gong,Software,Sales,2633
+B31346,2026-02,2026-02-26,ZoomInfo,Software,Sales,2298
+B31347,2026-02,2026-02-25,Apollo,Software,Sales,1053
+B31348,2026-02,2026-02-13,DocuSign,Software,Sales,517
+B31349,2026-02,2026-02-21,Calendly,Software,Sales,182
+B31350,2026-02,2026-02-04,Clearbit,Software,Marketing,1723
+B31351,2026-02,2026-02-05,QuickBooks Online,Software,Finance,297
+B31352,2026-02,2026-02-23,Expensify,Software,Finance,402
+B31353,2026-02,2026-02-19,Gusto,Software,People & Operations,661
+B31354,2026-02,2026-02-07,Google Ads,Marketing programs,Marketing,13848
+B31355,2026-02,2026-02-17,LinkedIn Ads,Marketing programs,Marketing,8662
+B31356,2026-02,2026-02-23,Inkwell Studio (content agency),Marketing programs,Marketing,5590
+B31357,2026-02,2026-02-15,Semrush,Marketing programs,Marketing,441
+B31358,2026-02,2026-02-18,G2,Marketing programs,Marketing,2027
+B31359,2026-02,2026-02-07,Webinar platform (ON24),Marketing programs,Marketing,1405
+B31360,2026-02,2026-02-10,Regus (Austin office),Rent and office,People & Operations,13211
+B31361,2026-02,2026-02-12,Office supplies and services,Rent and office,People & Operations,1819
+B31362,2026-02,2026-02-09,Hartley & Poole (accountants),Professional fees,Finance,3638
+B31363,2026-02,2026-02-22,Insurance (Vantage Mutual),Professional fees,Finance,2776
+B31364,2026-02,2026-02-12,Corporate card: travel and meals,Travel and entertainment,Sales,11652
+B31365,2026-03,2026-03-22,Amazon Web Services,Hosting,Product & Engineering,37981
+B31366,2026-03,2026-03-19,Datadog,Hosting,Product & Engineering,2792
+B31367,2026-03,2026-03-23,GitHub,Software,Product & Engineering,1107
+B31368,2026-03,2026-03-20,Sentry,Software,Product & Engineering,597
+B31369,2026-03,2026-03-17,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1328
+B31370,2026-03,2026-03-20,Figma,Software,Product & Engineering,433
+B31371,2026-03,2026-03-14,HubSpot,Software,Marketing,5006
+B31372,2026-03,2026-03-14,Zendesk,Software,Support,2984
+B31373,2026-03,2026-03-12,Intercom,Software,Support,2070
+B31374,2026-03,2026-03-03,Slack,Software,People & Operations,1011
+B31375,2026-03,2026-03-22,Google Workspace,Software,People & Operations,847
+B31376,2026-03,2026-03-25,Zoom,Software,People & Operations,616
+B31377,2026-03,2026-03-02,Notion,Software,People & Operations,501
+B31378,2026-03,2026-03-19,1Password,Software,People & Operations,298
+B31379,2026-03,2026-03-13,Loom,Software,People & Operations,366
+B31380,2026-03,2026-03-18,Gong,Software,Sales,2647
+B31381,2026-03,2026-03-03,ZoomInfo,Software,Sales,2310
+B31382,2026-03,2026-03-22,Apollo,Software,Sales,1059
+B31383,2026-03,2026-03-02,DocuSign,Software,Sales,520
+B31384,2026-03,2026-03-24,Calendly,Software,Sales,183
+B31385,2026-03,2026-03-27,Clearbit,Software,Marketing,1733
+B31386,2026-03,2026-03-13,QuickBooks Online,Software,Finance,298
+B31387,2026-03,2026-03-15,Expensify,Software,Finance,404
+B31388,2026-03,2026-03-20,Gusto,Software,People & Operations,664
+B31389,2026-03,2026-03-25,Google Ads,Marketing programs,Marketing,14447
+B31390,2026-03,2026-03-04,LinkedIn Ads,Marketing programs,Marketing,10865
+B31391,2026-03,2026-03-10,Inkwell Studio (content agency),Marketing programs,Marketing,5466
+B31392,2026-03,2026-03-10,Semrush,Marketing programs,Marketing,450
+B31393,2026-03,2026-03-20,G2,Marketing programs,Marketing,2000
+B31394,2026-03,2026-03-18,Webinar platform (ON24),Marketing programs,Marketing,1096
+B31395,2026-03,2026-03-10,Regus (Austin office),Rent and office,People & Operations,13285
+B31396,2026-03,2026-03-21,Office supplies and services,Rent and office,People & Operations,1829
+B31397,2026-03,2026-03-27,Hartley & Poole (accountants),Professional fees,Finance,3658
+B31398,2026-03,2026-03-04,Insurance (Vantage Mutual),Professional fees,Finance,2792
+B31399,2026-03,2026-03-12,Trade shows and sponsorships,Marketing programs,Marketing,31119
+B31400,2026-03,2026-03-24,Mercer Abbott LLP (audit),Professional fees,Finance,41700
+B31401,2026-03,2026-03-20,Corporate card: travel and meals,Travel and entertainment,Sales,6576
+B31402,2026-03,2026-03-13,Recruitment fees,Professional fees,People & Operations,13054
+B31403,2026-04,2026-04-26,Amazon Web Services,Hosting,Product & Engineering,38186
+B31404,2026-04,2026-04-27,Datadog,Hosting,Product & Engineering,2807
+B31405,2026-04,2026-04-16,GitHub,Software,Product & Engineering,1113
+B31406,2026-04,2026-04-20,Sentry,Software,Product & Engineering,600
+B31407,2026-04,2026-04-12,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1336
+B31408,2026-04,2026-04-21,Figma,Software,Product & Engineering,436
+B31409,2026-04,2026-04-27,HubSpot,Software,Marketing,5034
+B31410,2026-04,2026-04-21,Zendesk,Software,Support,3001
+B31411,2026-04,2026-04-06,Intercom,Software,Support,2081
+B31412,2026-04,2026-04-15,Slack,Software,People & Operations,1016
+B31413,2026-04,2026-04-16,Google Workspace,Software,People & Operations,852
+B31414,2026-04,2026-04-13,Zoom,Software,People & Operations,620
+B31415,2026-04,2026-04-19,Notion,Software,People & Operations,503
+B31416,2026-04,2026-04-20,1Password,Software,People & Operations,300
+B31417,2026-04,2026-04-27,Loom,Software,People & Operations,368
+B31418,2026-04,2026-04-03,Gong,Software,Sales,2662
+B31419,2026-04,2026-04-06,ZoomInfo,Software,Sales,2323
+B31420,2026-04,2026-04-06,Apollo,Software,Sales,1065
+B31421,2026-04,2026-04-11,DocuSign,Software,Sales,523
+B31422,2026-04,2026-04-20,Calendly,Software,Sales,184
+B31423,2026-04,2026-04-07,Clearbit,Software,Marketing,1742
+B31424,2026-04,2026-04-15,QuickBooks Online,Software,Finance,300
+B31425,2026-04,2026-04-22,Expensify,Software,Finance,407
+B31426,2026-04,2026-04-10,Gusto,Software,People & Operations,668
+B31427,2026-04,2026-04-07,Google Ads,Marketing programs,Marketing,13248
+B31428,2026-04,2026-04-17,LinkedIn Ads,Marketing programs,Marketing,9233
+B31429,2026-04,2026-04-20,Inkwell Studio (content agency),Marketing programs,Marketing,6079
+B31430,2026-04,2026-04-14,Semrush,Marketing programs,Marketing,481
+B31431,2026-04,2026-04-23,G2,Marketing programs,Marketing,2023
+B31432,2026-04,2026-04-09,Webinar platform (ON24),Marketing programs,Marketing,1415
+B31433,2026-04,2026-04-13,Regus (Austin office),Rent and office,People & Operations,13358
+B31434,2026-04,2026-04-08,Office supplies and services,Rent and office,People & Operations,1839
+B31435,2026-04,2026-04-24,Hartley & Poole (accountants),Professional fees,Finance,3678
+B31436,2026-04,2026-04-03,Insurance (Vantage Mutual),Professional fees,Finance,2807
+B31437,2026-04,2026-04-22,Thorne Legal,Professional fees,Finance,8300
+B31438,2026-04,2026-04-22,Corporate card: travel and meals,Travel and entertainment,Sales,11451
+B31439,2026-04,2026-04-23,Recruitment fees,Professional fees,People & Operations,3998
+B31440,2026-05,2026-05-12,Amazon Web Services,Hosting,Product & Engineering,38679
+B31441,2026-05,2026-05-17,Datadog,Hosting,Product & Engineering,2823
+B31442,2026-05,2026-05-24,GitHub,Software,Product & Engineering,1119
+B31443,2026-05,2026-05-19,Sentry,Software,Product & Engineering,603
+B31444,2026-05,2026-05-18,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1343
+B31445,2026-05,2026-05-24,Figma,Software,Product & Engineering,438
+B31446,2026-05,2026-05-01,HubSpot,Software,Marketing,5061
+B31447,2026-05,2026-05-23,Zendesk,Software,Support,3017
+B31448,2026-05,2026-05-10,Intercom,Software,Support,2093
+B31449,2026-05,2026-05-15,Slack,Software,People & Operations,1022
+B31450,2026-05,2026-05-01,Google Workspace,Software,People & Operations,857
+B31451,2026-05,2026-05-13,Zoom,Software,People & Operations,623
+B31452,2026-05,2026-05-07,Notion,Software,People & Operations,506
+B31453,2026-05,2026-05-08,1Password,Software,People & Operations,302
+B31454,2026-05,2026-05-27,Loom,Software,People & Operations,370
+B31455,2026-05,2026-05-13,Gong,Software,Sales,2677
+B31456,2026-05,2026-05-15,ZoomInfo,Software,Sales,2336
+B31457,2026-05,2026-05-03,Apollo,Software,Sales,1071
+B31458,2026-05,2026-05-13,DocuSign,Software,Sales,526
+B31459,2026-05,2026-05-01,Calendly,Software,Sales,185
+B31460,2026-05,2026-05-06,Clearbit,Software,Marketing,1752
+B31461,2026-05,2026-05-16,QuickBooks Online,Software,Finance,302
+B31462,2026-05,2026-05-26,Expensify,Software,Finance,409
+B31463,2026-05,2026-05-16,Gusto,Software,People & Operations,672
+B31464,2026-05,2026-05-13,Google Ads,Marketing programs,Marketing,14157
+B31465,2026-05,2026-05-05,LinkedIn Ads,Marketing programs,Marketing,10074
+B31466,2026-05,2026-05-05,Inkwell Studio (content agency),Marketing programs,Marketing,6471
+B31467,2026-05,2026-05-08,Semrush,Marketing programs,Marketing,469
+B31468,2026-05,2026-05-01,G2,Marketing programs,Marketing,2302
+B31469,2026-05,2026-05-08,Webinar platform (ON24),Marketing programs,Marketing,1383
+B31470,2026-05,2026-05-11,Regus (Austin office),Rent and office,People & Operations,13432
+B31471,2026-05,2026-05-02,Office supplies and services,Rent and office,People & Operations,1849
+B31472,2026-05,2026-05-23,Hartley & Poole (accountants),Professional fees,Finance,3699
+B31473,2026-05,2026-05-09,Insurance (Vantage Mutual),Professional fees,Finance,2823
+B31474,2026-05,2026-05-09,Corporate card: travel and meals,Travel and entertainment,Sales,5613
+B31475,2026-06,2026-06-07,Amazon Web Services,Hosting,Product & Engineering,40886
+B31476,2026-06,2026-06-14,Datadog,Hosting,Product & Engineering,2838
+B31477,2026-06,2026-06-14,GitHub,Software,Product & Engineering,1125
+B31478,2026-06,2026-06-18,Sentry,Software,Product & Engineering,607
+B31479,2026-06,2026-06-17,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1351
+B31480,2026-06,2026-06-17,Figma,Software,Product & Engineering,440
+B31481,2026-06,2026-06-16,HubSpot,Software,Marketing,5089
+B31482,2026-06,2026-06-23,Zendesk,Software,Support,3034
+B31483,2026-06,2026-06-11,Intercom,Software,Support,2104
+B31484,2026-06,2026-06-08,Slack,Software,People & Operations,1028
+B31485,2026-06,2026-06-08,Google Workspace,Software,People & Operations,861
+B31486,2026-06,2026-06-23,Zoom,Software,People & Operations,626
+B31487,2026-06,2026-06-20,Notion,Software,People & Operations,509
+B31488,2026-06,2026-06-19,1Password,Software,People & Operations,303
+B31489,2026-06,2026-06-21,Loom,Software,People & Operations,372
+B31490,2026-06,2026-06-06,Gong,Software,Sales,2691
+B31491,2026-06,2026-06-22,ZoomInfo,Software,Sales,2349
+B31492,2026-06,2026-06-20,Apollo,Software,Sales,1077
+B31493,2026-06,2026-06-12,DocuSign,Software,Sales,528
+B31494,2026-06,2026-06-27,Calendly,Software,Sales,186
+B31495,2026-06,2026-06-26,Clearbit,Software,Marketing,1762
+B31496,2026-06,2026-06-26,QuickBooks Online,Software,Finance,303
+B31497,2026-06,2026-06-06,Expensify,Software,Finance,411
+B31498,2026-06,2026-06-24,Gusto,Software,People & Operations,675
+B31499,2026-06,2026-06-23,Google Ads,Marketing programs,Marketing,12775
+B31500,2026-06,2026-06-07,LinkedIn Ads,Marketing programs,Marketing,8760
+B31501,2026-06,2026-06-06,Inkwell Studio (content agency),Marketing programs,Marketing,5661
+B31502,2026-06,2026-06-14,Semrush,Marketing programs,Marketing,459
+B31503,2026-06,2026-06-05,G2,Marketing programs,Marketing,2304
+B31504,2026-06,2026-06-22,Webinar platform (ON24),Marketing programs,Marketing,1448
+B31505,2026-06,2026-06-19,Regus (Austin office),Rent and office,People & Operations,13506
+B31506,2026-06,2026-06-16,Office supplies and services,Rent and office,People & Operations,1859
+B31507,2026-06,2026-06-11,Hartley & Poole (accountants),Professional fees,Finance,3719
+B31508,2026-06,2026-06-08,Insurance (Vantage Mutual),Professional fees,Finance,2838
+B31509,2026-06,2026-06-12,Trade shows and sponsorships,Marketing programs,Marketing,27935
+B31510,2026-06,2026-06-03,Thorne Legal,Professional fees,Finance,8494
+B31511,2026-06,2026-06-20,Corporate card: travel and meals,Travel and entertainment,Sales,6453
+B31512,2026-06,2026-06-18,Recruitment fees,Professional fees,People & Operations,11313
+B31513,2026-07,2026-07-14,Amazon Web Services,Hosting,Product & Engineering,38867
+B31514,2026-07,2026-07-12,Datadog,Hosting,Product & Engineering,2854
+B31515,2026-07,2026-07-09,GitHub,Software,Product & Engineering,1132
+B31516,2026-07,2026-07-02,Sentry,Software,Product & Engineering,610
+B31517,2026-07,2026-07-24,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1358
+B31518,2026-07,2026-07-11,Figma,Software,Product & Engineering,443
+B31519,2026-07,2026-07-03,HubSpot,Software,Marketing,5117
+B31520,2026-07,2026-07-10,Zendesk,Software,Support,3050
+B31521,2026-07,2026-07-22,Intercom,Software,Support,2116
+B31522,2026-07,2026-07-17,Slack,Software,People & Operations,1033
+B31523,2026-07,2026-07-02,Google Workspace,Software,People & Operations,866
+B31524,2026-07,2026-07-23,Zoom,Software,People & Operations,630
+B31525,2026-07,2026-07-16,Notion,Software,People & Operations,512
+B31526,2026-07,2026-07-08,1Password,Software,People & Operations,305
+B31527,2026-07,2026-07-10,Loom,Software,People & Operations,374
+B31528,2026-07,2026-07-08,Gong,Software,Sales,2706
+B31529,2026-07,2026-07-01,ZoomInfo,Software,Sales,2362
+B31530,2026-07,2026-07-06,Apollo,Software,Sales,1082
+B31531,2026-07,2026-07-03,DocuSign,Software,Sales,531
+B31532,2026-07,2026-07-23,Calendly,Software,Sales,187
+B31533,2026-07,2026-07-09,QuickBooks Online,Software,Finance,305
+B31534,2026-07,2026-07-23,Expensify,Software,Finance,413
+B31535,2026-07,2026-07-20,Gusto,Software,People & Operations,679
+B31536,2026-07,2026-07-12,Google Ads,Marketing programs,Marketing,16040
+B31537,2026-07,2026-07-11,LinkedIn Ads,Marketing programs,Marketing,11077
+B31538,2026-07,2026-07-02,Inkwell Studio (content agency),Marketing programs,Marketing,5354
+B31539,2026-07,2026-07-07,Semrush,Marketing programs,Marketing,522
+B31540,2026-07,2026-07-27,G2,Marketing programs,Marketing,2660
+B31541,2026-07,2026-07-08,Webinar platform (ON24),Marketing programs,Marketing,1426
+B31542,2026-07,2026-07-10,Regus (Austin office),Rent and office,People & Operations,13579
+B31543,2026-07,2026-07-05,Office supplies and services,Rent and office,People & Operations,1870
+B31544,2026-07,2026-07-02,Hartley & Poole (accountants),Professional fees,Finance,3739
+B31545,2026-07,2026-07-16,Insurance (Vantage Mutual),Professional fees,Finance,2854
+B31546,2026-07,2026-07-19,Corporate card: travel and meals,Travel and entertainment,Sales,9613
+B31547,2026-08,2026-08-25,Amazon Web Services,Hosting,Product & Engineering,42370
+B31548,2026-08,2026-08-07,Datadog,Hosting,Product & Engineering,2869
+B31549,2026-08,2026-08-07,GitHub,Software,Product & Engineering,1138
+B31550,2026-08,2026-08-17,Sentry,Software,Product & Engineering,613
+B31551,2026-08,2026-08-23,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1365
+B31552,2026-08,2026-08-02,Figma,Software,Product & Engineering,445
+B31553,2026-08,2026-08-12,HubSpot,Software,Marketing,5145
+B31554,2026-08,2026-08-03,Zendesk,Software,Support,3067
+B31555,2026-08,2026-08-07,Intercom,Software,Support,2127
+B31556,2026-08,2026-08-17,Slack,Software,People & Operations,1039
+B31557,2026-08,2026-08-12,Google Workspace,Software,People & Operations,871
+B31558,2026-08,2026-08-03,Zoom,Software,People & Operations,633
+B31559,2026-08,2026-08-17,Notion,Software,People & Operations,514
+B31560,2026-08,2026-08-20,1Password,Software,People & Operations,307
+B31561,2026-08,2026-08-15,Loom,Software,People & Operations,376
+B31562,2026-08,2026-08-24,Gong,Software,Sales,2721
+B31563,2026-08,2026-08-06,ZoomInfo,Software,Sales,2374
+B31564,2026-08,2026-08-22,Apollo,Software,Sales,1088
+B31565,2026-08,2026-08-26,DocuSign,Software,Sales,534
+B31566,2026-08,2026-08-15,Calendly,Software,Sales,188
+B31567,2026-08,2026-08-11,QuickBooks Online,Software,Finance,307
+B31568,2026-08,2026-08-02,Expensify,Software,Finance,416
+B31569,2026-08,2026-08-07,Gusto,Software,People & Operations,683
+B31570,2026-08,2026-08-18,Google Ads,Marketing programs,Marketing,12569
+B31571,2026-08,2026-08-17,LinkedIn Ads,Marketing programs,Marketing,11197
+B31572,2026-08,2026-08-05,Inkwell Studio (content agency),Marketing programs,Marketing,4929
+B31573,2026-08,2026-08-02,Semrush,Marketing programs,Marketing,508
+B31574,2026-08,2026-08-14,G2,Marketing programs,Marketing,2111
+B31575,2026-08,2026-08-21,Webinar platform (ON24),Marketing programs,Marketing,1232
+B31576,2026-08,2026-08-22,Regus (Austin office),Rent and office,People & Operations,13653
+B31577,2026-08,2026-08-15,Office supplies and services,Rent and office,People & Operations,1880
+B31578,2026-08,2026-08-08,Hartley & Poole (accountants),Professional fees,Finance,3759
+B31579,2026-08,2026-08-15,Insurance (Vantage Mutual),Professional fees,Finance,2869
+B31580,2026-08,2026-08-03,Thorne Legal,Professional fees,Finance,8693
+B31581,2026-08,2026-08-04,Corporate card: travel and meals,Travel and entertainment,Sales,9793
+B31582,2026-09,2026-09-14,Amazon Web Services,Hosting,Product & Engineering,40915
+B31583,2026-09,2026-09-19,Datadog,Hosting,Product & Engineering,2885
+B31584,2026-09,2026-09-13,GitHub,Software,Product & Engineering,1144
+B31585,2026-09,2026-09-01,Sentry,Software,Product & Engineering,617
+B31586,2026-09,2026-09-26,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1373
+B31587,2026-09,2026-09-09,Figma,Software,Product & Engineering,448
+B31588,2026-09,2026-09-27,HubSpot,Software,Marketing,5172
+B31589,2026-09,2026-09-09,Zendesk,Software,Support,3083
+B31590,2026-09,2026-09-24,Intercom,Software,Support,2139
+B31591,2026-09,2026-09-13,Slack,Software,People & Operations,1044
+B31592,2026-09,2026-09-07,Google Workspace,Software,People & Operations,875
+B31593,2026-09,2026-09-20,Zoom,Software,People & Operations,637
+B31594,2026-09,2026-09-05,Notion,Software,People & Operations,517
+B31595,2026-09,2026-09-25,1Password,Software,People & Operations,308
+B31596,2026-09,2026-09-17,Loom,Software,People & Operations,378
+B31597,2026-09,2026-09-10,Gong,Software,Sales,2735
+B31598,2026-09,2026-09-05,ZoomInfo,Software,Sales,2387
+B31599,2026-09,2026-09-09,Apollo,Software,Sales,1094
+B31600,2026-09,2026-09-15,DocuSign,Software,Sales,537
+B31601,2026-09,2026-09-09,Calendly,Software,Sales,189
+B31602,2026-09,2026-09-08,QuickBooks Online,Software,Finance,308
+B31603,2026-09,2026-09-17,Expensify,Software,Finance,418
+B31604,2026-09,2026-09-04,Gusto,Software,People & Operations,686
+B31605,2026-09,2026-09-08,Google Ads,Marketing programs,Marketing,14540
+B31606,2026-09,2026-09-21,LinkedIn Ads,Marketing programs,Marketing,11201
+B31607,2026-09,2026-09-15,Inkwell Studio (content agency),Marketing programs,Marketing,6392
+B31608,2026-09,2026-09-01,Semrush,Marketing programs,Marketing,453
+B31609,2026-09,2026-09-20,G2,Marketing programs,Marketing,2511
+B31610,2026-09,2026-09-01,Webinar platform (ON24),Marketing programs,Marketing,1420
+B31611,2026-09,2026-09-02,Regus (Austin office),Rent and office,People & Operations,13726
+B31612,2026-09,2026-09-25,Office supplies and services,Rent and office,People & Operations,1890
+B31613,2026-09,2026-09-19,Hartley & Poole (accountants),Professional fees,Finance,3780
+B31614,2026-09,2026-09-08,Insurance (Vantage Mutual),Professional fees,Finance,2885
+B31615,2026-09,2026-09-10,Trade shows and sponsorships,Marketing programs,Marketing,27847
+B31616,2026-09,2026-09-18,Thorne Legal,Professional fees,Finance,2666
+B31617,2026-09,2026-09-26,Corporate card: travel and meals,Travel and entertainment,Sales,7093
+B31618,2026-10,2026-10-18,Amazon Web Services,Hosting,Product & Engineering,38886
+B31619,2026-10,2026-10-04,Datadog,Hosting,Product & Engineering,2900
+B31620,2026-10,2026-10-05,GitHub,Software,Product & Engineering,1150
+B31621,2026-10,2026-10-02,Sentry,Software,Product & Engineering,620
+B31622,2026-10,2026-10-25,"Atlassian (Jira, Confluence)",Software,Product & Engineering,1380
+B31623,2026-10,2026-10-27,Figma,Software,Product & Engineering,450
+B31624,2026-10,2026-10-16,HubSpot,Software,Marketing,5200
+B31625,2026-10,2026-10-02,Zendesk,Software,Support,3100
+B31626,2026-10,2026-10-16,Intercom,Software,Support,2150
+B31627,2026-10,2026-10-15,Slack,Software,People & Operations,1050
+B31628,2026-10,2026-10-24,Google Workspace,Software,People & Operations,880
+B31629,2026-10,2026-10-15,Zoom,Software,People & Operations,640
+B31630,2026-10,2026-10-26,Notion,Software,People & Operations,520
+B31631,2026-10,2026-10-16,1Password,Software,People & Operations,310
+B31632,2026-10,2026-10-22,Loom,Software,People & Operations,380
+B31633,2026-10,2026-10-02,Gong,Software,Sales,2750
+B31634,2026-10,2026-10-07,ZoomInfo,Software,Sales,2400
+B31635,2026-10,2026-10-05,Apollo,Software,Sales,1100
+B31636,2026-10,2026-10-04,DocuSign,Software,Sales,540
+B31637,2026-10,2026-10-16,Calendly,Software,Sales,190
+B31638,2026-10,2026-10-08,QuickBooks Online,Software,Finance,310
+B31639,2026-10,2026-10-26,Expensify,Software,Finance,420
+B31640,2026-10,2026-10-17,Gusto,Software,People & Operations,690
+B31641,2026-10,2026-10-07,Google Ads,Marketing programs,Marketing,14905
+B31642,2026-10,2026-10-09,LinkedIn Ads,Marketing programs,Marketing,11509
+B31643,2026-10,2026-10-24,Inkwell Studio (content agency),Marketing programs,Marketing,4991
+B31644,2026-10,2026-10-15,Semrush,Marketing programs,Marketing,414
+B31645,2026-10,2026-10-25,G2,Marketing programs,Marketing,2546
+B31646,2026-10,2026-10-12,Webinar platform (ON24),Marketing programs,Marketing,1485
+B31647,2026-10,2026-10-13,Regus (Austin office),Rent and office,People & Operations,13800
+B31648,2026-10,2026-10-05,Office supplies and services,Rent and office,People & Operations,1900
+B31649,2026-10,2026-10-11,Hartley & Poole (accountants),Professional fees,Finance,3800
+B31650,2026-10,2026-10-15,Insurance (Vantage Mutual),Professional fees,Finance,2900
+B31651,2026-10,2026-10-06,Corporate card: travel and meals,Travel and entertainment,Sales,7498

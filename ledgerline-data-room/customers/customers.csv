@@ -1,0 +1,509 @@
+customer_id,name,website,industry,country,employees,plan,status,signup_date,churn_date,churn_reason,billing_frequency,payment_method,current_seats,current_arr,renewal_date,account_manager,acquisition_channel,accounting_integration
+C1001,Lowell Consulting,lowellconsulting.example,Management consultancy,United States,28,Core,churned,2019-01-01,2026-01-01,Low adoption,annual,wire,0,0,,Nadia Upton,,none
+C1002,Quill + Ingram Architects,quillingramarchitects.example,Architecture practice,United States,75,Growth,active,2019-01-09,,,annual,ach,19,15504,2027-01-09,Maria Yardley,,none
+C1003,Langford Thackeray Chartered Accountants,langfordthackeraychart.example,Accounting firm,United States,55,Growth,churned,2019-01-17,2023-01-17,Support and reliability,annual,ach,0,0,,Nadia Sinclair,,Xero
+C1004,Quill & Voss Advisory,quillvossadvisory.example,Management consultancy,United Kingdom,169,Enterprise,active,2019-02-02,,,annual,ach,22,35232,2027-02-02,Nadia Sinclair,,none
+C1005,Farrow Strategy,farrowstrategy.example,Management consultancy,United States,28,Core,churned,2019-02-09,2023-02-09,Switched to accounting suite module,monthly,card,0,0,,Nadia Upton,,none
+C1006,Lowell + Yardley Architects,lowellyardleyarchitect.example,Architecture practice,Canada,65,Growth,churned,2019-02-15,2024-02-15,Low adoption,annual,ach,0,0,,Nadia Upton,,none
+C1007,Bramwell & Hume Agency,bramwellhumeagency.example,Marketing or creative agency,Canada,282,Enterprise,active,2019-02-15,,,annual,wire,35,48960,2027-02-15,Hannah Drummond,,QuickBooks Online
+C1008,Rosales Iyer Engineers,rosalesiyerengineers.example,Engineering consultancy,Canada,60,Growth,active,2019-02-18,,,quarterly,ach,23,18768,2027-02-18,Maria Yardley,,none
+C1009,Haddad Strategy,haddadstrategy.example,Management consultancy,United States,26,Growth,active,2019-02-26,,,annual,wire,16,13056,2027-02-26,Hannah Drummond,,QuickBooks Online
+C1010,Stanhope & Achebe Agency,stanhopeachebeagency.example,Marketing or creative agency,Canada,76,Growth,churned,2019-03-03,2025-03-03,Price,annual,ach,0,0,,Nadia Sinclair,,QuickBooks Online
+C1011,Corbin Strategy,corbinstrategy.example,Management consultancy,United States,253,Enterprise,active,2019-04-25,,,annual,check,52,66912,2027-04-25,Maria Yardley,,QuickBooks Online
+C1012,Iyer Whitlock Engineers,iyerwhitlockengineers.example,Engineering consultancy,United States,12,Core,active,2019-04-26,,,monthly,ach,17,9588,2027-04-26,Hannah Drummond,,QuickBooks Online
+C1013,Nakamura Engineering,nakamuraengineering.example,Engineering consultancy,United States,20,Core,active,2019-05-16,,,monthly,card,22,12408,2027-05-16,Maria Yardley,,Xero
+C1014,Fairview Consulting Group,fairviewconsultinggrou.example,Management consultancy,United Kingdom,13,Core,churned,2019-06-15,2023-06-15,Low adoption,quarterly,ach,0,0,,Hannah Drummond,,QuickBooks Online
+C1015,Tan & Quill Advisory,tanquilladvisory.example,Management consultancy,United Kingdom,37,Growth,churned,2019-06-26,2024-06-26,Switched to accounting suite module,annual,wire,0,0,,Hannah Drummond,,Xero
+C1016,Highmoor Architecture,highmoorarchitecture.example,Architecture practice,United States,51,Growth,active,2019-07-08,,,annual,wire,19,15504,2027-07-08,Nadia Sinclair,,QuickBooks Online
+C1017,Brandt Accounting,brandtaccounting.example,Accounting firm,United States,48,Growth,churned,2019-07-19,2023-07-19,Acquired or merged,quarterly,ach,0,0,,Maria Yardley,,QuickBooks Online
+C1018,Nair Delacroix Law,nairdelacroixlaw.example,Law firm,United Kingdom,27,Growth,active,2019-08-02,,,monthly,card,19,15504,2027-08-02,Maria Yardley,,none
+C1019,Pemberton & Yardley Agency,pembertonyardleyagency.example,Marketing or creative agency,United Kingdom,64,Growth,active,2019-08-28,,,annual,ach,42,34272,2027-08-28,Maria Yardley,,QuickBooks Online
+C1020,Redfern Digital,redferndigital.example,Marketing or creative agency,United States,201,Enterprise,active,2019-09-06,,,annual,wire,31,44736,2027-09-06,Hannah Drummond,,none
+C1021,Hollis & Iyer Advisory,hollisiyeradvisory.example,Management consultancy,United States,15,Core,active,2019-09-10,,,annual,wire,15,8460,2027-09-10,Nadia Upton,,Xero
+C1022,Studio Marsh,studiomarsh.example,Architecture practice,Canada,23,Core,active,2019-09-13,,,quarterly,ach,10,5640,2027-09-13,Nadia Sinclair,,Xero
+C1023,Oakfield Partners,oakfieldpartners.example,Management consultancy,United States,68,Growth,active,2019-10-07,,,annual,wire,38,31008,2027-10-07,Maria Yardley,,QuickBooks Online
+C1024,Lindqvist Design Partnership,lindqvistdesignpartner.example,Architecture practice,United States,27,Core,active,2019-10-08,,,annual,wire,13,7332,2027-10-08,Nadia Sinclair,,QuickBooks Online
+C1025,Ambrose Ashby Law,ambroseashbylaw.example,Law firm,United States,35,Growth,active,2019-10-08,,,annual,wire,13,10608,2027-10-08,Hannah Drummond,,Xero
+C1026,Greystone Technology Services,greystonetechnologyser.example,IT services firm,United States,50,Growth,active,2019-10-13,,,annual,ach,23,18768,2027-10-13,Nadia Sinclair,,Xero
+C1027,Voss Accounting,vossaccounting.example,Accounting firm,United States,42,Growth,active,2019-10-25,,,quarterly,ach,20,16320,2027-10-25,Hannah Drummond,,Xero
+C1028,Thornfield Engineering Group,thornfieldengineeringg.example,Engineering consultancy,United States,44,Growth,churned,2019-10-28,2024-10-28,Switched to accounting suite module,annual,wire,0,0,,Nadia Sinclair,,Xero
+C1029,Northgate Creative,northgatecreative.example,Marketing or creative agency,United States,29,Core,active,2019-11-04,,,monthly,card,17,9588,2026-11-04,Hannah Drummond,,QuickBooks Online
+C1030,Mercer & Banerjee LLP,mercerbanerjeellp.example,Law firm,United States,49,Growth,active,2019-11-12,,,quarterly,wire,19,15504,2026-11-12,Nadia Upton,,Xero
+C1031,Iyer & Yardley Advisory,iyeryardleyadvisory.example,Management consultancy,United States,62,Growth,churned,2019-11-24,2024-11-24,Low adoption,annual,check,0,0,,Nadia Sinclair,,none
+C1032,Ashgrove Architecture,ashgrovearchitecture.example,Architecture practice,United Kingdom,215,Enterprise,active,2019-12-03,,,annual,ach,44,58464,2026-12-03,Nadia Upton,,QuickBooks Online
+C1033,Highmoor Consulting Group,highmoorconsultinggrou.example,Management consultancy,Canada,17,Core,active,2019-12-04,,,annual,check,16,9024,2026-12-04,Hannah Drummond,,none
+C1034,Moreau Design Partnership,moreaudesignpartnershi.example,Architecture practice,United Kingdom,49,Growth,active,2019-12-25,,,annual,ach,17,13872,2026-12-25,Nadia Sinclair,,Xero
+C1035,Gallagher Media,gallaghermedia.example,Marketing or creative agency,United States,149,Enterprise,active,2020-01-10,,,annual,wire,39,53184,2027-01-10,Maria Yardley,,none
+C1036,Delacroix Engineering,delacroixengineering.example,Engineering consultancy,United Kingdom,16,Growth,active,2020-01-21,,,annual,check,15,12240,2027-01-21,Nadia Upton,,none
+C1037,Reyes & Ingram CPAs,reyesingramcpas.example,Accounting firm,United States,19,Core,active,2020-01-21,,,annual,wire,9,5076,2027-01-21,Nadia Upton,,QuickBooks Online
+C1038,Mercer Iyer Chartered Accountants,merceriyercharteredacc.example,Accounting firm,Canada,72,Growth,churned,2020-01-22,2024-01-22,Low adoption,annual,ach,0,0,,Nadia Upton,,QuickBooks Online
+C1039,Radcliffe & Marsh CPAs,radcliffemarshcpas.example,Accounting firm,United States,17,Core,churned,2020-01-25,2025-01-25,Business closed or downsized,annual,wire,0,0,,Maria Yardley,,Xero
+C1040,Westbrook Consulting Group,westbrookconsultinggro.example,Management consultancy,Canada,22,Core,active,2020-01-26,,,monthly,card,14,7896,2027-01-26,Nadia Sinclair,,QuickBooks Online
+C1041,Hollis Consulting,hollisconsulting.example,Management consultancy,United States,71,Growth,active,2020-01-27,,,annual,ach,24,19584,2027-01-27,Hannah Drummond,,QuickBooks Online
+C1042,Malhotra Accounting,malhotraaccounting.example,Accounting firm,United States,57,Growth,active,2020-02-11,,,annual,ach,39,31824,2027-02-11,Nadia Sinclair,,QuickBooks Online
+C1043,Marsh & Whitlock LLP,marshwhitlockllp.example,Law firm,United States,47,Growth,active,2020-02-13,,,monthly,card,20,16320,2027-02-13,Nadia Sinclair,,none
+C1044,Petrov Strategy,petrovstrategy.example,Management consultancy,United States,231,Enterprise,churned,2020-02-15,2024-02-15,Low adoption,annual,ach,0,0,,Nadia Sinclair,,none
+C1045,Castell Engineering,castellengineering.example,Engineering consultancy,Canada,89,Growth,active,2020-02-23,,,quarterly,ach,31,25296,2027-02-23,Hannah Drummond,,none
+C1046,Castell Design Partnership,castelldesignpartnersh.example,Architecture practice,United States,41,Growth,active,2020-03-01,,,annual,wire,14,11424,2027-03-01,Nadia Upton,,QuickBooks Online
+C1047,Duarte + Achebe Architects,duarteachebearchitects.example,Architecture practice,United States,19,Core,active,2020-03-08,,,monthly,card,9,5076,2027-03-08,Nadia Sinclair,,Xero
+C1048,Hollis & Petrov LLP,hollispetrovllp.example,Law firm,United States,189,Enterprise,active,2020-03-14,,,annual,ach,32,45792,2027-03-14,Nadia Sinclair,,Xero
+C1049,Summit Consulting Group,summitconsultinggroup.example,Management consultancy,United States,50,Growth,active,2020-03-27,,,monthly,card,23,18768,2027-03-27,Hannah Drummond,,Xero
+C1050,Hartwell Strategy,hartwellstrategy.example,Management consultancy,United States,68,Growth,active,2020-03-28,,,annual,ach,28,22848,2027-03-28,Maria Yardley,,QuickBooks Online
+C1051,Stanhope Legal,stanhopelegal.example,Law firm,United States,39,Growth,active,2020-04-14,,,annual,wire,24,19584,2027-04-14,Hannah Drummond,,none
+C1052,Duarte Consulting,duarteconsulting.example,Management consultancy,United States,33,Growth,active,2020-04-17,,,annual,check,26,21216,2027-04-17,Nadia Upton,,none
+C1053,Calloway Finch Chartered Accountants,callowayfinchchartered.example,Accounting firm,United States,17,Core,churned,2020-04-28,2023-04-28,Support and reliability,monthly,card,0,0,,Nadia Upton,,QuickBooks Online
+C1054,Hale IT Partners,haleitpartners.example,IT services firm,United States,80,Growth,active,2020-04-28,,,annual,check,37,30192,2027-04-28,Nadia Upton,,Xero
+C1055,Tan Zeller Chartered Accountants,tanzellercharteredacco.example,Accounting firm,United States,288,Enterprise,active,2020-05-04,,,quarterly,wire,51,65856,2027-05-04,Nadia Sinclair,,QuickBooks Online
+C1056,Malhotra Petrov Law,malhotrapetrovlaw.example,Law firm,United States,27,Core,active,2020-05-16,,,annual,wire,17,9588,2027-05-16,Nadia Upton,,none
+C1057,Novak Pemberton Law,novakpembertonlaw.example,Law firm,United States,41,Growth,active,2020-06-01,,,annual,ach,25,20400,2027-06-01,Nadia Sinclair,,Xero
+C1058,Rosales Legal,rosaleslegal.example,Law firm,United States,19,Core,churned,2020-06-01,2023-06-01,Low adoption,monthly,card,0,0,,Maria Yardley,,none
+C1059,Ruiz Legal,ruizlegal.example,Law firm,United States,38,Core,active,2020-06-08,,,annual,wire,23,12972,2027-06-08,Nadia Sinclair,,none
+C1060,Summit Architecture,summitarchitecture.example,Architecture practice,United States,159,Enterprise,active,2020-06-15,,,annual,check,61,76416,2027-06-15,Maria Yardley,,QuickBooks Online
+C1061,Yardley Thorne Law,yardleythornelaw.example,Law firm,United States,57,Growth,active,2020-06-22,,,annual,wire,21,17136,2027-06-22,Maria Yardley,,QuickBooks Online
+C1062,Lindgren & Hale Advisory,lindgrenhaleadvisory.example,Management consultancy,United States,31,Growth,churned,2020-06-22,2026-06-22,Price,annual,ach,0,0,,Maria Yardley,,QuickBooks Online
+C1063,Crane IT Partners,craneitpartners.example,IT services firm,United States,29,Growth,active,2020-06-24,,,quarterly,ach,15,12240,2027-06-24,Maria Yardley,,QuickBooks Online
+C1064,Drummond Devlin Law,drummonddevlinlaw.example,Law firm,Canada,29,Growth,churned,2020-07-02,2026-07-02,Low adoption,annual,wire,0,0,,Hannah Drummond,,QuickBooks Online
+C1065,Yates Consulting,yatesconsulting.example,Management consultancy,United States,36,Core,active,2020-07-07,,,monthly,card,23,12972,2027-07-07,Nadia Sinclair,,QuickBooks Online
+C1066,Quill & Okafor Agency,quillokaforagency.example,Marketing or creative agency,United States,40,Growth,active,2020-07-21,,,annual,wire,18,14688,2027-07-21,Nadia Upton,,none
+C1067,Bramwell Legal,bramwelllegal.example,Law firm,United States,307,Enterprise,active,2020-07-23,,,annual,ach,48,62688,2027-07-23,Maria Yardley,,Xero
+C1068,Kowalczyk Accounting,kowalczykaccounting.example,Accounting firm,United States,44,Growth,churned,2020-08-06,2023-08-06,Switched to accounting suite module,quarterly,ach,0,0,,Maria Yardley,,QuickBooks Online
+C1069,Whitlock & Achebe Advisory,whitlockachebeadvisory.example,Management consultancy,United States,34,Core,active,2020-08-09,,,annual,ach,27,15228,2027-08-09,Maria Yardley,,none
+C1070,Bell Systems,bellsystems.example,IT services firm,United States,20,Core,active,2020-08-16,,,monthly,card,14,7896,2027-08-16,Hannah Drummond,,QuickBooks Online
+C1071,Nakamura & Marsh Agency,nakamuramarshagency.example,Marketing or creative agency,United States,71,Growth,active,2020-08-16,,,quarterly,ach,19,15504,2027-08-16,Nadia Sinclair,,Xero
+C1072,Brandt Banerjee Law,brandtbanerjeelaw.example,Law firm,United States,21,Growth,active,2020-08-17,,,quarterly,ach,20,16320,2027-08-17,Nadia Upton,,QuickBooks Online
+C1073,Riverside Partners,riversidepartners.example,Management consultancy,United States,175,Enterprise,active,2020-08-27,,,annual,wire,46,60576,2027-08-27,Nadia Upton,,QuickBooks Online
+C1074,Millbrook Engineering Group,millbrookengineeringgr.example,Engineering consultancy,United States,15,Core,churned,2020-09-03,2023-09-03,Moved to a competitor,monthly,card,0,0,,Nadia Upton,,QuickBooks Online
+C1075,Brandt Ashby IT,brandtashbyit.example,IT services firm,United Kingdom,44,Growth,active,2020-09-07,,,annual,wire,32,26112,2027-09-07,Hannah Drummond,,Xero
+C1076,Abbott Oyelaran Law,abbottoyelaranlaw.example,Law firm,United Kingdom,29,Growth,active,2020-09-08,,,annual,wire,20,16320,2027-09-08,Maria Yardley,,QuickBooks Online
+C1077,Riverside Consulting Group,riversideconsultinggro.example,Management consultancy,Canada,82,Growth,active,2020-09-19,,,annual,ach,21,17136,2027-09-19,Maria Yardley,,QuickBooks Online
+C1078,"Yates, Oyelaran & Co",yatesoyelaranco.example,Law firm,United States,319,Enterprise,active,2020-10-12,,,quarterly,ach,62,77472,2027-10-12,Maria Yardley,,none
+C1079,Bridgewater Digital,bridgewaterdigital.example,Marketing or creative agency,United States,25,Growth,active,2020-10-16,,,quarterly,wire,21,17136,2027-10-16,Nadia Upton,,Xero
+C1080,Birch Media,birchmedia.example,Marketing or creative agency,United States,233,Enterprise,active,2020-10-19,,,annual,check,63,78528,2027-10-19,Nadia Upton,,Xero
+C1081,"Kowalczyk, Moreau & Co",kowalczykmoreauco.example,Law firm,United States,41,Growth,active,2020-10-25,,,annual,ach,54,44064,2027-10-25,Maria Yardley,,none
+C1082,Zeller Achebe Chartered Accountants,zellerachebechartereda.example,Accounting firm,United States,13,Core,churned,2020-10-26,2023-10-26,Low adoption,annual,wire,0,0,,Nadia Sinclair,,QuickBooks Online
+C1083,Ironbridge Architecture,ironbridgearchitecture.example,Architecture practice,United States,74,Growth,churned,2020-11-03,2025-11-03,Business closed or downsized,annual,wire,0,0,,Nadia Upton,,QuickBooks Online
+C1084,Greystone Creative,greystonecreative.example,Marketing or creative agency,Canada,64,Growth,active,2020-11-06,,,quarterly,ach,33,26928,2026-11-06,Hannah Drummond,,QuickBooks Online
+C1085,Lakeshore Technology Services,lakeshoretechnologyser.example,IT services firm,Canada,156,Enterprise,active,2020-11-12,,,annual,wire,25,38400,2026-11-12,Nadia Sinclair,,QuickBooks Online
+C1086,Okafor Engineering,okaforengineering.example,Engineering consultancy,United States,18,Growth,active,2020-11-15,,,quarterly,wire,15,12240,2026-11-15,Nadia Upton,,Xero
+C1087,Reyes Kessler Engineers,reyeskesslerengineers.example,Engineering consultancy,United States,59,Growth,active,2020-11-16,,,annual,ach,26,21216,2026-11-16,Nadia Sinclair,,none
+C1088,Whitfield Consulting,whitfieldconsulting.example,Management consultancy,Canada,36,Growth,active,2020-12-01,,,quarterly,ach,19,15504,2026-12-01,Nadia Sinclair,,none
+C1089,Oyelaran Media,oyelaranmedia.example,Marketing or creative agency,United States,25,Growth,active,2020-12-08,,,annual,check,17,13872,2026-12-08,Nadia Sinclair,,QuickBooks Online
+C1090,Bell & Wexler Agency,bellwexleragency.example,Marketing or creative agency,United States,76,Growth,active,2020-12-08,,,annual,wire,29,23664,2026-12-08,Hannah Drummond,,QuickBooks Online
+C1091,Jessop & Eastman Advisory,jessopeastmanadvisory.example,Management consultancy,United States,27,Core,churned,2020-12-15,2025-12-15,Acquired or merged,annual,wire,0,0,,Maria Yardley,,Xero
+C1092,Bell Consulting,bellconsulting.example,Management consultancy,United States,16,Core,churned,2020-12-24,2025-12-24,Switched to accounting suite module,annual,wire,0,0,,Nadia Sinclair,,QuickBooks Online
+C1093,"Mott, Voss & Co",mottvossco.example,Law firm,Canada,15,Core,churned,2020-12-26,2025-12-26,Moved to a competitor,annual,ach,0,0,,Hannah Drummond,,QuickBooks Online
+C1094,Clearwater Digital,clearwaterdigital.example,Marketing or creative agency,Canada,44,Growth,active,2021-01-07,,,monthly,ach,42,34272,2027-01-07,Maria Yardley,,QuickBooks Online
+C1095,Greystone Architecture,greystonearchitecture.example,Architecture practice,United States,218,Enterprise,active,2021-01-11,,,annual,wire,57,72192,2027-01-11,Hannah Drummond,,QuickBooks Online
+C1096,Duarte Strategy,duartestrategy.example,Management consultancy,United States,431,Enterprise,active,2021-01-11,,,annual,wire,64,79584,2027-01-11,Nadia Upton,,Xero
+C1097,Corbin Design Partnership,corbindesignpartnershi.example,Architecture practice,United States,17,Core,active,2021-01-12,,,monthly,card,12,6768,2027-01-12,Hannah Drummond,,QuickBooks Online
+C1098,Okafor Consulting,okaforconsulting.example,Management consultancy,Canada,23,Core,active,2021-01-18,,,monthly,card,18,10152,2027-01-18,Hannah Drummond,,Xero
+C1099,Yardley Accounting,yardleyaccounting.example,Accounting firm,United Kingdom,48,Growth,active,2021-01-19,,,monthly,card,22,17952,2027-01-19,Nadia Upton,,QuickBooks Online
+C1100,Oyelaran Devlin Engineers,oyelarandevlinengineer.example,Engineering consultancy,United States,28,Core,active,2021-02-10,,,quarterly,ach,20,11280,2027-02-10,Maria Yardley,,QuickBooks Online
+C1101,"Castell, Holloway & Co",castellhollowayco.example,Law firm,United States,22,Core,churned,2021-02-12,2026-02-12,Acquired or merged,quarterly,ach,0,0,,Nadia Sinclair,,none
+C1102,Ashgrove Creative,ashgrovecreative.example,Marketing or creative agency,Canada,22,Core,active,2021-02-20,,,quarterly,wire,8,4512,2027-02-20,Maria Yardley,,QuickBooks Online
+C1103,Corbin & Achebe Agency,corbinachebeagency.example,Marketing or creative agency,United States,42,Growth,active,2021-02-24,,,annual,ach,19,15504,2027-02-24,Nadia Upton,,QuickBooks Online
+C1104,Lakeshore Consulting Group,lakeshoreconsultinggro.example,Management consultancy,United Kingdom,30,Core,active,2021-03-04,,,monthly,card,17,9588,2027-03-04,Maria Yardley,,QuickBooks Online
+C1105,Banerjee Media,banerjeemedia.example,Marketing or creative agency,United States,24,Growth,active,2021-03-07,,,annual,ach,18,14688,2027-03-07,Nadia Upton,,Xero
+C1106,Ironbridge Partners,ironbridgepartners.example,Management consultancy,United States,53,Growth,active,2021-03-16,,,annual,wire,14,11424,2027-03-16,Hannah Drummond,,none
+C1107,Northgate Digital,northgatedigital.example,Marketing or creative agency,United States,39,Growth,active,2021-03-21,,,quarterly,ach,20,16320,2027-03-21,Maria Yardley,,Xero
+C1108,Redfern Creative,redferncreative.example,Marketing or creative agency,United States,20,Core,active,2021-04-08,,,annual,ach,16,9024,2027-04-08,Nadia Upton,,QuickBooks Online
+C1109,Iyer Hale Law,iyerhalelaw.example,Law firm,United States,209,Enterprise,churned,2021-04-08,2025-04-08,Price,annual,check,0,0,,Nadia Sinclair,,none
+C1110,Bramwell Sinclair Chartered Accountants,bramwellsinclaircharte.example,Accounting firm,Canada,21,Core,active,2021-04-08,,,monthly,card,13,7332,2027-04-08,Nadia Sinclair,,QuickBooks Online
+C1111,Fairview Architecture,fairviewarchitecture.example,Architecture practice,United States,137,Enterprise,active,2021-04-10,,,annual,ach,30,43680,2027-04-10,Nadia Upton,,Xero
+C1112,Fairview Digital,fairviewdigital.example,Marketing or creative agency,United States,65,Growth,active,2021-04-11,,,annual,ach,25,20400,2027-04-11,Nadia Upton,,none
+C1113,Studio Holloway,studioholloway.example,Architecture practice,United States,93,Enterprise,active,2021-04-12,,,annual,wire,35,48960,2027-04-12,Maria Yardley,,none
+C1114,Quill & Achebe CPAs,quillachebecpas.example,Accounting firm,Canada,64,Growth,active,2021-04-13,,,annual,wire,20,16320,2027-04-13,Nadia Upton,,QuickBooks Online
+C1115,Studio Kowalczyk,studiokowalczyk.example,Architecture practice,United States,70,Growth,churned,2021-04-13,2023-04-13,Switched to accounting suite module,monthly,card,0,0,,Nadia Upton,,QuickBooks Online
+C1116,Ruiz & Hale Agency,ruizhaleagency.example,Marketing or creative agency,United States,52,Growth,churned,2021-04-16,2023-04-16,Low adoption,annual,wire,0,0,,Nadia Upton,,QuickBooks Online
+C1117,Bell Hale Engineers,bellhaleengineers.example,Engineering consultancy,United States,18,Core,active,2021-04-16,,,annual,ach,9,5076,2027-04-16,Nadia Upton,,Xero
+C1118,Petrov Design Partnership,petrovdesignpartnershi.example,Architecture practice,United States,15,Core,active,2021-04-20,,,quarterly,ach,15,8460,2027-04-20,Nadia Sinclair,,QuickBooks Online
+C1119,Malhotra Strategy,malhotrastrategy.example,Management consultancy,United States,47,Growth,churned,2021-04-23,2026-04-23,Price,annual,ach,0,0,,Hannah Drummond,,QuickBooks Online
+C1120,Novak Media,novakmedia.example,Marketing or creative agency,United States,46,Growth,active,2021-05-03,,,annual,check,21,17136,2027-05-03,Nadia Upton,,Xero
+C1121,Duarte Accounting,duarteaccounting.example,Accounting firm,United States,13,Core,churned,2021-05-05,2024-05-05,Low adoption,annual,wire,0,0,,Maria Yardley,,none
+C1122,Zeller Legal,zellerlegal.example,Law firm,United States,51,Growth,active,2021-05-18,,,monthly,card,17,13872,2027-05-18,Nadia Upton,,QuickBooks Online
+C1123,Mott Consulting,mottconsulting.example,Management consultancy,United States,10,Core,churned,2021-05-18,2024-05-18,Low adoption,monthly,card,0,0,,Hannah Drummond,,QuickBooks Online
+C1124,Summit Partners,summitpartners.example,Management consultancy,United States,12,Core,active,2021-06-01,,,quarterly,ach,12,6768,2027-06-01,Maria Yardley,,QuickBooks Online
+C1125,Nair & Banerjee Agency,nairbanerjeeagency.example,Marketing or creative agency,United States,24,Core,active,2021-06-02,,,monthly,card,15,8460,2027-06-02,Maria Yardley,,QuickBooks Online
+C1126,Brandt & Lowell CPAs,brandtlowellcpas.example,Accounting firm,United States,85,Growth,active,2021-06-03,,,quarterly,ach,31,25296,2027-06-03,Nadia Sinclair,,Xero
+C1127,Mbeki Strategy,mbekistrategy.example,Management consultancy,United States,22,Core,active,2021-06-04,,,monthly,ach,24,13536,2027-06-04,Nadia Upton,,Xero
+C1128,Upton Garrick IT,uptongarrickit.example,IT services firm,United States,30,Core,active,2021-06-19,,,annual,ach,18,10152,2027-06-19,Hannah Drummond,,QuickBooks Online
+C1129,Bell Drummond IT,belldrummondit.example,IT services firm,United States,191,Enterprise,active,2021-06-20,,,annual,wire,36,50016,2027-06-20,Nadia Upton,,none
+C1130,Northgate Consulting Group,northgateconsultinggro.example,Management consultancy,Canada,38,Growth,churned,2021-06-23,2023-06-23,Switched to accounting suite module,quarterly,ach,0,0,,Nadia Sinclair,,none
+C1131,Moreau & Radcliffe Advisory,moreauradcliffeadvisor.example,Management consultancy,United States,61,Growth,active,2021-06-27,,,annual,ach,25,20400,2027-06-27,Nadia Sinclair,,Xero
+C1132,Holloway Strategy,hollowaystrategy.example,Management consultancy,United States,48,Growth,active,2021-07-01,,,annual,check,21,17136,2027-07-01,Hannah Drummond,,QuickBooks Online
+C1133,Tan Consulting,tanconsulting.example,Management consultancy,United States,19,Core,churned,2021-07-03,2023-07-03,Low adoption,annual,wire,0,0,,Nadia Sinclair,,Xero
+C1134,Greystone Digital,greystonedigital.example,Marketing or creative agency,United States,39,Growth,active,2021-07-04,,,quarterly,card,15,12240,2027-07-04,Nadia Sinclair,,QuickBooks Online
+C1135,Birch Petrov Engineers,birchpetrovengineers.example,Engineering consultancy,United States,55,Growth,active,2021-07-06,,,quarterly,wire,19,15504,2027-07-06,Hannah Drummond,,Xero
+C1136,Finch Design Partnership,finchdesignpartnership.example,Architecture practice,United States,45,Growth,active,2021-07-08,,,annual,check,18,14688,2027-07-08,Maria Yardley,,Xero
+C1137,Finch Consulting,finchconsulting.example,Management consultancy,United States,119,Enterprise,churned,2021-07-09,2026-07-09,Price,annual,wire,0,0,,Maria Yardley,,none
+C1138,Quill & Wexler CPAs,quillwexlercpas.example,Accounting firm,United States,25,Core,churned,2021-07-12,2026-07-12,Moved to a competitor,monthly,card,0,0,,Nadia Upton,,Xero
+C1139,Northgate Partners,northgatepartners.example,Management consultancy,United States,52,Growth,active,2021-07-15,,,quarterly,wire,20,16320,2027-07-15,Hannah Drummond,,none
+C1140,Stanhope + Tan Architects,stanhopetanarchitects.example,Architecture practice,United Kingdom,51,Growth,active,2021-07-16,,,annual,check,30,24480,2027-07-16,Hannah Drummond,,QuickBooks Online
+C1141,Studio Calloway,studiocalloway.example,Architecture practice,Canada,65,Growth,active,2021-07-18,,,quarterly,card,21,17136,2027-07-18,Hannah Drummond,,Xero
+C1142,Jessop Consulting,jessopconsulting.example,Management consultancy,United States,52,Growth,active,2021-07-26,,,annual,wire,21,17136,2027-07-26,Hannah Drummond,,QuickBooks Online
+C1143,Moreau & Whitfield Advisory,moreauwhitfieldadvisor.example,Management consultancy,United States,178,Enterprise,active,2021-07-26,,,annual,check,66,81696,2027-07-26,Hannah Drummond,,none
+C1144,Haddad Media,haddadmedia.example,Marketing or creative agency,United States,30,Growth,active,2021-07-27,,,monthly,card,16,13056,2027-07-27,Nadia Sinclair,,Xero
+C1145,Ashby Consulting,ashbyconsulting.example,Management consultancy,Canada,235,Enterprise,active,2021-08-01,,,annual,ach,47,61632,2027-08-01,Nadia Upton,,QuickBooks Online
+C1146,Sterling Engineering,sterlingengineering.example,Engineering consultancy,United Kingdom,53,Growth,active,2021-08-02,,,annual,ach,32,26112,2027-08-02,Nadia Sinclair,,none
+C1147,Westbrook Partners,westbrookpartners.example,Management consultancy,United States,45,Growth,churned,2021-08-02,2025-08-02,Moved to a competitor,annual,ach,0,0,,Nadia Sinclair,,Xero
+C1148,Oyelaran Consulting,oyelaranconsulting.example,Management consultancy,United States,23,Core,churned,2021-08-03,2026-08-03,Low adoption,annual,ach,0,0,,Nadia Upton,,Xero
+C1149,Kingsway Creative,kingswaycreative.example,Marketing or creative agency,United States,60,Growth,churned,2021-08-06,2025-08-06,Moved to a competitor,monthly,card,0,0,,Hannah Drummond,,QuickBooks Online
+C1150,Ingram Media,ingrammedia.example,Marketing or creative agency,United States,11,Core,active,2021-08-07,,,annual,ach,16,9024,2027-08-07,Nadia Sinclair,,QuickBooks Online
+C1151,Haddad Design Partnership,haddaddesignpartnershi.example,Architecture practice,United States,23,Core,churned,2021-08-09,2023-08-09,Low adoption,quarterly,ach,0,0,,Nadia Sinclair,,QuickBooks Online
+C1152,Ellery Consulting,elleryconsulting.example,Management consultancy,United States,63,Growth,active,2021-08-21,,,annual,wire,16,13056,2027-08-21,Maria Yardley,,none
+C1153,Sterling Systems,sterlingsystems.example,IT services firm,United States,15,Core,churned,2021-08-22,2024-08-22,Low adoption,quarterly,ach,0,0,,Hannah Drummond,,none
+C1154,Okafor & Nakamura LLP,okafornakamurallp.example,Law firm,United States,129,Enterprise,active,2021-08-23,,,annual,wire,33,46848,2027-08-23,Nadia Sinclair,,QuickBooks Online
+C1155,Moreau Hume Engineers,moreauhumeengineers.example,Engineering consultancy,United Kingdom,22,Core,active,2021-08-23,,,annual,ach,17,9588,2027-08-23,Nadia Upton,,Xero
+C1156,Lindqvist Legal,lindqvistlegal.example,Law firm,United States,98,Growth,churned,2021-08-23,2026-08-23,Support and reliability,annual,ach,0,0,,Hannah Drummond,,QuickBooks Online
+C1157,Okafor & Bell Agency,okaforbellagency.example,Marketing or creative agency,United States,64,Growth,active,2021-08-26,,,annual,wire,39,31824,2027-08-26,Maria Yardley,,QuickBooks Online
+C1158,"Whitfield, Petrov & Co",whitfieldpetrovco.example,Law firm,United Kingdom,41,Growth,active,2021-08-26,,,annual,wire,32,26112,2027-08-26,Hannah Drummond,,QuickBooks Online
+C1159,Highmoor Creative,highmoorcreative.example,Marketing or creative agency,United States,199,Enterprise,active,2021-09-06,,,annual,ach,58,73248,2027-09-06,Hannah Drummond,,Xero
+C1160,Eastman Strategy,eastmanstrategy.example,Management consultancy,United States,29,Growth,active,2021-09-08,,,annual,ach,12,9792,2027-09-08,Hannah Drummond,,none
+C1161,"Delacroix, Jessop & Co",delacroixjessopco.example,Law firm,United States,125,Enterprise,active,2021-09-09,,,annual,check,28,41568,2027-09-09,Maria Yardley,,Xero
+C1162,Langford Strategy,langfordstrategy.example,Management consultancy,United States,77,Growth,active,2021-09-09,,,annual,ach,23,18768,2027-09-09,Maria Yardley,,none
+C1163,Delacroix & Orwell LLP,delacroixorwellllp.example,Law firm,Canada,20,Core,churned,2021-09-09,2025-09-09,Low adoption,annual,ach,0,0,,Nadia Sinclair,,QuickBooks Online
+C1164,Orwell Engineering,orwellengineering.example,Engineering consultancy,United States,12,Core,active,2021-09-09,,,annual,ach,7,3948,2027-09-09,Maria Yardley,,none
+C1165,Petrov & Upton Agency,petrovuptonagency.example,Marketing or creative agency,United States,66,Growth,active,2021-09-14,,,annual,wire,21,17136,2027-09-14,Hannah Drummond,,QuickBooks Online
+C1166,Thornfield Creative,thornfieldcreative.example,Marketing or creative agency,United States,50,Growth,active,2021-09-19,,,annual,wire,31,25296,2027-09-19,Maria Yardley,,QuickBooks Online
+C1167,Yardley & Whitfield Agency,yardleywhitfieldagency.example,Marketing or creative agency,United States,58,Growth,churned,2021-09-20,2023-09-20,Switched to accounting suite module,annual,ach,0,0,,Nadia Sinclair,,none
+C1168,Ellery Calloway Law,ellerycallowaylaw.example,Law firm,United States,54,Growth,churned,2021-09-27,2024-09-27,Price,annual,ach,0,0,,Nadia Sinclair,,Xero
+C1169,Ambrose & Petrov LLP,ambrosepetrovllp.example,Law firm,United States,35,Growth,active,2021-10-02,,,annual,wire,26,21216,2027-10-02,Nadia Sinclair,,QuickBooks Online
+C1170,Whitlock Design Partnership,whitlockdesignpartners.example,Architecture practice,United States,66,Growth,active,2021-10-02,,,annual,check,39,31824,2027-10-02,Hannah Drummond,,none
+C1171,Ironbridge Creative,ironbridgecreative.example,Marketing or creative agency,United States,18,Core,churned,2021-10-04,2024-10-04,Low adoption,monthly,card,0,0,,Maria Yardley,,QuickBooks Online
+C1172,Jessop Strategy,jessopstrategy.example,Management consultancy,United Kingdom,56,Growth,active,2021-10-05,,,annual,ach,26,21216,2027-10-05,Maria Yardley,,Xero
+C1173,Calloway Brandt Engineers,callowaybrandtengineer.example,Engineering consultancy,United States,45,Growth,active,2021-10-11,,,annual,ach,12,9792,2027-10-11,Nadia Sinclair,,QuickBooks Online
+C1174,Ashby & Castellano Agency,ashbycastellanoagency.example,Marketing or creative agency,United States,82,Growth,active,2021-10-18,,,annual,ach,26,21216,2027-10-18,Maria Yardley,,none
+C1175,Holloway IT Partners,hollowayitpartners.example,IT services firm,Canada,17,Core,churned,2021-10-18,2026-10-18,Business closed or downsized,quarterly,ach,0,0,,Nadia Sinclair,,QuickBooks Online
+C1176,Sterling Strategy,sterlingstrategy.example,Management consultancy,Canada,18,Core,churned,2021-10-22,2023-10-22,Low adoption,monthly,card,0,0,,Nadia Upton,,Xero
+C1177,Bridgewater Consulting Group,bridgewaterconsultingg.example,Management consultancy,United States,47,Growth,churned,2021-10-23,2025-10-23,Low adoption,quarterly,card,0,0,,Nadia Sinclair,,QuickBooks Online
+C1178,Harbor Creative,harborcreative.example,Marketing or creative agency,United States,20,Core,churned,2021-10-25,2024-10-25,Switched to accounting suite module,annual,ach,0,0,,Nadia Upton,,QuickBooks Online
+C1179,Greystone Engineering Group,greystoneengineeringgr.example,Engineering consultancy,United States,263,Enterprise,active,2021-10-27,,,quarterly,ach,33,46848,2027-10-27,Nadia Sinclair,,none
+C1180,Whitfield & Sterling CPAs,whitfieldsterlingcpas.example,Accounting firm,Canada,56,Growth,active,2021-11-03,,,annual,ach,27,22032,2026-11-03,Nadia Upton,,QuickBooks Online
+C1181,Calloway Accounting,callowayaccounting.example,Accounting firm,United States,73,Growth,active,2021-11-06,,,quarterly,ach,34,27744,2026-11-06,Maria Yardley,,none
+C1182,Nair Strategy,nairstrategy.example,Management consultancy,United States,38,Growth,active,2021-11-11,,,annual,ach,15,12240,2026-11-11,Hannah Drummond,,none
+C1183,Summit Creative,summitcreative.example,Marketing or creative agency,United States,21,Core,active,2021-11-13,,,quarterly,ach,18,10152,2026-11-13,Nadia Upton,,none
+C1184,Quill Design Partnership,quilldesignpartnership.example,Architecture practice,United States,21,Core,active,2021-11-13,,,monthly,card,23,12972,2026-11-13,Hannah Drummond,,QuickBooks Online
+C1185,Oakfield Creative,oakfieldcreative.example,Marketing or creative agency,United States,17,Growth,active,2021-11-18,,,quarterly,wire,13,10608,2026-11-18,Hannah Drummond,,Xero
+C1186,Greystone Partners,greystonepartners.example,Management consultancy,United States,73,Growth,active,2021-12-02,,,monthly,card,23,18768,2026-12-02,Hannah Drummond,,QuickBooks Online
+C1187,Sinclair Strategy,sinclairstrategy.example,Management consultancy,United States,328,Enterprise,active,2021-12-03,,,annual,ach,44,58464,2026-12-03,Hannah Drummond,,QuickBooks Online
+C1188,"Castellano, Crane & Co",castellanocraneco.example,Law firm,United States,39,Growth,active,2021-12-11,,,quarterly,wire,18,14688,2026-12-11,Maria Yardley,,QuickBooks Online
+C1189,Orwell Calloway Law,orwellcallowaylaw.example,Law firm,United States,46,Growth,active,2021-12-11,,,annual,ach,14,11424,2026-12-11,Hannah Drummond,,none
+C1190,Glover & Castellano Agency,glovercastellanoagency.example,Marketing or creative agency,United States,63,Growth,churned,2021-12-12,2024-12-12,Low adoption,annual,wire,0,0,,Nadia Upton,,Xero
+C1191,Marsh Devlin Chartered Accountants,marshdevlincharteredac.example,Accounting firm,Canada,29,Core,churned,2021-12-14,2023-12-14,Price,annual,ach,0,0,,Maria Yardley,,QuickBooks Online
+C1192,Riverside Creative,riversidecreative.example,Marketing or creative agency,United States,53,Growth,churned,2021-12-14,2024-12-14,Support and reliability,annual,wire,0,0,,Maria Yardley,,QuickBooks Online
+C1193,Nakamura Consulting,nakamuraconsulting.example,Management consultancy,United States,45,Growth,active,2021-12-15,,,annual,check,23,18768,2026-12-15,Hannah Drummond,,none
+C1194,Stanhope Engineering,stanhopeengineering.example,Engineering consultancy,United States,21,Core,churned,2022-01-03,2023-01-03,Business closed or downsized,annual,check,0,0,,Hannah Drummond,,QuickBooks Online
+C1195,Hartwell Engineering,hartwellengineering.example,Engineering consultancy,Canada,56,Growth,active,2022-01-05,,,quarterly,ach,20,16320,2027-01-05,Nadia Upton,,QuickBooks Online
+C1196,Hale Legal,halelegal.example,Law firm,United Kingdom,253,Enterprise,active,2022-01-06,,,annual,ach,40,54240,2027-01-06,Nadia Sinclair,,QuickBooks Online
+C1197,Northgate Engineering Group,northgateengineeringgr.example,Engineering consultancy,United States,33,Growth,active,2022-01-06,,,annual,ach,27,22032,2027-01-06,Nadia Sinclair,,QuickBooks Online
+C1198,Stanhope & Abbott Technology,stanhopeabbotttechnolo.example,IT services firm,United States,96,Growth,churned,2022-01-07,2024-01-07,Moved to a competitor,annual,check,0,0,,Maria Yardley,,none
+C1199,Millbrook Architecture,millbrookarchitecture.example,Architecture practice,United States,69,Growth,active,2022-01-08,,,quarterly,ach,29,23664,2027-01-08,Maria Yardley,,QuickBooks Online
+C1200,Kowalczyk & Brandt CPAs,kowalczykbrandtcpas.example,Accounting firm,United States,34,Core,active,2022-01-09,,,annual,check,20,11280,2027-01-09,Nadia Upton,,none
+C1201,Lakeshore Partners,lakeshorepartners.example,Management consultancy,United States,65,Growth,active,2022-01-12,,,annual,wire,30,24480,2027-01-12,Nadia Upton,,QuickBooks Online
+C1202,Bridgewater Creative,bridgewatercreative.example,Marketing or creative agency,Canada,38,Growth,active,2022-01-17,,,annual,ach,24,19584,2027-01-17,Hannah Drummond,,Xero
+C1203,Moreau Legal,moreaulegal.example,Law firm,United States,79,Growth,active,2022-01-23,,,quarterly,ach,29,23664,2027-01-23,Hannah Drummond,,QuickBooks Online
+C1204,Hale Accounting,haleaccounting.example,Accounting firm,United States,56,Growth,active,2022-01-27,,,annual,ach,24,19584,2027-01-27,Nadia Upton,,Xero
+C1205,Ashby & Rosales LLP,ashbyrosalesllp.example,Law firm,United States,35,Growth,active,2022-02-04,,,annual,wire,21,17136,2027-02-04,Nadia Upton,,QuickBooks Online
+C1206,Holloway & Whitlock Advisory,hollowaywhitlockadviso.example,Management consultancy,United States,38,Growth,churned,2022-02-04,2023-02-04,Moved to a competitor,quarterly,ach,0,0,,Hannah Drummond,,QuickBooks Online
+C1207,Upton + Calloway Architects,uptoncallowayarchitect.example,Architecture practice,Canada,74,Growth,churned,2022-02-07,2025-02-07,Low adoption,quarterly,wire,0,0,,Hannah Drummond,,Xero
+C1208,Fairview Creative,fairviewcreative.example,Marketing or creative agency,United States,30,Core,churned,2022-02-10,2024-02-10,Support and reliability,quarterly,ach,0,0,,Nadia Sinclair,,none
+C1209,Greystone Consulting Group,greystoneconsultinggro.example,Management consultancy,United States,29,Core,active,2022-02-12,,,monthly,card,20,11280,2027-02-12,Hannah Drummond,,QuickBooks Online
+C1210,Hume Consulting,humeconsulting.example,Management consultancy,United States,78,Growth,churned,2022-02-14,2024-02-14,Moved to a competitor,quarterly,ach,0,0,,Maria Yardley,,QuickBooks Online
+C1211,Drummond Accounting,drummondaccounting.example,Accounting firm,United States,15,Core,churned,2022-02-23,2023-02-23,Low adoption,annual,wire,0,0,,Nadia Upton,,none
+C1212,Yates & Sterling Agency,yatessterlingagency.example,Marketing or creative agency,United States,47,Growth,active,2022-03-01,,,annual,wire,27,22032,2027-03-01,Maria Yardley,,Xero
+C1213,Bridgewater Partners,bridgewaterpartners.example,Management consultancy,United States,12,Core,churned,2022-03-02,2026-03-02,Low adoption,monthly,card,0,0,,Nadia Upton,,Xero
+C1214,Harbor Consulting Group,harborconsultinggroup.example,Management consultancy,United States,21,Core,active,2022-03-05,,,monthly,card,12,6768,2027-03-05,Maria Yardley,,Xero
+C1215,Petrov Consulting,petrovconsulting.example,Management consultancy,United States,35,Growth,active,2022-03-07,,,annual,ach,12,9792,2027-03-07,Nadia Upton,,QuickBooks Online
+C1216,Haddad Achebe Chartered Accountants,haddadachebechartereda.example,Accounting firm,United States,48,Growth,churned,2022-03-14,2026-03-14,Low adoption,annual,ach,0,0,,Maria Yardley,,none
+C1217,Corbin Media,corbinmedia.example,Marketing or creative agency,Canada,21,Core,active,2022-03-18,,,quarterly,ach,17,9588,2027-03-18,Hannah Drummond,,Xero
+C1218,Stanhope & Wexler CPAs,stanhopewexlercpas.example,Accounting firm,United Kingdom,75,Growth,active,2022-03-20,,,quarterly,ach,24,19584,2027-03-20,Nadia Upton,,QuickBooks Online
+C1219,Lindqvist & Underhill Technology,lindqvistunderhilltech.example,IT services firm,United States,138,Enterprise,active,2022-03-21,,,annual,ach,32,45792,2027-03-21,Maria Yardley,,Xero
+C1220,Ironbridge Consulting Group,ironbridgeconsultinggr.example,Management consultancy,United States,13,Core,churned,2022-03-24,2023-03-24,Moved to a competitor,quarterly,card,0,0,,Hannah Drummond,,QuickBooks Online
+C1221,Lakeshore Engineering Group,lakeshoreengineeringgr.example,Engineering consultancy,United States,23,Core,churned,2022-03-28,2024-03-28,Moved to a competitor,annual,ach,0,0,,Maria Yardley,,none
+C1222,Devlin Whitlock Engineers,devlinwhitlockengineer.example,Engineering consultancy,United States,348,Enterprise,active,2022-04-01,,,annual,check,51,65856,2027-04-01,Nadia Sinclair,,Xero
+C1223,Studio Zeller,studiozeller.example,Architecture practice,United States,15,Core,active,2022-04-03,,,monthly,ach,21,11844,2027-04-03,Maria Yardley,,none
+C1224,Eastwick Consulting Group,eastwickconsultinggrou.example,Management consultancy,United States,41,Growth,active,2022-04-11,,,annual,ach,27,22032,2027-04-11,Nadia Upton,,Xero
+C1225,Delacroix & Mercer Agency,delacroixmerceragency.example,Marketing or creative agency,United States,17,Core,active,2022-04-14,,,monthly,card,17,9588,2027-04-14,Maria Yardley,,none
+C1226,Fairview Partners,fairviewpartners.example,Management consultancy,United States,20,Core,active,2022-04-17,,,monthly,card,18,10152,2027-04-17,Nadia Sinclair,,QuickBooks Online
+C1227,Fairbanks Consulting,fairbanksconsulting.example,Management consultancy,United Kingdom,42,Growth,active,2022-04-18,,,monthly,card,16,13056,2027-04-18,Maria Yardley,,QuickBooks Online
+C1228,"Tan, Lindqvist & Co",tanlindqvistco.example,Law firm,United States,37,Growth,active,2022-04-18,,,annual,ach,25,20400,2027-04-18,Maria Yardley,,QuickBooks Online
+C1229,Ingram Strategy,ingramstrategy.example,Management consultancy,Canada,20,Core,active,2022-04-18,,,annual,check,16,9024,2027-04-18,Hannah Drummond,,none
+C1230,Sterling Legal,sterlinglegal.example,Law firm,United States,28,Growth,active,2022-04-23,,,quarterly,ach,22,17952,2027-04-23,Hannah Drummond,,QuickBooks Online
+C1231,Studio Rosales,studiorosales.example,Architecture practice,United States,50,Growth,active,2022-04-27,,,annual,ach,43,35088,2027-04-27,Hannah Drummond,,Xero
+C1232,Hartwell Garrick Engineers,hartwellgarrickenginee.example,Engineering consultancy,United States,17,Core,churned,2022-04-28,2026-04-28,Business closed or downsized,monthly,card,0,0,,Nadia Upton,,QuickBooks Online
+C1233,Rosales Consulting,rosalesconsulting.example,Management consultancy,United States,100,Growth,active,2022-05-08,,,monthly,ach,36,29376,2027-05-08,Hannah Drummond,,none
+C1234,Birch Engineering,birchengineering.example,Engineering consultancy,United States,41,Growth,active,2022-05-09,,,annual,check,23,18768,2027-05-09,Hannah Drummond,,QuickBooks Online
+C1235,Pemberton Legal,pembertonlegal.example,Law firm,United States,32,Growth,churned,2022-05-12,2026-05-12,Business closed or downsized,annual,wire,0,0,,Maria Yardley,,QuickBooks Online
+C1236,Petrov Thackeray Chartered Accountants,petrovthackeraycharter.example,Accounting firm,United States,38,Growth,active,2022-05-18,,,annual,ach,20,16320,2027-05-18,Hannah Drummond,,QuickBooks Online
+C1237,Fairview Engineering Group,fairviewengineeringgro.example,Engineering consultancy,United Kingdom,263,Enterprise,active,2022-05-22,,,annual,ach,50,64800,2027-05-22,Maria Yardley,,none
+C1238,Langford Legal,langfordlegal.example,Law firm,United States,43,Growth,active,2022-05-27,,,annual,wire,18,14688,2027-05-27,Nadia Sinclair,,QuickBooks Online
+C1239,Bell Design Partnership,belldesignpartnership.example,Architecture practice,United Kingdom,76,Growth,active,2022-06-07,,,annual,wire,20,16320,2027-06-07,Nadia Upton,,Xero
+C1240,Ingram Hale Engineers,ingramhaleengineers.example,Engineering consultancy,Canada,17,Core,churned,2022-06-14,2024-06-14,Price,monthly,card,0,0,,Nadia Upton,,Xero
+C1241,Nair Zeller Chartered Accountants,nairzellercharteredacc.example,Accounting firm,United States,67,Growth,active,2022-06-17,,,annual,ach,29,23664,2027-06-17,Nadia Upton,,none
+C1242,Okafor & Hale Agency,okaforhaleagency.example,Marketing or creative agency,United States,23,Core,churned,2022-06-19,2024-06-19,Price,quarterly,ach,0,0,,Nadia Upton,,none
+C1243,Glover & Drummond Advisory,gloverdrummondadvisory.example,Management consultancy,United States,39,Growth,active,2022-06-23,,,annual,check,29,23664,2027-06-23,Nadia Upton,,QuickBooks Online
+C1244,Stonegate Partners,stonegatepartners.example,Management consultancy,United States,377,Enterprise,active,2022-06-26,,,annual,ach,62,77472,2027-06-26,Nadia Sinclair,,QuickBooks Online
+C1245,Gallagher Design Partnership,gallagherdesignpartner.example,Architecture practice,Canada,77,Growth,active,2022-07-05,,,annual,ach,34,27744,2027-07-05,Hannah Drummond,,Xero
+C1246,Stonegate Consulting Group,stonegateconsultinggro.example,Management consultancy,United States,53,Growth,churned,2022-07-06,2023-07-06,Low adoption,annual,wire,0,0,,Nadia Upton,,none
+C1247,Hartwell Legal,hartwelllegal.example,Law firm,United States,75,Growth,active,2022-07-06,,,quarterly,ach,46,37536,2027-07-06,Nadia Upton,,none
+C1248,Westbrook Architecture,westbrookarchitecture.example,Architecture practice,United States,42,Growth,active,2022-07-09,,,annual,wire,14,11424,2027-07-09,Nadia Sinclair,,Xero
+C1249,Yardley Media,yardleymedia.example,Marketing or creative agency,United States,297,Enterprise,churned,2022-07-14,2024-07-14,Acquired or merged,annual,ach,0,0,,Hannah Drummond,,none
+C1250,Petrov + Prior Architects,petrovpriorarchitects.example,Architecture practice,United States,70,Growth,churned,2022-07-18,2025-07-18,Acquired or merged,annual,wire,0,0,,Nadia Upton,,none
+C1251,Fairbanks & Abbott CPAs,fairbanksabbottcpas.example,Accounting firm,United States,68,Growth,active,2022-07-20,,,annual,check,35,28560,2027-07-20,Nadia Upton,,QuickBooks Online
+C1252,Zeller Strategy,zellerstrategy.example,Management consultancy,United States,365,Enterprise,active,2022-07-22,,,annual,ach,61,76416,2027-07-22,Nadia Upton,,none
+C1253,Redfern Engineering Group,redfernengineeringgrou.example,Engineering consultancy,United States,45,Growth,active,2022-07-25,,,monthly,card,12,9792,2027-07-25,Hannah Drummond,,QuickBooks Online
+C1254,Upton & Bell Advisory,uptonbelladvisory.example,Management consultancy,United States,101,Growth,active,2022-07-27,,,annual,wire,54,44064,2027-07-27,Hannah Drummond,,Xero
+C1255,Ashgrove Partners,ashgrovepartners.example,Management consultancy,United States,37,Growth,active,2022-07-28,,,monthly,card,16,13056,2027-07-28,Hannah Drummond,,none
+C1256,Bramwell & Petrov Agency,bramwellpetrovagency.example,Marketing or creative agency,United States,35,Growth,active,2022-08-02,,,annual,ach,39,31824,2027-08-02,Hannah Drummond,,QuickBooks Online
+C1257,Hollis IT Partners,hollisitpartners.example,IT services firm,United States,40,Growth,churned,2022-08-02,2023-08-02,Low adoption,annual,wire,0,0,,Nadia Sinclair,,Xero
+C1258,Drummond Strategy,drummondstrategy.example,Management consultancy,United States,52,Growth,churned,2022-08-05,2024-08-05,Low adoption,quarterly,card,0,0,,Maria Yardley,,Xero
+C1259,Fairbanks Legal,fairbankslegal.example,Law firm,United Kingdom,20,Core,active,2022-08-06,,,monthly,card,13,7332,2027-08-06,Nadia Upton,,Xero
+C1260,Ruiz & Finch Advisory,ruizfinchadvisory.example,Management consultancy,United States,32,Growth,active,2022-08-08,,,annual,ach,24,19584,2027-08-08,Nadia Sinclair,,none
+C1261,Wexler & Hume Advisory,wexlerhumeadvisory.example,Management consultancy,United States,47,Growth,active,2022-08-10,,,quarterly,wire,20,16320,2027-08-10,Nadia Upton,,QuickBooks Online
+C1262,Prior Ambrose Chartered Accountants,priorambrosechartereda.example,Accounting firm,United Kingdom,33,Growth,active,2022-08-14,,,annual,ach,15,12240,2027-08-14,Nadia Upton,,none
+C1263,Tavish Legal,tavishlegal.example,Law firm,United States,32,Core,active,2022-08-14,,,quarterly,card,11,6204,2027-08-14,Nadia Sinclair,,none
+C1264,Westbrook Engineering Group,westbrookengineeringgr.example,Engineering consultancy,United States,227,Enterprise,active,2022-08-14,,,annual,ach,34,47904,2027-08-14,Nadia Upton,,QuickBooks Online
+C1265,Studio Oyelaran,studiooyelaran.example,Architecture practice,United States,22,Growth,active,2022-08-17,,,annual,ach,19,15504,2027-08-17,Hannah Drummond,,Xero
+C1266,Thackeray Accounting,thackerayaccounting.example,Accounting firm,United States,28,Core,active,2022-08-18,,,annual,ach,14,7896,2027-08-18,Nadia Upton,,QuickBooks Online
+C1267,Birch & Ellery CPAs,birchellerycpas.example,Accounting firm,United Kingdom,36,Growth,churned,2022-08-20,2025-08-20,Switched to accounting suite module,annual,check,0,0,,Nadia Sinclair,,none
+C1268,"Castell, Hume & Co",castellhumeco.example,Law firm,United States,15,Core,active,2022-08-20,,,monthly,card,9,5076,2027-08-20,Nadia Sinclair,,none
+C1269,Oakfield Consulting Group,oakfieldconsultinggrou.example,Management consultancy,United States,30,Growth,churned,2022-08-22,2024-08-22,Low adoption,monthly,card,0,0,,Maria Yardley,,QuickBooks Online
+C1270,"Reyes, Novak & Co",reyesnovakco.example,Law firm,United States,16,Core,churned,2022-08-23,2024-08-23,Business closed or downsized,annual,ach,0,0,,Nadia Sinclair,,QuickBooks Online
+C1271,Lowell IT Partners,lowellitpartners.example,IT services firm,United States,21,Core,active,2022-08-25,,,monthly,card,25,14100,2027-08-25,Maria Yardley,,QuickBooks Online
+C1272,Oakfield Engineering Group,oakfieldengineeringgro.example,Engineering consultancy,United Kingdom,32,Core,active,2022-08-25,,,monthly,card,18,10152,2027-08-25,Nadia Sinclair,,none
+C1273,Jessop & Orwell Agency,jessoporwellagency.example,Marketing or creative agency,United States,353,Enterprise,active,2022-08-26,,,annual,ach,48,62688,2027-08-26,Nadia Sinclair,,Xero
+C1274,Harbor Digital,harbordigital.example,Marketing or creative agency,United States,28,Growth,active,2022-08-27,,,monthly,card,16,13056,2027-08-27,Nadia Sinclair,,none
+C1275,Oakfield Digital,oakfielddigital.example,Marketing or creative agency,United States,20,Core,active,2022-08-28,,,monthly,card,23,12972,2027-08-28,Nadia Upton,,QuickBooks Online
+C1276,Quill Legal,quilllegal.example,Law firm,United States,25,Growth,churned,2022-09-01,2024-09-01,Price,annual,ach,0,0,,Nadia Upton,,QuickBooks Online
+C1277,Birch Legal,birchlegal.example,Law firm,United States,16,Core,active,2022-09-07,,,annual,ach,12,6768,2027-09-07,Nadia Sinclair,,QuickBooks Online
+C1278,Kowalczyk + Stanhope Architects,kowalczykstanhopearchi.example,Architecture practice,United States,22,Core,active,2022-09-07,,,monthly,card,15,8460,2027-09-07,Maria Yardley,,Xero
+C1279,Kessler & Moreau LLP,kesslermoreaullp.example,Law firm,United States,35,Growth,churned,2022-09-10,2025-09-10,Price,quarterly,ach,0,0,,Nadia Upton,,Xero
+C1280,Redfern Partners,redfernpartners.example,Management consultancy,United Kingdom,18,Core,active,2022-09-12,,,monthly,card,5,2820,2027-09-12,Nadia Sinclair,,Xero
+C1281,Thorne Engineering,thorneengineering.example,Engineering consultancy,United Kingdom,21,Core,active,2022-09-13,,,annual,ach,18,10152,2027-09-13,Maria Yardley,,QuickBooks Online
+C1282,Eastman & Wexler CPAs,eastmanwexlercpas.example,Accounting firm,United States,189,Enterprise,active,2022-09-16,,,annual,ach,30,43680,2027-09-16,Nadia Sinclair,,QuickBooks Online
+C1283,Calloway Engineering,callowayengineering.example,Engineering consultancy,United States,50,Growth,active,2022-09-16,,,annual,check,29,23664,2027-09-16,Maria Yardley,,none
+C1284,Sinclair & Vance LLP,sinclairvancellp.example,Law firm,United States,56,Growth,active,2022-09-18,,,annual,ach,20,16320,2027-09-18,Maria Yardley,,none
+C1285,"Radcliffe, Prior & Co",radcliffepriorco.example,Law firm,United States,38,Growth,active,2022-09-19,,,annual,wire,14,11424,2027-09-19,Nadia Upton,,Xero
+C1286,Studio Brandt,studiobrandt.example,Architecture practice,United States,37,Growth,active,2022-09-23,,,annual,wire,32,26112,2027-09-23,Nadia Sinclair,,QuickBooks Online
+C1287,Hollis Strategy,hollisstrategy.example,Management consultancy,Canada,23,Core,active,2022-09-24,,,monthly,card,15,8460,2027-09-24,Maria Yardley,,QuickBooks Online
+C1288,Fairview Technology Services,fairviewtechnologyserv.example,IT services firm,United States,10,Core,active,2022-09-26,,,annual,ach,10,5640,2027-09-26,Nadia Sinclair,,none
+C1289,Upton Strategy,uptonstrategy.example,Management consultancy,United Kingdom,66,Growth,active,2022-10-04,,,annual,check,24,19584,2027-10-04,Nadia Sinclair,,none
+C1290,Gallagher Consulting,gallagherconsulting.example,Management consultancy,United States,62,Growth,active,2022-10-06,,,annual,ach,12,9792,2027-10-06,Nadia Sinclair,,none
+C1291,Garrick Consulting,garrickconsulting.example,Management consultancy,United Kingdom,33,Growth,churned,2022-10-11,2026-10-11,Moved to a competitor,annual,ach,0,0,,Maria Yardley,,Xero
+C1292,Thornfield Digital,thornfielddigital.example,Marketing or creative agency,United States,40,Growth,active,2022-10-12,,,annual,ach,24,19584,2027-10-12,Nadia Upton,,Xero
+C1293,Ashby & Wexler LLP,ashbywexlerllp.example,Law firm,United Kingdom,19,Core,active,2022-10-13,,,quarterly,ach,12,6768,2027-10-13,Maria Yardley,,QuickBooks Online
+C1294,Quill Zeller Chartered Accountants,quillzellercharteredac.example,Accounting firm,United Kingdom,16,Core,churned,2022-10-17,2024-10-17,Low adoption,monthly,card,0,0,,Nadia Sinclair,,QuickBooks Online
+C1295,Eastwick Digital,eastwickdigital.example,Marketing or creative agency,United Kingdom,49,Growth,churned,2022-10-18,2025-10-18,Moved to a competitor,annual,check,0,0,,Nadia Sinclair,,QuickBooks Online
+C1296,Mott Strategy,mottstrategy.example,Management consultancy,United States,127,Enterprise,active,2022-10-19,,,annual,ach,24,37344,2027-10-19,Nadia Sinclair,,none
+C1297,Highmoor Engineering Group,highmoorengineeringgro.example,Engineering consultancy,United States,73,Growth,active,2022-10-22,,,monthly,card,26,21216,2027-10-22,Maria Yardley,,QuickBooks Online
+C1298,Gallagher & Holloway Advisory,gallagherhollowayadvis.example,Management consultancy,United Kingdom,16,Growth,churned,2022-10-22,2025-10-22,Low adoption,annual,wire,0,0,,Nadia Sinclair,,none
+C1299,Hollis & Calloway Agency,holliscallowayagency.example,Marketing or creative agency,United States,76,Growth,active,2022-10-25,,,monthly,card,30,24480,2027-10-25,Maria Yardley,,Xero
+C1300,Westbrook Technology Services,westbrooktechnologyser.example,IT services firm,United States,44,Growth,churned,2022-10-26,2026-10-26,Low adoption,annual,wire,0,0,,Maria Yardley,,none
+C1301,Kingsway Consulting Group,kingswayconsultinggrou.example,Management consultancy,United States,28,Growth,active,2022-11-03,,,annual,ach,13,10608,2026-11-03,Maria Yardley,,none
+C1302,Calloway IT Partners,callowayitpartners.example,IT services firm,United States,17,Core,churned,2022-11-07,2024-11-07,Support and reliability,monthly,card,0,0,,Maria Yardley,,none
+C1303,Studio Petrov,studiopetrov.example,Architecture practice,Canada,23,Core,active,2022-11-07,,,monthly,card,17,9588,2026-11-07,Maria Yardley,,none
+C1304,Ashgrove Consulting Group,ashgroveconsultinggrou.example,Management consultancy,United States,62,Growth,active,2022-11-11,,,annual,wire,22,17952,2026-11-11,Nadia Upton,,Xero
+C1305,Sinclair Consulting,sinclairconsulting.example,Management consultancy,Canada,51,Growth,active,2022-11-13,,,quarterly,wire,29,23664,2026-11-13,Nadia Sinclair,,none
+C1306,Haddad Thorne Law,haddadthornelaw.example,Law firm,United States,40,Growth,active,2022-11-14,,,quarterly,card,14,11424,2026-11-14,Nadia Sinclair,,QuickBooks Online
+C1307,Eastman + Radcliffe Architects,eastmanradcliffearchit.example,Architecture practice,United Kingdom,12,Core,active,2022-11-21,,,monthly,card,9,5076,2026-11-21,Nadia Upton,,none
+C1308,Lindqvist & Mercer Technology,lindqvistmercertechnol.example,IT services firm,United States,14,Core,churned,2022-11-23,2025-11-23,Low adoption,annual,ach,0,0,,Hannah Drummond,,none
+C1309,Hale & Thackeray Agency,halethackerayagency.example,Marketing or creative agency,United States,43,Growth,active,2022-11-27,,,annual,check,20,16320,2026-11-27,Hannah Drummond,,none
+C1310,Bell Strategy,bellstrategy.example,Management consultancy,United Kingdom,45,Growth,churned,2022-12-01,2024-12-01,Low adoption,annual,check,0,0,,Hannah Drummond,,QuickBooks Online
+C1311,Upton & Delacroix LLP,uptondelacroixllp.example,Law firm,United States,67,Growth,active,2022-12-03,,,annual,ach,21,17136,2026-12-03,Nadia Upton,,Xero
+C1312,Nair Legal,nairlegal.example,Law firm,Canada,88,Growth,active,2022-12-05,,,annual,check,33,26928,2026-12-05,Maria Yardley,,QuickBooks Online
+C1313,Ruiz Consulting,ruizconsulting.example,Management consultancy,Canada,59,Growth,active,2022-12-06,,,annual,wire,16,13056,2026-12-06,Hannah Drummond,,QuickBooks Online
+C1314,Reyes Wexler Law,reyeswexlerlaw.example,Law firm,United States,216,Enterprise,active,2022-12-09,,,annual,ach,87,103872,2026-12-09,Maria Yardley,,Xero
+C1315,Hume & Duarte LLP,humeduartellp.example,Law firm,United States,28,Core,churned,2022-12-09,2024-12-09,Low adoption,annual,wire,0,0,,Hannah Drummond,,Xero
+C1316,Glover Strategy,gloverstrategy.example,Management consultancy,United States,185,Enterprise,active,2022-12-13,,,quarterly,wire,25,38400,2026-12-13,Maria Yardley,,none
+C1317,Lindqvist & Hume Advisory,lindqvisthumeadvisory.example,Management consultancy,United States,38,Growth,active,2022-12-13,,,annual,ach,28,22848,2026-12-13,Hannah Drummond,,QuickBooks Online
+C1318,Corbin Malhotra Engineers,corbinmalhotraengineer.example,Engineering consultancy,United States,12,Core,active,2022-12-13,,,annual,ach,9,5076,2026-12-13,Nadia Upton,,Xero
+C1319,Hume Accounting,humeaccounting.example,Accounting firm,United States,14,Core,active,2022-12-16,,,monthly,card,6,3384,2026-12-16,Maria Yardley,,Xero
+C1320,Riverside Engineering Group,riversideengineeringgr.example,Engineering consultancy,Canada,31,Core,churned,2022-12-20,2025-12-20,Low adoption,quarterly,ach,0,0,,Nadia Upton,,none
+C1321,Riverside Digital,riversidedigital.example,Marketing or creative agency,United States,9,Core,active,2022-12-26,,,annual,ach,9,5076,2026-12-26,Nadia Upton,,none
+C1322,Hume & Ambrose LLP,humeambrosellp.example,Law firm,United States,54,Growth,active,2022-12-27,,,monthly,card,16,13056,2026-12-27,Nadia Sinclair,,none
+C1323,Abara & Marsh CPAs,abaramarshcpas.example,Accounting firm,Canada,54,Growth,active,2023-01-01,,,annual,wire,36,29376,2027-01-01,Hannah Drummond,referral,none
+C1324,Radcliffe Media,radcliffemedia.example,Marketing or creative agency,United States,36,Growth,active,2023-01-09,,,annual,ach,22,17952,2027-01-09,Nadia Sinclair,referral,QuickBooks Online
+C1325,Hartwell Tan Engineers,hartwelltanengineers.example,Engineering consultancy,United States,38,Growth,active,2023-01-14,,,quarterly,ach,24,19584,2027-01-14,Maria Yardley,referral,QuickBooks Online
+C1326,Yates & Underhill LLP,yatesunderhillllp.example,Law firm,United States,13,Core,active,2023-01-17,,,annual,wire,5,2820,2027-01-17,Maria Yardley,direct,Xero
+C1327,Wexler Whitfield Chartered Accountants,wexlerwhitfieldcharter.example,Accounting firm,United States,66,Growth,active,2023-01-18,,,annual,ach,31,25296,2027-01-18,Nadia Sinclair,organic_search,Xero
+C1328,Highmoor Digital,highmoordigital.example,Marketing or creative agency,United States,46,Growth,churned,2023-02-10,2024-02-10,Moved to a competitor,annual,wire,0,0,,Hannah Drummond,referral,QuickBooks Online
+C1329,"Tavish, Brandt & Co",tavishbrandtco.example,Law firm,United States,238,Enterprise,active,2023-02-10,,,annual,wire,45,59520,2027-02-10,Nadia Upton,organic_search,Xero
+C1330,Calloway Legal,callowaylegal.example,Law firm,United States,222,Enterprise,active,2023-02-14,,,annual,ach,35,48960,2027-02-14,Nadia Upton,organic_search,none
+C1331,Fairbanks Media,fairbanksmedia.example,Marketing or creative agency,United Kingdom,30,Core,active,2023-02-18,,,annual,ach,14,7896,2027-02-18,Nadia Sinclair,organic_search,Xero
+C1332,Corbin Upton Engineers,corbinuptonengineers.example,Engineering consultancy,United States,28,Core,active,2023-03-10,,,annual,wire,20,11280,2027-03-10,Nadia Sinclair,paid_search,none
+C1333,Zeller + Finch Architects,zellerfincharchitects.example,Architecture practice,United States,49,Growth,active,2023-03-11,,,annual,wire,23,18768,2027-03-11,Nadia Sinclair,paid_search,QuickBooks Online
+C1334,"Mott, Novak & Co",mottnovakco.example,Law firm,United States,18,Core,churned,2023-03-12,2024-03-12,Low adoption,annual,wire,0,0,,Nadia Sinclair,outbound,none
+C1335,Hume Brandt IT,humebrandtit.example,IT services firm,United States,54,Growth,active,2023-03-18,,,annual,wire,21,17136,2027-03-18,Nadia Sinclair,organic_search,Xero
+C1336,Studio Moreau,studiomoreau.example,Architecture practice,United States,43,Growth,active,2023-03-20,,,annual,ach,35,28560,2027-03-20,Nadia Sinclair,event,none
+C1337,Pemberton Consulting,pembertonconsulting.example,Management consultancy,United States,223,Enterprise,active,2023-03-26,,,annual,ach,42,56352,2027-03-26,Maria Yardley,direct,QuickBooks Online
+C1338,Stonegate Engineering Group,stonegateengineeringgr.example,Engineering consultancy,United States,19,Growth,churned,2023-04-08,2025-04-08,Acquired or merged,monthly,card,0,0,,Hannah Drummond,referral,Xero
+C1339,Studio Mott,studiomott.example,Architecture practice,United Kingdom,18,Core,churned,2023-04-19,2026-04-19,Switched to accounting suite module,monthly,card,0,0,,Nadia Sinclair,referral,Xero
+C1340,Reyes Holloway Engineers,reyeshollowayengineers.example,Engineering consultancy,United States,22,Growth,churned,2023-04-19,2025-04-19,Moved to a competitor,monthly,ach,0,0,,Maria Yardley,outbound,none
+C1341,"Quill, Mott & Co",quillmottco.example,Law firm,United States,48,Growth,active,2023-05-09,,,monthly,card,24,19584,2027-05-09,Hannah Drummond,outbound,none
+C1342,Moreau & Crane Agency,moreaucraneagency.example,Marketing or creative agency,United States,28,Core,active,2023-05-09,,,monthly,card,14,7896,2027-05-09,Nadia Sinclair,paid_search,QuickBooks Online
+C1343,Lowell Novak Engineers,lowellnovakengineers.example,Engineering consultancy,United States,22,Core,active,2023-05-20,,,annual,ach,14,7896,2027-05-20,Hannah Drummond,paid_search,none
+C1344,Whitfield Strategy,whitfieldstrategy.example,Management consultancy,United States,58,Growth,active,2023-05-25,,,annual,wire,33,26928,2027-05-25,Hannah Drummond,outbound,QuickBooks Online
+C1345,Orwell Media,orwellmedia.example,Marketing or creative agency,United States,31,Core,active,2023-06-11,,,monthly,card,16,9024,2027-06-11,Hannah Drummond,event,none
+C1346,Yardley & Duarte Advisory,yardleyduarteadvisory.example,Management consultancy,United Kingdom,25,Core,active,2023-06-15,,,monthly,ach,12,6768,2027-06-15,Maria Yardley,direct,QuickBooks Online
+C1347,Ashby + Hartwell Architects,ashbyhartwellarchitect.example,Architecture practice,United States,40,Growth,churned,2023-06-15,2025-06-15,Low adoption,monthly,card,0,0,,Maria Yardley,referral,QuickBooks Online
+C1348,Ellery Legal,ellerylegal.example,Law firm,Canada,422,Enterprise,active,2023-06-17,,,quarterly,card,55,70080,2027-06-17,Maria Yardley,organic_search,QuickBooks Online
+C1349,Yates Accounting,yatesaccounting.example,Accounting firm,United States,60,Growth,active,2023-06-26,,,annual,ach,20,16320,2027-06-26,Nadia Sinclair,organic_search,QuickBooks Online
+C1350,Clearwater Consulting Group,clearwaterconsultinggr.example,Management consultancy,Canada,38,Growth,active,2023-07-02,,,quarterly,ach,14,11424,2027-07-02,Nadia Sinclair,referral,QuickBooks Online
+C1351,Stonegate Architecture,stonegatearchitecture.example,Architecture practice,United States,29,Core,churned,2023-07-14,2025-07-14,Low adoption,annual,wire,0,0,,Hannah Drummond,referral,QuickBooks Online
+C1352,Sterling Fairbanks IT,sterlingfairbanksit.example,IT services firm,United States,19,Core,churned,2023-07-24,2024-07-24,Low adoption,monthly,card,0,0,,Hannah Drummond,organic_search,QuickBooks Online
+C1353,Ellery Achebe Chartered Accountants,elleryachebechartereda.example,Accounting firm,United States,24,Core,active,2023-07-25,,,monthly,card,17,9588,2027-07-25,Hannah Drummond,event,none
+C1354,Studio Abara,studioabara.example,Architecture practice,United Kingdom,21,Core,churned,2023-08-02,2025-08-02,Moved to a competitor,quarterly,ach,0,0,,Nadia Upton,organic_search,none
+C1355,Abara Consulting,abaraconsulting.example,Management consultancy,United States,20,Core,active,2023-08-03,,,annual,ach,18,10152,2027-08-03,Nadia Upton,outbound,QuickBooks Online
+C1356,Drummond & Iyer Agency,drummondiyeragency.example,Marketing or creative agency,United States,39,Growth,active,2023-08-03,,,quarterly,ach,24,19584,2027-08-03,Nadia Upton,organic_search,none
+C1357,Yardley & Malhotra Agency,yardleymalhotraagency.example,Marketing or creative agency,United States,50,Growth,churned,2023-08-16,2026-08-16,Support and reliability,annual,ach,0,0,,Nadia Sinclair,organic_search,none
+C1358,Thackeray Media,thackeraymedia.example,Marketing or creative agency,United States,78,Growth,active,2023-09-02,,,quarterly,ach,34,27744,2027-09-02,Nadia Upton,paid_search,none
+C1359,Ashby Voss Chartered Accountants,ashbyvosscharteredacco.example,Accounting firm,United Kingdom,18,Core,churned,2023-09-09,2025-09-09,Low adoption,monthly,card,0,0,,Hannah Drummond,organic_search,QuickBooks Online
+C1360,Nakamura Hume Engineers,nakamurahumeengineers.example,Engineering consultancy,Canada,41,Growth,active,2023-09-09,,,quarterly,card,9,7344,2027-09-09,Maria Yardley,organic_search,none
+C1361,Thornfield Consulting Group,thornfieldconsultinggr.example,Management consultancy,United States,133,Enterprise,active,2023-09-14,,,annual,ach,26,39456,2027-09-14,Nadia Upton,organic_search,none
+C1362,Tan Kowalczyk Engineers,tankowalczykengineers.example,Engineering consultancy,United States,48,Growth,active,2023-09-15,,,annual,ach,37,30192,2027-09-15,Nadia Sinclair,referral,QuickBooks Online
+C1363,Gallagher Legal,gallagherlegal.example,Law firm,United States,29,Core,active,2023-09-25,,,monthly,card,20,11280,2027-09-25,Maria Yardley,direct,QuickBooks Online
+C1364,Stanhope Consulting,stanhopeconsulting.example,Management consultancy,United States,62,Growth,active,2023-10-06,,,annual,wire,26,21216,2027-10-06,Nadia Sinclair,event,none
+C1365,Kessler Design Partnership,kesslerdesignpartnersh.example,Architecture practice,United States,16,Core,churned,2023-10-17,2025-10-17,Low adoption,monthly,card,0,0,,Hannah Drummond,organic_search,none
+C1366,Kessler Consulting,kesslerconsulting.example,Management consultancy,United States,302,Enterprise,active,2023-10-27,,,quarterly,wire,49,63744,2027-10-27,Nadia Upton,outbound,QuickBooks Online
+C1367,"Novak, Okafor & Co",novakokaforco.example,Law firm,United States,57,Growth,churned,2023-10-28,2026-10-28,Moved to a competitor,annual,check,0,0,,Maria Yardley,paid_search,none
+C1368,Riverside Technology Services,riversidetechnologyser.example,IT services firm,United States,357,Enterprise,active,2023-11-05,,,annual,check,52,66912,2026-11-05,Nadia Upton,direct,QuickBooks Online
+C1369,Hume Marsh Law,humemarshlaw.example,Law firm,United States,78,Growth,active,2023-11-16,,,annual,wire,29,23664,2026-11-16,Hannah Drummond,organic_search,none
+C1370,Ellery & Bramwell CPAs,ellerybramwellcpas.example,Accounting firm,United States,259,Enterprise,active,2023-11-18,,,annual,ach,43,57408,2026-11-18,Maria Yardley,event,Xero
+C1371,Calloway Consulting,callowayconsulting.example,Management consultancy,United States,37,Growth,active,2023-12-01,,,annual,ach,13,10608,2026-12-01,Nadia Sinclair,referral,QuickBooks Online
+C1372,Ambrose & Sinclair Advisory,ambrosesinclairadvisor.example,Management consultancy,United States,28,Core,active,2023-12-03,,,annual,ach,15,8460,2026-12-03,Nadia Upton,event,Xero
+C1373,Eastwick Partners,eastwickpartners.example,Management consultancy,United States,49,Growth,active,2023-12-17,,,annual,wire,15,12240,2026-12-17,Nadia Sinclair,outbound,QuickBooks Online
+C1374,Hale & Fairbanks LLP,halefairbanksllp.example,Law firm,United States,32,Growth,churned,2023-12-26,2024-12-26,Low adoption,quarterly,ach,0,0,,Nadia Sinclair,direct,QuickBooks Online
+C1375,Glover Engineering,gloverengineering.example,Engineering consultancy,United Kingdom,46,Growth,active,2024-01-02,,,monthly,card,27,22032,2027-01-02,Maria Yardley,referral,QuickBooks Online
+C1376,Reyes Strategy,reyesstrategy.example,Management consultancy,United States,12,Core,active,2024-01-08,,,monthly,ach,7,3948,2027-01-08,Nadia Sinclair,organic_search,none
+C1377,Moreau & Quill Technology,moreauquilltechnology.example,IT services firm,United States,52,Growth,active,2024-01-08,,,annual,check,22,17952,2027-01-08,Nadia Upton,direct,QuickBooks Online
+C1378,Marsh & Moreau Advisory,marshmoreauadvisory.example,Management consultancy,United States,31,Core,active,2024-01-17,,,annual,wire,19,10716,2027-01-17,Maria Yardley,organic_search,QuickBooks Online
+C1379,Ruiz & Whitfield CPAs,ruizwhitfieldcpas.example,Accounting firm,United States,20,Core,active,2024-02-01,,,monthly,card,18,10152,2027-02-01,Nadia Upton,organic_search,Xero
+C1380,Crane Consulting,craneconsulting.example,Management consultancy,United Kingdom,318,Enterprise,active,2024-02-12,,,annual,ach,47,61632,2027-02-12,Maria Yardley,referral,Xero
+C1381,Mbeki Design Partnership,mbekidesignpartnership.example,Architecture practice,United States,69,Growth,active,2024-02-16,,,annual,wire,30,24480,2027-02-16,Nadia Upton,referral,QuickBooks Online
+C1382,Delacroix & Vance CPAs,delacroixvancecpas.example,Accounting firm,United States,42,Growth,active,2024-02-18,,,annual,check,23,18768,2027-02-18,Nadia Sinclair,organic_search,none
+C1383,Underhill Media,underhillmedia.example,Marketing or creative agency,United States,26,Core,active,2024-03-27,,,annual,wire,18,10152,2027-03-27,Nadia Upton,referral,Xero
+C1384,Yardley Legal,yardleylegal.example,Law firm,United States,23,Growth,active,2024-03-27,,,annual,ach,15,12240,2027-03-27,Hannah Drummond,referral,none
+C1385,Farrow IT Partners,farrowitpartners.example,IT services firm,United States,19,Core,churned,2024-03-28,2025-03-28,Low adoption,quarterly,ach,0,0,,Hannah Drummond,paid_search,Xero
+C1386,Gallagher IT Partners,gallagheritpartners.example,IT services firm,United States,58,Growth,churned,2024-04-04,2025-04-04,Switched to accounting suite module,annual,ach,0,0,,Hannah Drummond,organic_search,QuickBooks Online
+C1387,Langford & Iyer Agency,langfordiyeragency.example,Marketing or creative agency,Canada,51,Growth,active,2024-04-06,,,annual,check,28,22848,2027-04-06,Hannah Drummond,organic_search,QuickBooks Online
+C1388,Lowell Design Partnership,lowelldesignpartnershi.example,Architecture practice,Canada,30,Growth,active,2024-04-18,,,quarterly,wire,16,13056,2027-04-18,Nadia Upton,direct,QuickBooks Online
+C1389,Okafor Farrow Chartered Accountants,okaforfarrowchartereda.example,Accounting firm,United States,24,Growth,active,2024-04-26,,,annual,wire,15,12240,2027-04-26,Nadia Upton,organic_search,Xero
+C1390,Upton & Tavish Advisory,uptontavishadvisory.example,Management consultancy,United States,56,Growth,active,2024-04-27,,,quarterly,ach,17,13872,2027-04-27,Hannah Drummond,direct,none
+C1391,Ruiz Media,ruizmedia.example,Marketing or creative agency,Canada,76,Growth,active,2024-05-09,,,annual,check,29,23664,2027-05-09,Hannah Drummond,organic_search,none
+C1392,Hume Lindqvist Engineers,humelindqvistengineers.example,Engineering consultancy,United States,48,Growth,active,2024-05-23,,,annual,wire,30,24480,2027-05-23,Nadia Sinclair,partner,QuickBooks Online
+C1393,Clearwater Partners,clearwaterpartners.example,Management consultancy,United States,29,Core,active,2024-05-25,,,annual,wire,17,9588,2027-05-25,Nadia Upton,organic_search,QuickBooks Online
+C1394,Northgate Technology Services,northgatetechnologyser.example,IT services firm,United States,182,Enterprise,active,2024-05-27,,,quarterly,ach,16,28896,2027-05-27,Hannah Drummond,organic_search,Xero
+C1395,Lindgren Media,lindgrenmedia.example,Marketing or creative agency,United States,95,Growth,churned,2024-06-14,2025-06-14,Low adoption,quarterly,ach,0,0,,Nadia Upton,event,QuickBooks Online
+C1396,Bridgewater Engineering Group,bridgewaterengineering.example,Engineering consultancy,Canada,94,Growth,churned,2024-06-19,2026-06-19,Price,annual,check,0,0,,Nadia Sinclair,direct,QuickBooks Online
+C1397,Kowalczyk Consulting,kowalczykconsulting.example,Management consultancy,United States,79,Growth,active,2024-06-24,,,annual,wire,30,24480,2027-06-24,Maria Yardley,outbound,QuickBooks Online
+C1398,Rosales Kowalczyk Chartered Accountants,rosaleskowalczykcharte.example,Accounting firm,United States,27,Core,churned,2024-06-25,2026-06-25,Support and reliability,annual,wire,0,0,,Nadia Upton,partner,Xero
+C1399,Ambrose Strategy,ambrosestrategy.example,Management consultancy,Canada,26,Core,active,2024-07-04,,,quarterly,ach,15,8460,2027-07-04,Nadia Sinclair,referral,QuickBooks Online
+C1400,"Bell, Fairbanks & Co",bellfairbanksco.example,Law firm,United States,17,Core,active,2024-07-11,,,annual,wire,14,7896,2027-07-11,Nadia Upton,referral,QuickBooks Online
+C1401,Farrow Yates Chartered Accountants,farrowyatescharteredac.example,Accounting firm,United States,15,Core,churned,2024-07-15,2025-07-15,Low adoption,monthly,card,0,0,,Nadia Upton,outbound,QuickBooks Online
+C1402,Jessop Legal,jessoplegal.example,Law firm,United States,77,Growth,active,2024-07-19,,,annual,wire,31,25296,2027-07-19,Nadia Sinclair,direct,none
+C1403,Clearwater Creative,clearwatercreative.example,Marketing or creative agency,United States,42,Growth,active,2024-07-26,,,quarterly,wire,27,22032,2027-07-26,Hannah Drummond,event,QuickBooks Online
+C1404,Underhill Farrow Law,underhillfarrowlaw.example,Law firm,United States,34,Growth,active,2024-08-10,,,annual,wire,26,21216,2027-08-10,Hannah Drummond,referral,none
+C1405,Millbrook Consulting Group,millbrookconsultinggro.example,Management consultancy,United States,15,Core,active,2024-08-10,,,monthly,card,11,6204,2027-08-10,Hannah Drummond,organic_search,QuickBooks Online
+C1406,Hartwell & Kowalczyk Agency,hartwellkowalczykagenc.example,Marketing or creative agency,Canada,69,Growth,active,2024-08-21,,,annual,wire,27,22032,2027-08-21,Maria Yardley,organic_search,Xero
+C1407,Ambrose & Lowell Advisory,ambroselowelladvisory.example,Management consultancy,United States,23,Core,active,2024-08-21,,,monthly,ach,14,7896,2027-08-21,Maria Yardley,referral,QuickBooks Online
+C1408,Studio Finch,studiofinch.example,Architecture practice,United Kingdom,34,Growth,active,2024-08-22,,,annual,wire,17,13872,2027-08-22,Hannah Drummond,outbound,QuickBooks Online
+C1409,Wexler Media,wexlermedia.example,Marketing or creative agency,United Kingdom,42,Growth,active,2024-09-04,,,monthly,ach,18,14688,2027-09-04,Hannah Drummond,referral,QuickBooks Online
+C1410,Whitlock Ambrose IT,whitlockambroseit.example,IT services firm,United States,25,Core,active,2024-09-06,,,annual,ach,11,6204,2027-09-06,Maria Yardley,paid_social,QuickBooks Online
+C1411,Voss & Kowalczyk Agency,vosskowalczykagency.example,Marketing or creative agency,Canada,41,Growth,active,2024-09-13,,,annual,ach,16,13056,2027-09-13,Nadia Sinclair,organic_search,Xero
+C1412,Banerjee Design Partnership,banerjeedesignpartners.example,Architecture practice,United States,33,Growth,active,2024-09-14,,,quarterly,ach,25,20400,2027-09-14,Hannah Drummond,referral,none
+C1413,Reyes Consulting,reyesconsulting.example,Management consultancy,United States,307,Enterprise,active,2024-10-17,,,annual,check,37,51072,2027-10-17,Nadia Upton,organic_search,QuickBooks Online
+C1414,Lindqvist Strategy,lindqviststrategy.example,Management consultancy,United Kingdom,49,Growth,active,2024-10-18,,,annual,check,28,22848,2027-10-18,Hannah Drummond,direct,QuickBooks Online
+C1415,Moreau Strategy,moreaustrategy.example,Management consultancy,United States,37,Growth,active,2024-10-20,,,annual,ach,15,12240,2027-10-20,Hannah Drummond,organic_search,Xero
+C1416,Hume & Ashby CPAs,humeashbycpas.example,Accounting firm,United Kingdom,27,Core,churned,2024-11-03,2025-11-03,Low adoption,monthly,card,0,0,,Maria Yardley,organic_search,none
+C1417,Kowalczyk IT Partners,kowalczykitpartners.example,IT services firm,United States,29,Growth,active,2024-11-06,,,annual,wire,13,10608,2026-11-06,Maria Yardley,organic_search,none
+C1418,Moreau & Glover Advisory,moreaugloveradvisory.example,Management consultancy,United States,52,Growth,active,2024-11-08,,,quarterly,card,21,17136,2026-11-08,Maria Yardley,organic_search,QuickBooks Online
+C1419,Eastman Media,eastmanmedia.example,Marketing or creative agency,Canada,189,Enterprise,active,2024-11-27,,,annual,check,41,55296,2026-11-27,Nadia Sinclair,organic_search,none
+C1420,Orwell & Bramwell CPAs,orwellbramwellcpas.example,Accounting firm,United States,150,Enterprise,active,2024-12-01,,,annual,ach,37,51072,2026-12-01,Hannah Drummond,direct,QuickBooks Online
+C1421,Castellano Design Partnership,castellanodesignpartne.example,Architecture practice,United States,53,Growth,active,2024-12-11,,,quarterly,ach,21,17136,2026-12-11,Nadia Upton,partner,QuickBooks Online
+C1422,Sterling & Devlin Advisory,sterlingdevlinadvisory.example,Management consultancy,United States,40,Growth,active,2024-12-16,,,annual,wire,22,17952,2026-12-16,Nadia Sinclair,organic_search,none
+C1423,Studio Ruiz,studioruiz.example,Architecture practice,United States,33,Growth,active,2024-12-19,,,annual,ach,26,21216,2026-12-19,Hannah Drummond,organic_search,Xero
+C1424,Thackeray IT Partners,thackerayitpartners.example,IT services firm,United States,65,Growth,active,2025-01-03,,,quarterly,card,21,17136,2027-01-03,Nadia Upton,partner,QuickBooks Online
+C1425,Gallagher Fairbanks Chartered Accountants,gallagherfairbankschar.example,Accounting firm,United States,44,Growth,active,2025-01-07,,,annual,ach,21,17136,2027-01-07,Maria Yardley,event,QuickBooks Online
+C1426,Eastman Engineering,eastmanengineering.example,Engineering consultancy,United States,42,Growth,active,2025-01-08,,,quarterly,card,16,13056,2027-01-08,Hannah Drummond,outbound,QuickBooks Online
+C1427,Stonegate Digital,stonegatedigital.example,Marketing or creative agency,United States,13,Core,churned,2025-01-21,2026-01-21,Low adoption,annual,wire,0,0,,Nadia Sinclair,paid_search,none
+C1428,Upton Stanhope Engineers,uptonstanhopeengineers.example,Engineering consultancy,United States,60,Growth,active,2025-02-03,,,quarterly,card,31,25296,2027-02-03,Nadia Sinclair,event,QuickBooks Online
+C1429,Tavish Strategy,tavishstrategy.example,Management consultancy,United Kingdom,61,Growth,churned,2025-02-05,2026-02-05,Business closed or downsized,annual,wire,0,0,,Nadia Upton,referral,none
+C1430,Prior Media,priormedia.example,Marketing or creative agency,United States,55,Growth,active,2025-02-14,,,monthly,card,23,18768,2027-02-14,Maria Yardley,paid_search,Xero
+C1431,Castellano Langford Chartered Accountants,castellanolangfordchar.example,Accounting firm,United States,51,Growth,active,2025-02-15,,,quarterly,wire,24,19584,2027-02-15,Nadia Upton,partner,Xero
+C1432,Gallagher Engineering,gallagherengineering.example,Engineering consultancy,United Kingdom,67,Growth,active,2025-02-25,,,annual,check,21,17136,2027-02-25,Maria Yardley,referral,Xero
+C1433,Lindgren Legal,lindgrenlegal.example,Law firm,United States,30,Core,active,2025-03-03,,,annual,wire,14,7896,2027-03-03,Hannah Drummond,referral,none
+C1434,Radcliffe Consulting,radcliffeconsulting.example,Management consultancy,United States,19,Core,active,2025-03-04,,,monthly,card,14,7896,2027-03-04,Nadia Upton,organic_search,none
+C1435,Eastwick Engineering Group,eastwickengineeringgro.example,Engineering consultancy,United States,26,Core,active,2025-03-06,,,monthly,card,16,9024,2027-03-06,Maria Yardley,referral,none
+C1436,Devlin & Prior Advisory,devlinprioradvisory.example,Management consultancy,Canada,21,Growth,active,2025-03-19,,,quarterly,ach,17,13872,2027-03-19,Nadia Upton,referral,QuickBooks Online
+C1437,Harbor Engineering Group,harborengineeringgroup.example,Engineering consultancy,Canada,21,Core,active,2025-03-21,,,quarterly,ach,13,7332,2027-03-21,Nadia Sinclair,organic_search,none
+C1438,Farrow & Finch Agency,farrowfinchagency.example,Marketing or creative agency,United States,40,Growth,active,2025-04-01,,,annual,ach,15,12240,2027-04-01,Nadia Sinclair,organic_search,none
+C1439,Banerjee Petrov Engineers,banerjeepetrovengineer.example,Engineering consultancy,United States,36,Growth,active,2025-04-01,,,quarterly,ach,13,10608,2027-04-01,Nadia Sinclair,referral,none
+C1440,Duarte + Sterling Architects,duartesterlingarchitec.example,Architecture practice,United States,160,Enterprise,active,2025-04-11,,,annual,ach,29,42624,2027-04-11,Nadia Sinclair,referral,none
+C1441,Sterling Ingram Law,sterlingingramlaw.example,Law firm,United States,54,Growth,active,2025-05-05,,,quarterly,card,16,13056,2027-05-05,Hannah Drummond,referral,QuickBooks Online
+C1442,Hume & Voss Agency,humevossagency.example,Marketing or creative agency,United States,65,Growth,active,2025-05-07,,,annual,wire,29,23664,2027-05-07,Nadia Sinclair,paid_search,QuickBooks Online
+C1443,Fairbanks & Castell Advisory,fairbankscastelladviso.example,Management consultancy,United Kingdom,180,Enterprise,active,2025-05-08,,,annual,ach,38,52128,2027-05-08,Nadia Sinclair,direct,QuickBooks Online
+C1444,Nair & Hume Agency,nairhumeagency.example,Marketing or creative agency,Canada,23,Core,churned,2025-06-06,2026-06-06,Low adoption,quarterly,ach,0,0,,Nadia Sinclair,direct,QuickBooks Online
+C1445,Underhill Birch Law,underhillbirchlaw.example,Law firm,United States,316,Enterprise,active,2025-06-14,,,annual,check,43,57408,2027-06-14,Hannah Drummond,direct,Xero
+C1446,Oyelaran Strategy,oyelaranstrategy.example,Management consultancy,United States,72,Growth,active,2025-06-19,,,quarterly,ach,23,18768,2027-06-19,Hannah Drummond,paid_search,QuickBooks Online
+C1447,Crane Media,cranemedia.example,Marketing or creative agency,United States,26,Core,active,2025-06-19,,,monthly,card,12,6768,2027-06-19,Hannah Drummond,outbound,QuickBooks Online
+C1448,"Pemberton, Iyer & Co",pembertoniyerco.example,Law firm,United States,19,Core,active,2025-07-11,,,quarterly,ach,17,9588,2027-07-11,Hannah Drummond,paid_social,QuickBooks Online
+C1449,Whitlock Consulting,whitlockconsulting.example,Management consultancy,United States,11,Core,active,2025-07-22,,,monthly,card,11,6204,2027-07-22,Nadia Sinclair,organic_search,none
+C1450,Achebe Engineering,achebeengineering.example,Engineering consultancy,United States,50,Growth,active,2025-07-22,,,annual,ach,21,17136,2027-07-22,Nadia Upton,direct,Xero
+C1451,Ellery Kowalczyk Law,ellerykowalczyklaw.example,Law firm,Canada,159,Enterprise,active,2025-07-24,,,annual,ach,23,36288,2027-07-24,Hannah Drummond,organic_search,QuickBooks Online
+C1452,Abbott Consulting,abbottconsulting.example,Management consultancy,United States,70,Growth,churned,2025-08-15,2026-08-15,Price,monthly,card,0,0,,Hannah Drummond,paid_search,none
+C1453,Mott & Hume Agency,motthumeagency.example,Marketing or creative agency,Canada,11,Core,active,2025-08-25,,,monthly,card,10,5640,2027-08-25,Maria Yardley,referral,QuickBooks Online
+C1454,Tan Accounting,tanaccounting.example,Accounting firm,United States,26,Core,active,2025-09-01,,,monthly,card,13,7332,2027-09-01,Maria Yardley,paid_search,none
+C1455,Okafor Legal,okaforlegal.example,Law firm,United States,62,Growth,active,2025-09-11,,,annual,ach,24,19584,2027-09-11,Nadia Sinclair,organic_search,Xero
+C1456,Ellery Design Partnership,ellerydesignpartnershi.example,Architecture practice,United States,16,Core,active,2025-09-14,,,annual,wire,14,7896,2027-09-14,Nadia Upton,organic_search,Xero
+C1457,Hollis & Stanhope Advisory,hollisstanhopeadvisory.example,Management consultancy,United States,49,Growth,active,2025-09-15,,,annual,wire,28,22848,2027-09-15,Hannah Drummond,referral,QuickBooks Online
+C1458,Sinclair & Novak LLP,sinclairnovakllp.example,Law firm,United States,31,Growth,active,2025-09-15,,,annual,wire,16,13056,2027-09-15,Hannah Drummond,partner,none
+C1459,Abara + Brandt Architects,abarabrandtarchitects.example,Architecture practice,United States,63,Growth,active,2025-10-01,,,quarterly,ach,28,22848,2027-10-01,Nadia Upton,referral,QuickBooks Online
+C1460,Lindqvist Consulting,lindqvistconsulting.example,Management consultancy,United States,68,Growth,active,2025-10-07,,,annual,wire,29,23664,2027-10-07,Hannah Drummond,outbound,none
+C1461,Upton Zeller Chartered Accountants,uptonzellercharteredac.example,Accounting firm,United States,57,Growth,active,2025-10-17,,,monthly,card,24,19584,2027-10-17,Hannah Drummond,paid_search,QuickBooks Online
+C1462,Mercer & Ellery CPAs,mercerellerycpas.example,Accounting firm,United States,81,Growth,active,2025-10-19,,,annual,check,26,21216,2027-10-19,Nadia Sinclair,paid_search,none
+C1463,Redfern Architecture,redfernarchitecture.example,Architecture practice,United States,24,Core,active,2025-11-10,,,monthly,ach,12,6768,2026-11-10,Hannah Drummond,organic_search,QuickBooks Online
+C1464,Quill & Corbin LLP,quillcorbinllp.example,Law firm,United States,50,Growth,active,2025-11-10,,,annual,check,25,20400,2026-11-10,Nadia Sinclair,organic_search,Xero
+C1465,Westbrook Creative,westbrookcreative.example,Marketing or creative agency,Canada,31,Growth,active,2025-11-14,,,monthly,card,13,10608,2026-11-14,Hannah Drummond,referral,Xero
+C1466,Crane & Hale Advisory,cranehaleadvisory.example,Management consultancy,United States,19,Core,active,2025-11-26,,,annual,ach,17,9588,2026-11-26,Nadia Upton,paid_search,none
+C1467,Ruiz Engineering,ruizengineering.example,Engineering consultancy,United States,32,Core,active,2025-12-08,,,annual,wire,14,7896,2026-12-08,Nadia Upton,paid_social,none
+C1468,Kingsway Digital,kingswaydigital.example,Marketing or creative agency,United States,43,Growth,active,2025-12-10,,,monthly,card,19,15504,2026-12-10,Nadia Sinclair,referral,QuickBooks Online
+C1469,Kingsway Engineering Group,kingswayengineeringgro.example,Engineering consultancy,United States,41,Growth,active,2025-12-12,,,quarterly,ach,25,20400,2026-12-12,Nadia Sinclair,direct,QuickBooks Online
+C1470,Abbott Design Partnership,abbottdesignpartnershi.example,Architecture practice,United States,43,Growth,active,2025-12-27,,,quarterly,wire,23,18768,2026-12-27,Nadia Sinclair,referral,none
+C1471,Tan & Brandt Technology,tanbrandttechnology.example,IT services firm,United States,31,Core,active,2026-01-06,,,quarterly,ach,17,9588,2027-01-06,Hannah Drummond,organic_search,none
+C1472,Petrov & Whitfield LLP,petrovwhitfieldllp.example,Law firm,United States,14,Core,active,2026-01-06,,,annual,ach,11,6204,2027-01-06,Maria Yardley,direct,QuickBooks Online
+C1473,Thackeray Consulting,thackerayconsulting.example,Management consultancy,Canada,25,Growth,active,2026-01-10,,,quarterly,ach,13,10608,2027-01-10,Nadia Sinclair,referral,QuickBooks Online
+C1474,Stanhope Strategy,stanhopestrategy.example,Management consultancy,United States,11,Core,active,2026-01-28,,,quarterly,card,10,5640,2027-01-28,Nadia Upton,paid_search,none
+C1475,Okafor Iyer Law,okaforiyerlaw.example,Law firm,United States,23,Core,active,2026-02-05,,,annual,ach,15,8460,2027-02-05,Maria Yardley,direct,none
+C1476,Whitfield Media,whitfieldmedia.example,Marketing or creative agency,United States,52,Growth,active,2026-02-28,,,annual,ach,23,18768,2027-02-28,Hannah Drummond,event,none
+C1477,Hollis Nair Engineers,hollisnairengineers.example,Engineering consultancy,United States,18,Core,active,2026-03-12,,,monthly,card,11,6204,2027-03-12,Maria Yardley,event,QuickBooks Online
+C1478,Crane & Tavish CPAs,cranetavishcpas.example,Accounting firm,United States,85,Growth,active,2026-03-24,,,annual,wire,28,22848,2027-03-24,Maria Yardley,organic_search,none
+C1479,Delacroix Strategy,delacroixstrategy.example,Management consultancy,United States,70,Growth,active,2026-03-24,,,annual,ach,26,21216,2027-03-24,Maria Yardley,referral,none
+C1480,Thackeray & Devlin LLP,thackeraydevlinllp.example,Law firm,United States,43,Growth,active,2026-03-26,,,annual,ach,16,13056,2027-03-26,Maria Yardley,outbound,Xero
+C1481,Sterling & Vance Agency,sterlingvanceagency.example,Marketing or creative agency,United States,17,Core,active,2026-04-05,,,annual,ach,10,5640,2027-04-05,Hannah Drummond,event,Xero
+C1482,Radcliffe Strategy,radcliffestrategy.example,Management consultancy,United States,16,Core,active,2026-04-09,,,monthly,card,13,7332,2027-04-09,Nadia Upton,organic_search,none
+C1483,Jessop Lindgren Law,jessoplindgrenlaw.example,Law firm,United States,21,Core,active,2026-04-15,,,quarterly,ach,10,5640,2027-04-15,Nadia Upton,paid_search,QuickBooks Online
+C1484,Stanhope Pemberton Engineers,stanhopepembertonengin.example,Engineering consultancy,United States,59,Growth,active,2026-04-25,,,quarterly,wire,29,23664,2027-04-25,Hannah Drummond,organic_search,none
+C1485,Radcliffe & Hale Advisory,radcliffehaleadvisory.example,Management consultancy,United States,172,Enterprise,active,2026-05-12,,,annual,ach,36,50016,2027-05-12,Hannah Drummond,paid_search,QuickBooks Online
+C1486,Studio Nakamura,studionakamura.example,Architecture practice,United States,23,Core,active,2026-05-18,,,monthly,card,11,6204,2027-05-18,Hannah Drummond,paid_search,QuickBooks Online
+C1487,Summit Technology Services,summittechnologyservic.example,IT services firm,United States,43,Growth,active,2026-05-24,,,monthly,card,24,19584,2027-05-24,Nadia Upton,event,none
+C1488,Prior & Quill LLP,priorquillllp.example,Law firm,United States,66,Growth,active,2026-05-26,,,quarterly,card,20,16320,2027-05-26,Nadia Upton,event,Xero
+C1489,Sterling Oyelaran Law,sterlingoyelaranlaw.example,Law firm,United States,33,Growth,active,2026-06-04,,,annual,ach,25,20400,2027-06-04,Nadia Upton,referral,none
+C1490,Drummond Engineering,drummondengineering.example,Engineering consultancy,United States,74,Growth,active,2026-06-09,,,annual,ach,23,18768,2027-06-09,Nadia Sinclair,organic_search,Xero
+C1491,Jessop & Fairbanks Advisory,jessopfairbanksadvisor.example,Management consultancy,United States,74,Growth,active,2026-06-21,,,annual,ach,29,23664,2027-06-21,Nadia Upton,organic_search,QuickBooks Online
+C1492,Drummond Consulting,drummondconsulting.example,Management consultancy,United States,28,Core,active,2026-06-24,,,monthly,card,14,7896,2027-06-24,Hannah Drummond,referral,Xero
+C1493,Ashgrove Digital,ashgrovedigital.example,Marketing or creative agency,United States,47,Growth,active,2026-07-06,,,annual,ach,28,22848,2027-07-06,Maria Yardley,organic_search,QuickBooks Online
+C1494,Zeller & Whitfield Agency,zellerwhitfieldagency.example,Marketing or creative agency,United Kingdom,35,Growth,active,2026-07-11,,,annual,ach,25,20400,2027-07-11,Nadia Sinclair,organic_search,QuickBooks Online
+C1495,Nair Mott IT,nairmottit.example,IT services firm,Canada,30,Growth,active,2026-07-17,,,annual,ach,14,11424,2027-07-17,Nadia Upton,outbound,QuickBooks Online
+C1496,Abara Strategy,abarastrategy.example,Management consultancy,United Kingdom,63,Growth,active,2026-07-19,,,annual,wire,24,19584,2027-07-19,Nadia Upton,paid_search,Xero
+C1497,Studio Achebe,studioachebe.example,Architecture practice,United Kingdom,31,Core,active,2026-08-01,,,annual,ach,16,9024,2027-08-01,Nadia Upton,referral,Xero
+C1498,Lindqvist Media,lindqvistmedia.example,Marketing or creative agency,United States,16,Core,active,2026-08-20,,,monthly,card,9,5076,2027-08-20,Nadia Sinclair,direct,QuickBooks Online
+C1499,Stonegate Technology Services,stonegatetechnologyser.example,IT services firm,United States,34,Core,active,2026-08-25,,,monthly,card,16,9024,2027-08-25,Hannah Drummond,partner,QuickBooks Online
+C1500,Lindgren & Delacroix CPAs,lindgrendelacroixcpas.example,Accounting firm,United States,18,Growth,active,2026-08-25,,,quarterly,ach,14,11424,2027-08-25,Nadia Sinclair,organic_search,QuickBooks Online
+C1501,Nair & Hale Agency,nairhaleagency.example,Marketing or creative agency,United States,31,Growth,active,2026-09-02,,,quarterly,ach,13,10608,2027-09-02,Nadia Sinclair,paid_search,QuickBooks Online
+C1502,Crane Strategy,cranestrategy.example,Management consultancy,United States,23,Growth,active,2026-09-06,,,annual,ach,14,11424,2027-09-06,Nadia Upton,outbound,QuickBooks Online
+C1503,Brandt Strategy,brandtstrategy.example,Management consultancy,United States,22,Core,active,2026-09-07,,,monthly,card,18,10152,2027-09-07,Hannah Drummond,outbound,QuickBooks Online
+C1504,Rosales Engineering,rosalesengineering.example,Engineering consultancy,United States,28,Growth,active,2026-09-24,,,annual,wire,20,16320,2027-09-24,Maria Yardley,outbound,QuickBooks Online
+C1505,Achebe + Pemberton Architects,achebepembertonarchite.example,Architecture practice,United Kingdom,189,Enterprise,active,2026-10-05,,,annual,wire,53,67968,2027-10-05,Nadia Upton,organic_search,QuickBooks Online
+C1506,Calloway & Voss Advisory,callowayvossadvisory.example,Management consultancy,United States,20,Core,active,2026-10-08,,,monthly,card,12,6768,2027-10-08,Nadia Upton,paid_search,none
+C1507,Hale & Ruiz Agency,haleruizagency.example,Marketing or creative agency,Canada,24,Growth,active,2026-10-16,,,annual,ach,17,13872,2027-10-16,Nadia Upton,outbound,none
+C1508,Yates & Prior CPAs,yatespriorcpas.example,Accounting firm,United States,85,Growth,active,2026-10-27,,,annual,ach,30,24480,2027-10-27,Maria Yardley,direct,none

@@ -1,0 +1,225 @@
+post_id,published_on,title,topic,summary,sessions_last_90_days,leads_last_90_days,body
+BP128,2023-02-22,Multi-Entity Billing Is Here for Enterprise Customers,product news,"Announces multi-entity support so firms with several legal entities or offices can bill, collect, and report from one Ledgerline account.",401,0,
+BP164,2023-02-28,Introducing the new Ledgerline billing engine,,,405,2,"This month we finished rolling out something we've been working on for a long time: a completely rebuilt billing engine. It's the part of Ledgerline that calculates every invoice, retainer drawdown, proration and payment allocation, so it touches almost everything you do in the product.
+
+You may not notice much on the surface, and that's partly the point. But underneath, a lot has changed, and it sets us up to ship features faster for the rest of 2026.
+
+Here's what's new.
+
+Faster invoice generation. Batch runs that used to take several minutes for larger firms now complete in seconds. If you run month-end billing for hundreds of clients at once, you'll see the difference right away.
+
+More precise calculations. The new engine handles proration, partial periods and mid-cycle rate changes with consistent rounding rules across every invoice type. Retainers, milestones and hourly work all run through the same logic now, which means fewer edge cases and cleaner numbers.
+
+A full audit trail. Every invoice now records exactly how each line was calculated, which rates applied and which rules were triggered. You can see this in a new ""calculation details"" panel on any invoice. Finance teams and auditors have asked for this for a while.
+
+Better foundations for multi-currency. Enterprise customers billing across entities will see improved handling of exchange rates at invoice and payment time, with more to come later this year.
+
+Cleaner sync with QuickBooks Online and Xero. Because invoice data is now structured more consistently, the records we send to your accounting system are more predictable, with clearer line descriptions and tax mapping.
+
+The rebuild also gives our engineering team a much more modern codebase to work in. Features that used to require changes in a dozen places can now be built once. You'll see the benefit of that in the roadmap over the coming quarters, starting with more flexible approval rules and expanded scheduled reports.
+
+There's nothing you need to do. All customers are now on the new engine, and your existing invoices, rates and settings carried over automatically.
+
+Thanks to everyone on our product and engineering teams who put the last year into this, and to the customers who joined the early access group and gave us detailed feedback along the way. If you have questions about the new calculation details panel, our support team is happy to walk you through it."
+BP131,2023-04-19,A Plain-English Guide to Advance Fee Deposits for Small Law Firms,retainers,"Explains how small law firms can handle advance fee deposits and draw them down against invoices, and reminds readers to check their own state bar rules.",938,9,
+BP117,2023-07-23,How a 30-Person Architecture Practice Cut DSO from 58 to 31 Days,getting paid,A customer story about a regional architecture firm that moved to milestone billing and portal payments and almost halved the time it took to collect.,164,0,
+BP162,2023-07-27,Seven practical ways to get paid faster as a professional services firm,,,537,5,"Most firms we talk to don't have a revenue problem. They have a timing problem. The work is done, the invoice is out, and the cash shows up 60 days later. Here are seven things that reliably shorten that gap. None of them are complicated.
+
+1. Invoice the day the work is billable, not at the end of the month. Monthly batching feels efficient for the billing team, but it adds an average of two weeks to every invoice's life before the client has even seen it. If you can't move everything, start with your largest clients.
+
+2. Make the first payment terms you offer the ones you want. If net 30 is your standard, don't write net 45 into proposals ""to be nice."" Clients rarely push back on terms that are presented as normal.
+
+3. Give clients a way to pay that doesn't involve a check. Card and bank transfer links on the invoice itself make a real difference. In our own customer data, invoices with an online payment option are paid noticeably faster than those without. Some firms pass card fees on, some absorb them for smaller invoices. Either is fine. Just decide.
+
+4. Send reminders before the due date, not only after. A short note three days out (""just a heads-up, invoice 1042 is due Friday"") is friendly and catches invoices that are stuck in someone's inbox.
+
+5. Find out who actually approves payment. The person who hired you is often not the person who releases the money. Ask during onboarding who should receive invoices, whether a PO number is needed, and what their payment run schedule looks like.
+
+6. Make invoices easy to approve. Clear descriptions, the right project reference, and backup detail attached. An invoice that raises a question gets set aside. An invoice that answers questions gets paid.
+
+7. Look at your aging report every week. Not every month. Ten minutes on a Monday morning is enough to spot the invoices drifting past 30 days while there's still time to do something about them.
+
+If you want to measure progress, track days sales outstanding (DSO) month over month. Pick one or two of these changes, give them a quarter, and see what moves. Small improvements in DSO compound quickly when you're a firm that runs on payroll."
+BP151,2023-08-15,Meet the Redesigned Client Portal,product news,"Introduces a faster, mobile-friendly client portal with full invoice history, saved payment methods, and downloadable statements.",40,0,
+BP120,2023-08-22,Rate Increase Letter Template for Professional Services Firms,pricing your services,Provides a copy-and-paste rate increase letter with notes on notice periods and how to handle pushback.,1455,12,
+BP167,2023-10-01,An engineering consultancy that cut month-end close from six days to two,,,839,9,"A 22-person civil and structural engineering consultancy in the Midwest came to Ledgerline with a specific complaint: month-end took too long. Their controller estimated that closing the books took about six working days every month, and most of that time was spent on billing.
+
+The firm bills a mix of hourly work for municipal clients, fixed-fee inspections, and a handful of long-running retainers with developers. Before Ledgerline they used a general-purpose invoicing tool and QuickBooks Online, with a lot of manual work in between. Timesheets were exported, cleaned up in a spreadsheet, turned into invoices one at a time, and then reconciled against QuickBooks by hand.
+
+""Every month I'd find two or three invoices that didn't match what was in QuickBooks,"" the controller said. ""Usually a rate change somebody forgot to update. Finding them took a full day on its own.""
+
+They signed up for Ledgerline Growth in mid-2025. The setup they landed on is fairly simple:
+
+Client rates and project rates are stored in Ledgerline, so a rate change happens in one place.
+
+Invoices are generated in a single batch at month end from approved time.
+
+Retainer clients get automatic replenishment invoices when their balance drops below an agreed floor.
+
+Everything syncs to QuickBooks Online, including payments collected by card or bank transfer through the client portal.
+
+The results, according to the controller, came in two stages. In the first month, close dropped to about four days, mostly because they were still learning the batch process and double-checking everything. By the third month it was consistently two days.
+
+The bigger change, she said, is that the reconciliation day disappeared. Because invoices and payments flow into QuickBooks directly, the mismatches she used to hunt for mostly don't happen anymore.
+
+The firm also started offering online payment for the first time. Several municipal clients still pay by check, but most of their private clients now pay through the portal, and the controller says payments arrive faster as a result.
+
+One thing she'd tell other firms: ""Clean up your rate tables before you migrate. We brought some old mistakes over and spent the first few weeks fixing them.""
+
+The firm is considering approval rules next, so that project managers sign off on invoices for their own projects before the monthly batch runs."
+BP161,2023-10-12,How to set up retainer billing your clients will actually understand,,,1392,5,"Retainers are one of the most common billing arrangements in professional services, and one of the most commonly misunderstood. A client pays a fixed amount up front or monthly, you draw down against it as work happens, and at some point someone asks where the money went. If your answer takes more than a minute to explain, the retainer is probably set up wrong.
+
+Here's what we see working at firms that run retainers well.
+
+Decide what kind of retainer it is before you send the engagement letter. There are roughly three types. An evergreen retainer gets topped up when it falls below a floor. A monthly fixed-fee retainer covers a defined scope. A deposit retainer is held against a final invoice. They behave differently in your books and should be described differently to the client. Mixing them on the same engagement is where most of the confusion starts.
+
+Put the replenishment rule in writing. ""We'll invoice to bring the balance back to $10,000 when it drops below $3,000"" is clear. ""We'll top up as needed"" isn't. Clients don't mind being asked for money. They mind being surprised.
+
+Show the balance on every invoice: opening balance, work applied this period, closing balance. This one change cuts a lot of ""can you explain this charge"" emails. If your clients log in to a portal, make sure the running balance is visible there too, not just on the PDF.
+
+Decide what happens to unused hours. For monthly fixed-fee retainers, do they roll over, expire, or roll over with a cap? There's no single right answer, but there needs to be an answer, and your billing team should know it without having to ask a partner.
+
+Reconcile monthly, not at year end. Retainer liabilities left sitting for twelve months turn into a cleanup project nobody wants. A short monthly check of retainer balances against unbilled work catches drift early.
+
+If you're a law firm, check the trust accounting rules. Client funds held on retainer usually have specific handling requirements depending on your jurisdiction. Your billing system should keep those funds clearly separated, but confirm the setup with your accountant or your bar's guidance rather than assuming.
+
+If you're on Ledgerline Growth or Enterprise, retainers are built in, including automatic replenishment invoices and balance display in the client portal. There's a setup walkthrough in our help center if you want to try it on a single client first."
+BP156,2023-10-27,How Many Approval Steps Is Too Many?,running the firm,"Argues that most firms need one approval step for large invoices at most, and that extra layers mainly delay getting paid.",70,1,
+BP150,2024-02-24,Introducing Bank Transfer Payments in the Client Portal,product news,"Announces bank transfer payments directly from the Ledgerline client portal, with lower fees than card for large invoices.",40,0,
+BP136,2024-03-03,Mapping Income Accounts in Xero: A Setup Guide,accounting integrations,"Walks Xero users through mapping Ledgerline services, retainers, and expenses to the right income accounts during setup.",1815,17,
+BP109,2024-04-14,How to Reconcile Client Payments in QuickBooks Online Without Losing Your Mind,accounting integrations,"A step-by-step guide to matching deposits, card payouts, and processing fees to invoices in QuickBooks Online.",2147,5,
+BP124,2024-04-19,What Is DSO and Why Your Firm Should Track It,running the firm,"Defines days sales outstanding, shows how to calculate it, and gives rough benchmarks for consulting, legal, and design firms.",81,0,
+BP118,2024-04-25,Customer Story: An Engineering Consultancy Moves 140 Clients onto Retainers,retainers,"Describes how a mid-sized engineering consultancy replaced ad hoc hourly invoices with tiered retainers over six months, and what it would do differently.",580,2,
+BP104,2024-05-17,7 Ways to Get Clients to Pay Invoices Faster,getting paid,"A roundup of practical tactics, from clearer due dates to card payment links, that help professional services firms shorten the time between invoice and payment.",51,0,
+BP152,2024-07-09,Our Pricing Is Changing: What Existing Customers Need to Know,product news,"Explains Ledgerline's move to Core, Growth, and Enterprise plans, what changes at renewal, and how existing customers keep their current rate for one more term.",446,5,
+BP107,2024-07-21,Introducing Ledgerline for Xero,product news,"Announces Ledgerline's two-way Xero integration, which syncs invoices, payments, and contacts so firms no longer need to re-enter data.",523,1,
+BP135,2024-10-16,Why Your Accounting Sync Breaks at Month End (and How to Stop It),accounting integrations,"Traces most sync errors back to a handful of causes, including edited invoices, deleted customers, and locked periods, and shows how to prevent each one.",226,0,
+BP163,2024-10-21,Milestone billing vs. time and materials: how to choose for each engagement,,,91,1,"Ask a room of consultants which billing model is better and you'll get a long argument. The honest answer is that it depends on the engagement, and most firms should be using both.
+
+Time and materials (T&M) means you bill for hours worked plus expenses, usually monthly. Milestone billing means you bill fixed amounts when defined pieces of work are completed or accepted. Here's a rough way to decide between them.
+
+Use time and materials when scope is genuinely uncertain. Discovery work, advisory retainers, litigation, troubleshooting, anything where neither you nor the client can say with confidence what the work will involve. T&M protects you from underpricing, and it's easier to defend to a client when the scope changes every week.
+
+Use milestone billing when the deliverables are clear. A design phase, a set of drawings, a system migration, a completed audit. Clients often prefer milestones because they know what they're paying for and when. You benefit from predictable cash flow and from getting paid for outcomes rather than effort, which rewards efficiency.
+
+The risks are different. With T&M, the risk is client pushback on hours and slow approval of invoices with long timesheet backups. With milestones, the risk is scope creep inside a fixed price, and milestones that slip because acceptance depends on the client.
+
+A few tips if you go with milestones:
+
+Tie milestones to things you control where possible. ""Draft report delivered"" is better than ""report approved by board,"" which may take months.
+
+Front-load a little. A mobilization or kickoff milestone of 10 to 20 percent is common and reasonable.
+
+Keep tracking time anyway. You need to know whether fixed-fee work is actually profitable, and the only way to know is to compare time spent to fee earned.
+
+Write down what happens when scope changes. A simple change order process saves a lot of awkward conversations.
+
+Many engagements end up as hybrids: milestones for defined phases, T&M for anything outside them. That's fine, as long as your billing system and your client both understand which bucket each piece of work falls into.
+
+Ledgerline Growth and Enterprise support milestone billing alongside hourly billing on the same project, so you don't need to split engagements across tools."
+BP155,2024-10-22,Why We Charge for Implementation on Growth and Enterprise,product news,"Explains what the $2,500 and $8,000 implementation fees cover, why Core has none, and what happens when firms skip a proper setup.",1154,11,
+BP159,2025-01-01,Xero Integration Update: Tracking Categories Now Sync,accounting integrations,"Announces that Ledgerline now syncs Xero tracking categories, so firms can report revenue by office, department, or practice area.",498,4,
+BP102,2025-01-02,Retainer vs. Hourly Billing: Which Is Right for Your Firm?,pricing your services,"A side-by-side look at the cash flow, admin, and client-relationship tradeoffs of hourly billing versus retainers, with a short checklist to help firms decide.",53,0,
+BP141,2025-01-26,The 3-Day Rule: Why Sending Invoices Fast Beats Sending Them Perfect,getting paid,"Shows that across Ledgerline customers, invoices sent within three days of work completing are paid about 11 days sooner than those sent after two weeks.",591,0,
+BP108,2025-02-09,QuickBooks Online vs. Xero for Professional Services Firms,accounting integrations,"Compares the two accounting platforms on project tracking, multi-currency, reporting, and accountant familiarity for firms of 5 to 100 people.",566,3,
+BP140,2025-02-23,How to Part Ways with a Client Who Won't Pay,getting paid,"A practical guide to pausing work, sending a final demand, and deciding when to write off a debt or hand it to collections.",876,4,
+BP129,2025-02-25,Single Sign-On Now Available on Enterprise,product news,Announces SAML-based single sign-on for Enterprise customers and explains how to set it up with common identity providers.,299,3,
+BP158,2025-03-16,Should You Put Your Rates on Your Website?,pricing your services,"Weighs the pros and cons of publishing rates or starting prices for consultancies and agencies, and suggests a middle ground.",482,2,
+BP165,2025-03-20,Scheduled reports can now be delivered to Slack,,,172,0,"Scheduled reports have been one of the most used features on our Growth and Enterprise plans since we launched them. Most firms set up a few: weekly aging, monthly revenue by client, unbilled work by partner. Until now they've gone out by email only.
+
+Starting today, you can send any scheduled report to a Slack channel as well.
+
+We built this because a lot of you told us the same thing in slightly different ways. The emailed reports were useful, but they landed in individual inboxes and nobody talked about them. One operations manager put it well: ""I send the aging report to six partners every Monday and I have no idea if anyone opens it."" Putting the report in a shared channel means the numbers are in front of the team, and people can reply in a thread when something looks off.
+
+How it works:
+
+An admin connects your Slack workspace from Settings > Integrations. This takes about a minute.
+
+When you create or edit a scheduled report, you'll see a new delivery option for Slack. Pick a channel, and choose whether to post a summary only or a summary plus the full CSV attachment.
+
+The summary shows the headline numbers, for example total outstanding, amount over 60 days and the top five overdue clients, with a link back to the full report in Ledgerline.
+
+You can send a report to email and Slack at the same time, so nobody loses the version they're used to.
+
+A couple of notes. Reports respect your existing Ledgerline permissions when someone clicks through, so a link in a channel doesn't give anyone access they didn't already have. That said, think about which channel you're posting to. Revenue by client probably belongs in a partners channel, not the general one.
+
+Slack delivery is available now on Growth and Enterprise at no extra cost. We're also looking at Microsoft Teams support and would like to hear from customers who'd use it. Reply to our product update email or mention it to your account contact.
+
+As always, the help center has a step-by-step guide, including screenshots of the setup screen."
+BP111,2025-04-19,Evergreen Retainers: How to Set a Replenishment Threshold,retainers,Explains how to choose the balance level that triggers an automatic retainer top-up so firms are never working on credit.,40,0,
+BP139,2025-04-19,Should You Ask New Clients for a Deposit?,getting paid,Makes the case for upfront deposits on first engagements and suggests typical percentages by project size.,474,3,
+BP146,2025-04-24,Customer Story: A 12-Person Law Firm Replaces Three Tools with One,running the firm,"Describes how a small litigation practice consolidated invoicing, payment collection, and client statements into Ledgerline and cut its billing day from two days to half a day.",93,0,
+BP105,2025-05-08,How to Write a Late Payment Reminder That Doesn't Sound Rude,getting paid,"Offers wording for first, second, and final payment reminders that stays firm without damaging the client relationship.",1760,18,
+BP138,2025-05-16,How to Handle Partial Payments Cleanly,getting paid,"Explains how to record, track, and follow up on partially paid invoices so balances do not quietly go stale.",122,1,
+BP113,2025-06-17,Bank Transfer vs. Card: What It Really Costs Your Firm to Get Paid,getting paid,"Breaks down processing fees, settlement times, and failure rates for card and bank transfer payments on a typical $8,000 professional services invoice.",71,0,
+BP168,2025-07-06,Your invoice is the last deliverable of every project,,,782,6,"By Marisa Delgado, CEO
+
+I've spent a lot of time in conference rooms with partners at professional services firms, and there's a pattern I keep noticing. They'll talk for an hour about the quality of their work, their client relationships, how carefully they review every deliverable. Then the conversation turns to billing and the tone changes completely. Billing is admin. Billing is the thing the back office does. Billing is a necessary evil.
+
+I think that's a mistake, and I think it costs firms more than they realize.
+
+Here's my argument. For most clients, the invoice is the last thing they receive from you on a project, and often the only thing that goes to people beyond your direct contact. Finance teams, procurement, a CFO who never met you. An invoice that is late, vague, or wrong tells those people something about your firm. An invoice that is clear, accurate and on time tells them something too.
+
+I've seen firms do excellent work and then send an invoice three weeks late with a single line that says ""Professional services, March."" The client contact has to go back and ask what it covers. The finance team holds it. Everyone is mildly annoyed. None of that has anything to do with the quality of the work, but it's part of what the client remembers.
+
+The firms that do this well treat the invoice like any other deliverable. Someone owns it. It gets reviewed. It explains what was done in language the client will recognize. It goes out when it's supposed to. And when a client has a question, there's an answer ready.
+
+This isn't about expensive software, although obviously I have a view on that. It's about attitude. A partner who wouldn't send a draft report with typos shouldn't be comfortable sending an invoice nobody checked.
+
+There's a practical upside as well. Clear invoices get paid faster. Firms that invoice promptly have better cash flow, which means less stress about payroll and more room to make good decisions about hiring and pricing. Billing well is one of the cheapest ways a firm can improve its finances.
+
+So my suggestion is simple. Next month, pick one invoice going to an important client and read it the way their CFO will. If it doesn't reflect the standard of the rest of your work, that's worth fixing."
+BP134,2025-07-23,Ledgerline vs. Retainly: An Honest Comparison,product news,"Compares Ledgerline and Retainly on retainer handling, accounting sync, pricing, and support, and admits where Retainly is the better fit for very small firms.",283,1,
+BP125,2025-08-06,Utilization vs. Realization: The Two Numbers Every Firm Owner Should Know,running the firm,"Explains the difference between hours worked, hours billed, and hours collected, and why the gap between them is where firms lose money.",586,3,
+BP106,2025-08-15,Net 30 vs. Net 15: Do Shorter Payment Terms Actually Work?,getting paid,"Looks at whether tightening payment terms changes when clients actually pay, and argues that consistent follow-up matters more than the number on the invoice.",63,0,
+BP130,2025-08-27,The Ledgerline API Is Now Generally Available,product news,"Announces the general availability of the Ledgerline API for Enterprise customers, with endpoints for invoices, clients, payments, and retainers.",1782,0,
+BP126,2025-08-28,Ledgerline 2024: What We Shipped This Year,product news,"A year-in-review of releases including Xero sync, approval rules, scheduled reports, and the first version of bank transfer payments.",281,1,
+BP145,2025-09-11,Retainer Reports: What to Send Clients Every Month,retainers,"Recommends a short monthly retainer summary showing hours used, balance remaining, and work delivered, and explains why it reduces disputes.",1588,4,
+BP137,2025-09-13,Sales Tax on Professional Services: A Primer,running the firm,"Gives a general overview of when professional services may be taxable, notes that rules vary widely by state, and recommends talking to an accountant.",1804,16,
+BP147,2025-09-28,Customer Story: How a Marketing Agency Stopped Writing Off 6% of Billings,getting paid,An agency explains how approval rules and automated reminders cut its bad-debt write-offs from 6% of billings to under 1% in a year.,40,0,
+BP121,2025-10-10,Value-Based Pricing for Agencies: A Reality Check,pricing your services,"Takes a skeptical look at value-based pricing, arguing that most agencies lack the client data to do it well and should start with fixed-fee packages instead.",996,11,
+BP133,2026-01-09,How to Choose Billing Software for Your Firm: 12 Questions to Ask,running the firm,"A buyer's checklist covering retainers, payment options, accounting integration, approvals, and implementation for firms evaluating billing tools.",1809,20,
+BP127,2026-02-12,Introducing Scheduled Reports,product news,"Announces scheduled reports on the Growth plan, which email aging, retainer balance, and revenue reports to partners on a set cadence.",134,0,
+BP153,2026-02-25,Retainer Burn-Down: Spotting Overruns Before Your Client Does,retainers,Shows how to track retainer usage mid-month and warn clients before they hit their limit instead of after.,1889,13,
+BP142,2026-03-05,"What Clients Actually Look at on an Invoice (We Checked 40,000 Portal Sessions)",client experience,"Uses anonymized portal data to show that clients spend most of their time on the total, due date, and line item descriptions, and barely glance at anything else.",858,4,
+BP132,2026-03-07,Does Invoice Numbering Actually Matter?,running the firm,"A short post on why consistent, sequential invoice numbers help with audits, client questions, and accounting sync.",1308,10,
+BP112,2026-03-21,Why We Stopped Recommending Card Surcharges,getting paid,"Argues that the 3% firms recover by passing on card fees usually costs more in slower payments and annoyed clients, and backs it up with payment-timing data from Ledgerline customers.",1848,10,
+BP166,2026-03-22,How a 40-person architecture practice brought its billing back under control,,,56,0,"When the operations director at a 40-person architecture practice in the Southwest first talked to us, she described their billing process as ""three spreadsheets, a shared inbox and a lot of hope.""
+
+The firm works mostly on commercial and civic projects, many of which run for two or three years. Fees are usually structured by design phase: schematic design, design development, construction documents and construction administration. Each phase is billed as a percentage of completion, with additional services billed hourly on top.
+
+The problem wasn't that the firm didn't know how to bill. It was that the information lived in too many places. Project managers tracked percent complete in one spreadsheet, the accounting team built invoices in another, and additional services were tracked by whoever remembered to write them down. Invoices often went out two or three weeks after month end, and clients regularly came back with questions about phase percentages that nobody could quickly answer.
+
+""We weren't losing money exactly,"" she told us. ""We were just always late, and we were leaving additional services on the table because nobody had a clean way to capture them.""
+
+The firm moved to Ledgerline Growth in early 2025. They set up each project with milestone billing by phase, so project managers update percent complete directly and the invoice draws from that. Additional services are logged against the same project as hourly work, and approval rules route any invoice over $25,000 to the principal in charge before it goes out.
+
+The changes they've seen after a year:
+
+Invoices now go out within five business days of month end, down from roughly three weeks.
+
+The firm captured noticeably more additional services billing in its first full year, mostly from small items that had previously gone unrecorded.
+
+Client questions about invoices dropped, which the operations director puts down to clients being able to see phase progress and past invoices in the portal.
+
+The Xero integration means the accounting team no longer re-keys invoices, which saves a few days each month.
+
+It wasn't all smooth. Getting project managers into the habit of updating percent complete on time took a couple of months and some reminding. ""The software was the easy part,"" she said. ""The habits took longer.""
+
+The firm is now looking at scheduled reports to give principals a weekly view of unbilled work by project."
+BP122,2026-04-14,Billing for Scope Creep Without Wrecking the Relationship,client experience,"Explains how to spot, document, and invoice out-of-scope work using change orders that clients actually agree to.",226,3,
+BP114,2026-05-25,The Client Portal Is the Invoice Now,client experience,"Makes the case that clients judge a firm's billing by the portal experience (history, documents, one-click payment) more than by the PDF itself.",41,0,
+BP123,2026-06-04,Month-End Close Checklist for Small Professional Services Firms,running the firm,"A printable checklist covering unbilled time, open retainers, payment reconciliation, and reports to review before closing the month.",65,0,
+BP149,2026-06-15,How to Bill for Expenses and Pass-Through Costs,running the firm,"Explains markup versus at-cost expense billing, what receipts to keep, and how to show expenses clearly on invoices.",476,3,
+BP103,2026-07-06,What Is Milestone Billing (and When Should You Use It)?,pricing your services,"Explains milestone billing for project-based firms like architects and engineers, and when it beats both hourly and fixed-fee arrangements.",1684,12,
+BP160,2026-07-06,Billing in a Slow Quarter: What Firms Did Differently in Early 2026,running the firm,Looks at anonymized Ledgerline data from the first quarter of 2026 and finds that firms that held collections steady sent invoices sooner and moved more clients onto retainers.,226,1,
+BP144,2026-07-08,How to Present a Retainer Proposal Clients Say Yes To,retainers,Gives a simple structure for retainer proposals that ties the monthly fee to outcomes and spells out what is and is not included.,89,1,
+BP115,2026-07-19,5 Things Clients Hate About Your Invoices,client experience,"Lists common invoice mistakes, including vague line items, missing PO numbers, and surprise expenses, and how to fix each.",64,0,
+BP143,2026-08-06,Client Onboarding Checklist for Agencies,client experience,"A checklist for setting up billing contacts, PO requirements, payment methods, and portal access before the first invoice goes out.",2091,24,
+BP154,2026-08-21,Year-End Billing Checklist for Professional Services Firms,running the firm,"A list of tasks to finish before December 31, from billing unbilled work to chasing old receivables and preparing reports for your accountant.",40,0,
+BP157,2026-09-02,Collections Emails: 4 Templates That Work,getting paid,"Provides four collections email templates for 7, 14, 30, and 60 days overdue, with notes on tone and when to pick up the phone.",123,1,
+BP148,2026-09-21,Fixed-Fee Projects: How to Protect Your Margin,pricing your services,"Covers scoping, contingency buffers, and milestone payments as ways to keep fixed-fee work profitable.",369,4,
+BP101,2026-09-25,How to Price a Retainer: A Practical Guide for Consultancies,pricing your services,"Walks through three common ways to set a monthly retainer (historical hours, scoped deliverables, and access fee) with a worked example for a 10-person consultancy.",1357,15,
+BP116,2026-10-06,New: Approval Rules for Invoices Over a Set Amount,product news,"Announces approval rules on the Growth plan, which let firms require a partner or finance sign-off before invoices above a chosen threshold go out.",1851,14,
+BP110,2026-10-08,What Happens to Unused Retainer Hours? Rollover Policies Explained,retainers,"Covers the use-it-or-lose-it, capped rollover, and full rollover approaches to unused retainer hours, and what each one does to revenue recognition and client goodwill.",1832,4,
+BP119,2026-10-18,When to Raise Your Rates (and How to Tell Clients),pricing your services,Gives signals that a firm is underpriced and a simple timeline for announcing a rate increase to existing clients.,1575,4,
