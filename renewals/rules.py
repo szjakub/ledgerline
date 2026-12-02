@@ -285,13 +285,18 @@ def accounts(db):
                     else:
                         quote = next((s for s in sentences(t['body']) if any(w.lower() in s.lower() for w in words)),
                                      t['subject'])
-                    label = ' · '.join([PHRASE_TYPES[kind]] + (['matched ' + ', '.join(f'"{w}"' for w in words)]
-                                                               if words else []) + [t['ticket_id'], short(t['created_at'])])
+                    listed = ', '.join(f'"{w}"' for w in words)
+                    if found:
+                        how = f'Found by AI · also matched {listed}' if words else 'Found by AI'
+                    else:
+                        how = f'Matched {listed} · phrase list'
                     by = ' and '.join((['AI'] if found else []) + (['the phrase list'] if matched else []))
-                    warnings.append({'ticket': t, 'type': PHRASE_TYPES[kind], 'label': label, 'quote': highlight(quote, words), 'by': by})
+                    warnings.append({'ticket': t, 'type': PHRASE_TYPES[kind], 'how': how, 'ai': bool(found),
+                                     'quote': highlight(quote, words), 'by': by})
                     t['flagged'] = True
             ticket_rows.append(t)
         a['tickets'] = ticket_rows
+        warnings.sort(key=lambda w: not w['ai'])  # AI findings first, so they lead the queue reason
         a['warnings'] = warnings
 
         # Problems only: holds, unpaid invoices, contacts who left, low ratings, open tickets.
@@ -299,7 +304,8 @@ def accounts(db):
         unpaid = has_hold = False
         for inv in overdue[cid]:
             late = (TODAY - date.fromisoformat(inv['due_date'])).days
-            head = f"Invoice {inv['invoice_id']}, {usd(inv['amount'])}, {late} days late."
+            facts = [('Invoice', inv['invoice_id']), ('Amount', usd(inv['amount'])),
+                     ('Overdue', f"{late} day{'s' * (late != 1)}")]
             h = holds.get(inv['invoice_id'])
             if h and h['cleared_on']:
                 who = f"confirmed by {person_names.get(h['cleared_by'], h['cleared_by'])}" if h['cleared_by'] \
@@ -310,26 +316,32 @@ def accounts(db):
                 memo = f', memo "{h["memo"]}"' if h['memo'] else ''
                 problems.append({'kind': 'hold', 'label': 'Payment may have arrived', 'invoice': inv['invoice_id'],
                                  'source': 'Sources: ar_aging.csv, payments.csv',
-                                 'text': f"{head} Bank payment {h['payment_id']} of {usd(h['amount'] or 0)} "
-                                         f"from {h['payer_name']} received {short(h['received_date'])}{memo}, "
-                                         f"not yet matched to an invoice."})
+                                 'facts': facts + [('Payment received', short(h['received_date']))],
+                                 'note': f"Bank payment {h['payment_id']} from {h['payer_name']}{memo}, not yet matched."})
             else:
                 unpaid = True
-                problems.append({'kind': 'unpaid', 'label': 'Unpaid', 'text': f'{head} {NO_MATCH}',
+                problems.append({'kind': 'unpaid', 'label': 'Unpaid invoice', 'facts': facts, 'note': NO_MATCH,
                                  'source': 'Sources: ar_aging.csv, payments.csv'})
         for p in a['left']:
-            now = f"{a['contact']['first_name']} {a['contact']['last_name']}" if a['contact'] else 'none on file'
-            problems.append({'kind': 'left', 'label': 'Contact left', 'source': 'Source: contacts.csv',
-                             'text': f"Billing contact {p['first_name']} {p['last_name']} has left. Current contact: {now}."})
+            name = f"{p['first_name']} {p['last_name']}"
+            now = f"{a['contact']['first_name']} {a['contact']['last_name']}" if a['contact'] else 'None on file'
+            detail = p['status'].split(';', 1)[1].strip() if ';' in p['status'] else ''
+            problems.append({'kind': 'left', 'label': 'Billing contact left', 'source': 'Source: contacts.csv',
+                             'facts': [('Left the firm', name), ('Current contact', now)],
+                             'note': f'{name} is {detail}.' if detail else None})
         for t in ticket_rows:
             if t['flagged']:
                 continue
+            opened = [('Opened', short(t['created_at'])), ('Status', t['status'].capitalize())]
             if t['open_days'] is not None and t['open_days'] > S['ticket_open_days']:
-                problems.append({'kind': 'open', 'label': f"Open {t['open_days']} business days", 'days': t['open_days'],
-                                 'text': f"{t['ticket_id']}: \"{first_sentence(t)}\"", 'source': 'Source: tickets.csv'})
+                problems.append({'kind': 'open', 'label': 'Open ticket', 'days': t['open_days'],
+                                 'facts': [('Ticket', t['ticket_id']), ('Open for', f"{t['open_days']} business days")]
+                                          + opened, 'note': first_sentence(t), 'quote': True,
+                                 'source': 'Source: tickets.csv'})
             elif t['csat_rating'] is not None and t['csat_rating'] <= S['low_rating']:
                 problems.append({'kind': 'low', 'label': 'Low rating', 'source': 'Source: tickets.csv',
-                                 'text': f"{t['ticket_id']} rated {t['csat_rating']} of 5: \"{first_sentence(t)}\""})
+                                 'facts': [('Ticket', t['ticket_id']), ('Rating', f"{t['csat_rating']} of 5")] + opened,
+                                 'note': first_sentence(t), 'quote': True})
         a['problems'], a['fine'] = problems, fine
 
         # Offer: current terms, plus a right-sized fallback.
@@ -341,12 +353,9 @@ def accounts(db):
         fee = k['platform_fee'] if k else PRICING[a['plan']]['fee']
         a['annual'] = a['seats'] * price * 12 + fee
         a['price'] = price
-        if a['enterprise']:
-            a['offer'] = f"Renew {a['seats']} Enterprise seats = {usd(a['annual'])} a year"
-        else:
-            a['offer'] = f"Renew {a['seats']} {a['plan']} seats at {usd(price)} a month = {usd(a['annual'])} a year"
-        a['price_note'] = (f'Current price {usd(price)} a seat, list price {usd(list_price)}'
-                           if price != list_price else None)
+        a['offer'] = f"Renew {a['seats']} {a['plan']} seats at {usd(price)} a month = {usd(a['annual'])} a year"
+        a['offer_notes'] = ([f'Includes the {usd(fee)} platform fee.'] if fee else []) + \
+            ([f'Current price {usd(price)} a seat, list price {usd(list_price)}.'] if price != list_price else [])
         a['smaller'] = smaller_renewal(a, price)
 
         # Queue placement and the one reason shown.
@@ -362,7 +371,7 @@ def accounts(db):
             a['group'] = 'behind'
         else:
             a['group'] = 'ok'
-        a['red'] = bool(warnings)
+        a['source'] = ('ai' if warnings[0]['ai'] else 'phrase') if warnings else None
         ticket_problem = next((p for p in problems if p['kind'] in ('open', 'low')), None)
         if a['group'] == 'done':
             a['reason'] = a['status']

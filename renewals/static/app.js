@@ -13,19 +13,24 @@ document.addEventListener('click', function (e) {
     function () { say('Select the text and copy it manually'); });
 });
 
-// Keep the scroll position when a form posts and the same page comes back.
+// The account manager filter applies as soon as a name is picked.
+var filter = document.getElementById('am');
+if (filter) filter.addEventListener('change', function () { filter.form.submit(); });
+
+// Keep the queue where it was after picking a renewal, and the page too after a form post.
 var queue = document.querySelector('.queue');
-document.addEventListener('submit', function (e) {
-  if (e.target.method !== 'post') return;
+function remember(y) {
   try {
-    sessionStorage.setItem('scroll', JSON.stringify({path: location.pathname, y: scrollY, q: queue ? queue.scrollTop : 0}));
+    sessionStorage.setItem('scroll', JSON.stringify({path: location.pathname, y: y, q: queue ? queue.scrollTop : 0}));
   } catch (err) {}
-});
+}
+document.addEventListener('submit', function (e) { if (e.target.method === 'post') remember(scrollY); });
+document.addEventListener('click', function (e) { if (e.target.closest('.qr')) remember(null); });
 try {
   var saved = JSON.parse(sessionStorage.getItem('scroll'));
   sessionStorage.removeItem('scroll');
   if (saved && saved.path === location.pathname) {
     if (queue) queue.scrollTop = saved.q;
-    scrollTo(0, saved.y);
+    if (saved.y !== null) scrollTo(0, saved.y);
   }
 } catch (err) {}

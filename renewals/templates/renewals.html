@@ -1,4 +1,12 @@
 {% extends 'base.html' %}
+{% macro card(title, facts, note=None, quote=False, source='') %}
+<div class="pc">
+  <div class="pt" title="{{ source }}">{{ title }}</div>
+  <div class="fs">{% for key, value in facts %}<div><div class="mu">{{ key }}</div><div class="fv">{{ value }}</div></div>{% endfor %}</div>
+  {% set extra = caller()|trim %}
+  {% if note or extra %}<div class="cn">{% if note %}<div class="{{ 'q' if quote }}">{{ '"' ~ note ~ '"' if quote else note }}</div>{% endif %}{% if extra %}<div>{{ extra }}</div>{% endif %}</div>{% endif %}
+</div>
+{% endmacro %}
 {% block body %}
 <div class="layout">
 
@@ -9,16 +17,17 @@
       <option value="all" {{ 'selected' if am == 'all' }}>All</option>
       {% for p in ams %}<option value="{{ p.id }}" {{ 'selected' if am == p.id }}>{{ p.name }}</option>{% endfor %}
     </select>
-    <button class="sm">Show</button>
     <span class="mu">{{ shown|length }}</span>
   </form>
   {% for key, _ in [('act', 0), ('behind', 0), ('ok', 0), ('done', 0)] if groups[key] %}
   <div class="gh {{ 'act' if key == 'act' }}">{{ titles[key] }} · {{ groups[key]|length }}</div>
   {% for x in groups[key] %}
-  <a id="q-{{ x.id }}" class="qr {{ 'sel' if a and x.id == a.id }} {{ 'red' if x.red }}"
-     href="{{ url_for('renewals', am=am, c=x.id) }}#q-{{ x.id }}">
+  <a class="qr {{ 'sel' if a and x.id == a.id }} {{ {'ai': 'red', 'phrase': 'yel'}[x.source] if x.source }}"
+     href="{{ url_for('renewals', am=am, c=x.id) }}">
     <div class="nm">{{ x.name }}</div>
-    <div class="mu">{{ x.arr|usd_k }} · {{ x.renewal|short }} · <span class="{{ 'rd' if x.red }}">{{ x.reason }}</span></div>
+    <div class="qv">{{ x.arr|usd_k }}</div>
+    <div class="mu {{ {'ai': 'rd', 'phrase': 'amber'}[x.source] if x.source }}">{{ x.reason }}</div>
+    <div class="mu qd">{{ x.renewal|short }}</div>
   </a>
   {% endfor %}
   {% endfor %}
@@ -70,8 +79,13 @@
   </div>
 
   {% for w in a.warnings %}
-  <div class="wn" title="Source: tickets.csv">
-    <div class="wl">{{ w.label }}</div>
+  <div class="wn {{ 'yel' if not w.ai }}" title="Source: tickets.csv">
+    <div class="cols">
+      <div class="wl">{{ w.type }}</div>
+      <div class="mu qd">{{ w.ticket.ticket_id }}</div>
+      <div class="mu">{{ w.how }}</div>
+      <div class="mu qd">{{ w.ticket.created_at|short }}</div>
+    </div>
     <div class="q">"{{ w.quote }}"</div>
     {% if a.terms_sent %}<div class="mu">Renewal terms were already sent.</div>{% endif %}
     <div class="row">
@@ -92,7 +106,7 @@
   <div class="ln" title="Sources: ar_aging.csv, payments.csv"><span class="tag ok">✓</span><span class="grow">{{ line }}</span></div>
   {% endfor %}
   {% for p in a.problems %}
-  <div class="ln" title="{{ p.source }}"><span class="tag">{{ p.label }}</span><span class="grow">{{ p.text }}
+  {% call card(p.label, p.facts, p.note, p.quote, source=p.source) %}
     {% if p.kind == 'hold' %}
       {% if g.person.role == 'Finance' %}
       <form method="post" action="{{ url_for('confirm_hold') }}">
@@ -100,36 +114,45 @@
         <input type="hidden" name="invoice_id" value="{{ p.invoice }}">
         <button class="sm">Confirm payment</button>
       </form>
-      {% else %}<span class="mu">Waiting for Marcus Bell (finance) to confirm. Don't chase.</span>{% endif %}
-    {% endif %}</span></div>
+      {% else %}Waiting for Marcus Bell (finance) to confirm. Don't chase.{% endif %}
+    {% endif %}
+  {% endcall %}
   {% endfor %}
   {% if not a.problems %}
   <div class="ln" title="Sources: ar_aging.csv, contacts.csv, tickets.csv"><span class="tag ok">✓</span><span class="grow">Invoices, contacts and tickets: no issues</span></div>
   {% endif %}
 
-  <div class="ln" title="Sources: contracts.csv, pricing_and_packaging.md"><span>Offer: {{ a.offer }}</span></div>
-  {% if a.price_note %}<div class="mu" title="Sources: contracts.csv, pricing_and_packaging.md">{{ a.price_note }}</div>{% endif %}
-  {% if a.smaller %}
-  <details title="Sources: usage_monthly.csv, pricing_and_packaging.md"><summary>If they push back: smaller renewal</summary>
-    <div class="mu" style="margin-top:4px">{{ a.smaller }}</div>
-  </details>
-  {% endif %}
+  <div class="side" title="Sources: contracts.csv, pricing_and_packaging.md">
+    <div class="side-l">Offer</div>
+    <div>
+      <div>{{ a.offer }}</div>
+      {% for note in a.offer_notes %}<div class="mu">{{ note }}</div>{% endfor %}
+      {% if a.smaller %}
+      <details title="Sources: usage_monthly.csv, pricing_and_packaging.md"><summary>If they push back: smaller renewal</summary>
+        <div class="mu" style="margin-top:4px">{{ a.smaller }}</div>
+      </details>
+      {% endif %}
+    </div>
+  </div>
 
-  <details style="margin:10px 0" {{ 'open' if open == 'tickets' }}><summary>All tickets ({{ a.tickets|length }})</summary>
+  <details style="margin:10px 0" {{ 'open' if open == 'tickets' }}><summary title="Source: tickets.csv">All tickets ({{ a.tickets|length }})</summary>
     {% for t in a.tickets %}
-    <div class="ln tk" title="Source: tickets.csv">
-      <span class="grow"><span class="mu">{{ t.ticket_id }} · {{ t.created_at|short }}</span> {{ t.subject }}<br>
-        <span class="body">{{ t.body }}</span><br>
-        <span class="mu">{{ t.status }}{% if t.csat_rating is not none %} · rated {{ t.csat_rating }}{% endif %}</span></span>
-      {% if t.dismissed %}
-      <span class="mu" style="white-space:nowrap">Dismissed by {{ t.dismissed.by }}, {{ t.dismissed.on|short }} ·
-        <form method="post" action="{{ url_for('undo') }}">
-          <input type="hidden" name="next" value="{{ here }}">
-          <input type="hidden" name="ticket_id" value="{{ t.ticket_id }}">
-          <input type="hidden" name="customer_id" value="{{ a.id }}">
-          <button class="lk">Undo</button>
-        </form></span>
-      {% elif t.flagged %}<span class="mu">Flagged</span>{% endif %}
+    <div class="tk">
+      <div class="cols">
+        <div class="nm">{{ t.subject }}</div>
+        <div class="mu qd">{{ t.ticket_id }}</div>
+        <div class="mu">{{ t.status|capitalize }}{% if t.csat_rating is not none %} · rated {{ t.csat_rating }}{% endif %}
+          {%- if t.dismissed %} · Dismissed by {{ t.dismissed.by }}, {{ t.dismissed.on|short }} ·
+          <form method="post" action="{{ url_for('undo') }}">
+            <input type="hidden" name="next" value="{{ here }}">
+            <input type="hidden" name="ticket_id" value="{{ t.ticket_id }}">
+            <input type="hidden" name="customer_id" value="{{ a.id }}">
+            <button class="lk">Undo</button>
+          </form>
+          {%- elif t.flagged %} · <span class="rd">Flagged</span>{% endif %}</div>
+        <div class="mu qd">{{ t.created_at|short }}</div>
+      </div>
+      <div class="body">{{ t.body|trim }}</div>
     </div>
     {% endfor %}
   </details>

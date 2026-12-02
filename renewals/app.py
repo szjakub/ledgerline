@@ -82,6 +82,13 @@ def choose():
     return render_template('choose.html', people=rules.people(get_db()), roles=rules.ROLES)
 
 
+@app.post('/theme')
+def set_theme():
+    if request.form.get('theme') in ('light', 'dark'):
+        session['theme'] = request.form['theme']
+    return back()
+
+
 @app.get('/')
 def renewals():
     db = get_db()

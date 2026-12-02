@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "renewals",
+      "runtimeExecutable": "renewals/.venv/bin/python",
+      "runtimeArgs": ["renewals/app.py"],
+      "port": 8004
+    }
+  ]
+}

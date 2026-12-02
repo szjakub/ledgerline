@@ -1,0 +1,6248 @@
+{
+ "T880001": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880002": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880003": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880004": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880005": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880006": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880007": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880008": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880009": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880010": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880011": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880012": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880013": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880014": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880015": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880016": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880017": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880018": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880019": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880020": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880021": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880022": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880023": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880024": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880025": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880026": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880027": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880028": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880029": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880030": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880031": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880032": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880033": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880034": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880035": {
+  "flag": "leaving",
+  "note": "",
+  "quote": "Per clause 12 of our subscription terms, this letter serves as written notice that we are terminating our Ledgerline agreement effective at the end of the current billing period.",
+  "state": "read"
+ },
+ "T880036": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880037": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880038": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880039": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880040": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880041": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880042": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880043": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880044": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880045": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880046": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880047": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880048": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880049": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880050": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880051": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880052": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880053": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880054": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880055": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880056": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880057": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880058": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880059": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880060": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880061": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880062": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880063": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880064": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880065": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880066": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880067": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880068": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880069": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880070": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880071": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880072": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880073": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880074": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880075": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880076": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880077": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880078": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880079": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880080": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880081": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880082": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880083": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880084": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880085": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880086": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880087": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880088": {
+  "flag": "leaving",
+  "note": "",
+  "quote": "Not urgent at all - just wanted to mention that we won't be needing the milestone billing module or the main subscription once our contract ends in September.",
+  "state": "read"
+ },
+ "T880089": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880090": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880091": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880092": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880093": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880094": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880095": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880096": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880097": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880098": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880099": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880100": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880101": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880102": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880103": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880104": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880105": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880106": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880107": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880108": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880109": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880110": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880111": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880112": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880113": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880114": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880115": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880116": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880117": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880118": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880119": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880120": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880121": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880122": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880123": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880124": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880125": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880126": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880127": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880128": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880129": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880130": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880131": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880132": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880133": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880134": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880135": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880136": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880137": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880138": {
+  "flag": "data_leak",
+  "note": "",
+  "quote": "Reminders hitting wrong person at two accounts.",
+  "state": "read"
+ },
+ "T880139": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880140": {
+  "flag": "data_leak",
+  "note": "",
+  "quote": "A director at our architecture practice was cc'd on a client complaint that we keep sending account statements to their former office manager.",
+  "state": "read"
+ },
+ "T880141": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880142": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880143": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880144": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880145": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880146": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880147": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880148": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880149": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880150": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880151": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880152": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880153": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880154": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880155": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880156": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880157": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880158": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880159": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880160": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880161": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880162": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880163": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880164": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880165": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880166": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880167": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880168": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880169": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880170": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880171": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880172": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880173": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880174": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880175": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880176": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880177": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880178": {
+  "flag": "data_leak",
+  "note": "",
+  "quote": "Apologies if this is already known, but one of our clients mentioned the portal breadcrumb briefly showed a project name that belongs to a different client of ours before the page finished loading.",
+  "state": "read"
+ },
+ "T880179": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880180": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880181": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880182": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880183": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880184": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880185": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880186": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880187": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880188": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880189": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880190": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880191": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880192": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880193": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880194": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880195": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880196": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880197": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880198": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880199": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880200": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880201": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880202": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880203": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880204": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880205": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880206": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880207": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880208": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880209": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880210": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880211": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880212": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880213": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880214": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880215": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880216": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880217": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880218": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880219": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880220": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880221": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880222": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880223": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880224": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880225": {
+  "flag": "data_leak",
+  "note": "",
+  "quote": "Client says they received the same invoice twice this morning, once to their finance mailbox and once to their old managing director, who they say is \"very confused and very retired\".",
+  "state": "read"
+ },
+ "T880226": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880227": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880228": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880229": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880230": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880231": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880232": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880233": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880234": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880235": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880236": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880237": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880238": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880239": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880240": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880241": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880242": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880243": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880244": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880245": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880246": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880247": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880248": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880249": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880250": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880251": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880252": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880253": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880254": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880255": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880256": {
+  "flag": "data_leak",
+  "note": "",
+  "quote": "got a pretty angry reply to an overdue notice today from someone who says they've told us twice they're not the right person.",
+  "state": "read"
+ },
+ "T880257": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880258": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880259": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880260": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880261": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880262": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880263": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880264": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880265": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880266": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880267": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880268": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880269": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880270": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880271": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880272": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880273": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880274": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880275": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880276": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880277": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880278": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880279": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880280": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880281": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880282": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880283": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880284": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880285": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880286": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880287": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880288": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880289": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880290": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880291": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880292": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880293": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880294": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880295": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880296": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880297": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880298": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880299": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880300": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880301": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880302": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880303": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880304": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880305": {
+  "flag": "data_leak",
+  "note": "",
+  "quote": "One of our clients just rang to say that when he logs into the portal he can see invoices for a completely different company.",
+  "state": "read"
+ },
+ "T880306": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880307": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880308": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880309": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880310": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880311": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880312": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880313": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880314": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880315": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880316": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880317": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880318": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880319": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880320": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880321": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880322": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880323": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880324": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880325": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880326": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880327": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880328": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880329": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880330": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880331": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880332": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880333": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880334": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880335": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880336": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880337": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880338": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880339": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880340": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880341": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880342": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880343": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880344": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880345": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880346": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880347": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880348": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880349": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880350": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880351": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880352": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880353": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880354": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880355": {
+  "flag": "data_leak",
+  "note": "",
+  "quote": "Contractors with the 'Collaborator' role can see everyone's billing rates when they open a project's team tab.",
+  "state": "read"
+ },
+ "T880356": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880357": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880358": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880359": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880360": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880361": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880362": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880363": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880364": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880365": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880366": {
+  "flag": "data_leak",
+  "note": "",
+  "quote": "Turns out the reminders were delivered, just to a person they let go in the summer.",
+  "state": "read"
+ },
+ "T880367": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880368": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880369": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880370": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880371": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880372": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880373": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880374": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880375": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880376": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880377": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880378": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880379": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880380": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880381": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880382": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880383": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880384": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880385": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880386": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880387": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880388": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880389": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880390": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880391": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880392": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880393": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880394": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880395": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880396": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880397": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880398": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880399": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880400": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880401": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880402": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880403": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880404": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880405": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880406": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880407": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880408": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880409": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880410": {
+  "flag": "leaving",
+  "note": "",
+  "quote": "cancel the account and do not renew us in march.",
+  "state": "read"
+ },
+ "T880411": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880412": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880413": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880414": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880415": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880416": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880417": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880418": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880419": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880420": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880421": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880422": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880423": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880424": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880425": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880426": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880427": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880428": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880429": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880430": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880431": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880432": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880433": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880434": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880435": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880436": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880437": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880438": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880439": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880440": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880441": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880442": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880443": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880444": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880445": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880446": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880447": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880448": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880449": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880450": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880451": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880452": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880453": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880454": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880455": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880456": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880457": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880458": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880459": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880460": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880461": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880462": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880463": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880464": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880465": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880466": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880467": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880468": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880469": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880470": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880471": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880472": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880473": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880474": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880475": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880476": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880477": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880478": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880479": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880480": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880481": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880482": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880483": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880484": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880485": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880486": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880487": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880488": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880489": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880490": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880491": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880492": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880493": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880494": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880495": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880496": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880497": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880498": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880499": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880500": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880501": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880502": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880503": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880504": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880505": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880506": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880507": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880508": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880509": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880510": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880511": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880512": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880513": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880514": {
+  "flag": "leaving",
+  "note": "",
+  "quote": "The board of our architecture practice has approved discontinuing Ledgerline with effect from 30 June.",
+  "state": "read"
+ },
+ "T880515": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880516": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880517": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880518": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880519": {
+  "flag": "legal_threat",
+  "note": "",
+  "quote": "I have filed a complaint with our state consumer affairs office, and unless the increase is reversed this week I'll be contesting the charge on the company card.",
+  "state": "read"
+ },
+ "T880520": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880521": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880522": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880523": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880524": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880525": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880526": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880527": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880528": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880529": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880530": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880531": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880532": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880533": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880534": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880535": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880536": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880537": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880538": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880539": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880540": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880541": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880542": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880543": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880544": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880545": {
+  "flag": "data_leak",
+  "note": "",
+  "quote": "When I pulled it, there are names on there that were not authorised to receive billing information at that point.",
+  "state": "read"
+ },
+ "T880546": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880547": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880548": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880549": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880550": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880551": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880552": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880553": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880554": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880555": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880556": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880557": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880558": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880559": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880560": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880561": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880562": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880563": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880564": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880565": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880566": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880567": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880568": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880569": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880570": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880571": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880572": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880573": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880574": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880575": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880576": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880577": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880578": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880579": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880580": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880581": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880582": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880583": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880584": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880585": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880586": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880587": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880588": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880589": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880590": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880591": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880592": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880593": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880594": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880595": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880596": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880597": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880598": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880599": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880600": {
+  "flag": "data_leak",
+  "note": "",
+  "quote": "We are a law firm and a former partner at one of our clients, who is now at a competing business, received our fee note itemising matters for his old employer.",
+  "state": "read"
+ },
+ "T880601": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880602": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880603": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880604": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880605": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880606": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880607": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880608": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880609": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880610": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880611": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880612": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880613": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880614": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880615": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880616": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880617": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880618": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880619": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880620": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880621": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880622": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880623": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880624": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880625": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880626": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880627": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880628": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880629": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880630": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880631": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880632": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880633": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880634": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880635": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880636": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880637": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880638": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880639": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880640": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880641": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880642": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880643": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880644": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880645": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880646": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880647": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880648": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880649": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880650": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880651": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880652": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880653": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880654": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880655": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880656": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880657": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880658": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880659": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880660": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880661": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880662": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880663": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880664": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880665": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880666": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880667": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880668": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880669": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880670": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880671": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880672": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880673": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880674": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880675": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880676": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880677": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880678": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880679": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880680": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880681": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880682": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880683": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880684": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880685": {
+  "flag": "leaving",
+  "note": "",
+  "quote": "Our firm has signed with another vendor and we'll be winding down usage over the next six weeks.",
+  "state": "read"
+ },
+ "T880686": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880687": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880688": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880689": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880690": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880691": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880692": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880693": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880694": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880695": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880696": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880697": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880698": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880699": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880700": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880701": {
+  "flag": "data_leak",
+  "note": "",
+  "quote": "Yesterday one of our clients logged into the portal and could see another client's invoices, including names and matter descriptions.",
+  "state": "read"
+ },
+ "T880702": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880703": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880704": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880705": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880706": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880707": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880708": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880709": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880710": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880711": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880712": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880713": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880714": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880715": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880716": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880717": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880718": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880719": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880720": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880721": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880722": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880723": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880724": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880725": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880726": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880727": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880728": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880729": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880730": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880731": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880732": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880733": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880734": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880735": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880736": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880737": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880738": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880739": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880740": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880741": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880742": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880743": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880744": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880745": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880746": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880747": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880748": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880749": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880750": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880751": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880752": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880753": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880754": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880755": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880756": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880757": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880758": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880759": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880760": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880761": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880762": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880763": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880764": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880765": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880766": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880767": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880768": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880769": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880770": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880771": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880772": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880773": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880774": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880775": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880776": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880777": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880778": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880779": {
+  "flag": "data_leak",
+  "note": "",
+  "quote": "A family member of someone who used to be our contact at a client replied to a payment reminder to tell us he passed away in the autumn.",
+  "state": "read"
+ },
+ "T880780": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880781": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880782": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880783": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880784": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880785": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880786": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880787": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880788": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880789": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880790": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880791": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880792": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880793": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880794": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880795": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880796": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880797": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880798": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880799": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880800": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880801": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880802": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880803": {
+  "flag": "legal_threat",
+  "note": "",
+  "quote": "I'm afraid we'll need to involve our insurers and may look at recovering costs from you.",
+  "state": "read"
+ },
+ "T880804": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880805": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880806": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880807": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880808": {
+  "flag": "leaving",
+  "note": "",
+  "quote": "Please close our account at month end and refund the unused part of the annual prepayment, we paid in full in January.",
+  "state": "read"
+ },
+ "T880809": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880810": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880811": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880812": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880813": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880814": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880815": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880816": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880817": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880818": {
+  "flag": "legal_threat",
+  "note": "",
+  "quote": "Unless we receive a substantive response with a proposed remedy within 14 days, counsel has been instructed to commence proceedings without further notice.",
+  "state": "read"
+ },
+ "T880819": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880820": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880821": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880822": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880823": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880824": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880825": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880826": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880827": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880828": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880829": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880830": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880831": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880832": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880833": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880834": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880835": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880836": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880837": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880838": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880839": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880840": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880841": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880842": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880843": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880844": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880845": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880846": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880847": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880848": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880849": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880850": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880851": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880852": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880853": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880854": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880855": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880856": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880857": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880858": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880859": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880860": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880861": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880862": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880863": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880864": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880865": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880866": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880867": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880868": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880869": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880870": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880871": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880872": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880873": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880874": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880875": {
+  "flag": "data_leak",
+  "note": "",
+  "quote": "I replaced the billing person on a client last week (old one left their firm) and the reminder today went to both of them.",
+  "state": "read"
+ },
+ "T880876": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880877": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880878": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880879": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880880": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880881": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880882": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880883": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880884": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880885": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880886": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880887": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880888": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880889": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880890": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880891": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880892": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880893": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880894": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880895": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880896": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880897": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880898": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880899": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880900": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880901": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880902": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880903": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880904": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880905": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880906": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880907": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880908": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880909": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880910": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880911": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880912": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880913": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880914": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880915": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880916": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880917": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880918": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880919": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880920": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880921": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880922": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880923": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880924": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880925": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880926": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880927": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880928": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880929": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880930": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880931": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880932": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880933": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880934": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880935": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880936": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880937": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880938": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880939": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880940": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880941": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880942": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880943": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880944": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880945": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880946": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880947": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880948": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880949": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880950": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880951": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880952": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880953": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880954": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880955": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880956": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880957": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880958": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880959": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880960": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880961": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880962": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880963": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880964": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880965": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880966": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880967": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880968": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880969": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880970": {
+  "flag": "leaving",
+  "note": "",
+  "quote": "Hi there - I'd like to close our Singapore entity's sub-account.",
+  "state": "read"
+ },
+ "T880971": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880972": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880973": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880974": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880975": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880976": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880977": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880978": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880979": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880980": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880981": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880982": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880983": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880984": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880985": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880986": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880987": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880988": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880989": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880990": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880991": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880992": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880993": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880994": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880995": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880996": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880997": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880998": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T880999": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881000": {
+  "flag": "leaving",
+  "note": "",
+  "quote": "The partners have decided not to continue after this term and I'd like to make sure we give the right amount of notice.",
+  "state": "read"
+ },
+ "T881001": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881002": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881003": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881004": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881005": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881006": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881007": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881008": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881009": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881010": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881011": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881012": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881013": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881014": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881015": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881016": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881017": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881018": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881019": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881020": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881021": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881022": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881023": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881024": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881025": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881026": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881027": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881028": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881029": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881030": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881031": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881032": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881033": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881034": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881035": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881036": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881037": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881038": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881039": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881040": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ },
+ "T881041": {
+  "flag": "none",
+  "note": "",
+  "quote": "",
+  "state": "read"
+ }
+}

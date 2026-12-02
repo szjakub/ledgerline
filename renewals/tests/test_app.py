@@ -40,6 +40,10 @@ class AppTest(unittest.TestCase):
         cls.dir = tempfile.mkdtemp()
         cls.template = os.path.join(cls.dir, 'template.db')
         webapp.setup(cls.template)
+        db = data.connect(cls.template)
+        with db:  # tests add their own AI results; test_precomputed_results reads the file directly
+            db.execute('DELETE FROM ai_results')
+        db.close()
 
     @classmethod
     def tearDownClass(cls):
@@ -72,7 +76,9 @@ class AppTest(unittest.TestCase):
         quill = self.account('C1464')
         self.assertEqual(quill['group'], 'act')
         self.assertEqual(quill['reason'], 'Customer cancelling')
-        self.assertIn('T880035', quill['warnings'][0]['label'])
+        self.assertEqual(quill['warnings'][0]['ticket']['ticket_id'], 'T880035')
+        self.assertEqual(quill['warnings'][0]['how'], 'Matched "notice of termination", "terminating" · phrase list')
+        self.assertEqual(quill['source'], 'phrase')
         self.assertTrue(quill['terms_sent'])
         moreau = self.account('C1203')
         self.assertEqual(moreau['reason'], 'Legal threat')
@@ -82,11 +88,29 @@ class AppTest(unittest.TestCase):
         self.assertEqual(castellano['problems'][0]['kind'], 'hold')
         glover = self.account('C1316')
         self.assertEqual((glover['group'], glover['reason']), ('act', 'Unpaid invoice, low usage'))
-        self.assertIn(rules.NO_MATCH, glover['problems'][0]['text'])
+        self.assertEqual(glover['problems'][0]['note'], rules.NO_MATCH)
+        self.assertEqual(glover['problems'][0]['facts'], [('Invoice', 'INV-25858'), ('Amount', '$9,600'), ('Overdue', '18 days')])
         self.as_person(LUCIA)
         page = self.client.get('/?am=all&c=C1316').get_data(as_text=True)
         self.assertIn('Larger account', page)
         self.assertIn('Book a call before sending terms.', page)
+
+    def test_warning_source_ai_before_phrase(self):
+        quote = 'Unless we receive a substantive response with a proposed remedy within 14 days, ' \
+                'counsel has been instructed to commence proceedings without further notice.'
+        haddad = "The partners have decided not to continue after this term and I'd like to make sure we give " \
+                 "the right amount of notice."
+        for tid, flag, q in (('T880818', 'legal_threat', quote), ('T881000', 'leaving', haddad)):
+            ai_reader.save(self.db, tid, flag, q, 'read', '')
+        moreau, haddad = self.account('C1203'), self.account('C1009')
+        self.assertEqual(moreau['source'], 'ai')
+        self.assertEqual(moreau['warnings'][0]['how'], 'Found by AI · also matched "counsel", "letter before action"')
+        self.assertEqual((haddad['source'], haddad['group'], haddad['reason']), ('ai', 'act', 'Customer cancelling'))
+        self.assertEqual(haddad['warnings'][0]['how'], 'Found by AI')
+        self.as_person(LUCIA)
+        page = self.client.get('/?am=all&c=C1009').get_data(as_text=True)
+        self.assertIn('class="qr sel red"', page)
+        self.assertIn('class="qr  yel"', page)
 
     def test_open_ticket_backstop_catches_moreau_with_warnings_off(self):
         with self.db:
@@ -272,6 +296,14 @@ class AppTest(unittest.TestCase):
         self.assertIn('Confirm payment', self.client.get('/?am=all&c=C1188').get_data(as_text=True))
         self.client.post('/hold/confirm', data={'invoice_id': 'INV-25845', 'next': '/'})
         self.assertIn('confirmed by Marcus Bell, 31 Oct', self.account('C1188')['fine'][0])
+
+    def test_theme_switch_remembers_choice(self):
+        self.as_person(NADIA_S)
+        self.assertNotIn('data-theme', self.client.get('/weekly').get_data(as_text=True))
+        self.client.post('/theme', data={'theme': 'dark', 'next': '/weekly'})
+        self.assertIn('<html lang="en" data-theme="dark">', self.client.get('/weekly').get_data(as_text=True))
+        self.client.post('/theme', data={'theme': 'light', 'next': '/weekly'})
+        self.assertIn('<html lang="en" data-theme="light">', self.client.get('/weekly').get_data(as_text=True))
 
     # Status, email, minutes
 

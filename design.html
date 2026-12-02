@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ledgerline renewals: design prototype</title>
+<style>
+:root{--surface-2:#fff;--page:#f7f6f2;--bg-neutral:#f1efe8;--border:rgba(0,0,0,.1);--text-primary:#1f1f1f;--text-secondary:#5f5e5a;--text-muted:#888780;--text-danger:#a32d2d;--border-danger:#e24b4a;--text-warning:#854f0b;--bg-warning:#faeeda;--text-success:#3b6d11;--ghost-hover:rgba(0,0,0,.04);--ghost-selected:rgba(0,0,0,.08);--fill-primary:#1f1f1f;--on-primary:#fff;--radius:8px;--font-voice:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--text-primary);font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+#app{max-width:1100px;margin:0 auto;padding:16px 20px;font-size:13px}
+button{font:inherit;font-size:13px;padding:6px 12px;border:0.5px solid rgba(0,0,0,.25);border-radius:var(--radius);background:transparent;color:var(--text-primary);cursor:pointer}
+button:hover{background:var(--ghost-hover)}
+select,input[type=text],input[type=number],textarea{font:inherit;font-size:12px;padding:4px 8px;border:0.5px solid rgba(0,0,0,.25);border-radius:var(--radius);background:#fff;color:var(--text-primary)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+.note{font-size:12px;color:var(--text-secondary);margin-bottom:12px}
+.top{display:flex;align-items:center;gap:16px;margin-bottom:6px;flex-wrap:wrap}
+.tab{cursor:pointer;color:var(--text-secondary)}
+.tab.on{color:var(--text-primary);font-weight:500}
+.cd{background:var(--surface-2);border:0.5px solid var(--border);border-radius:12px}
+.cdp{padding:12px 16px}
+.qr{padding:7px 10px;border-top:0.5px solid var(--border);cursor:pointer}
+.qr:hover{background:var(--ghost-hover)}
+.qr.sel{background:var(--ghost-selected)}
+.qr.red{border-left:3px solid var(--border-danger);padding-left:7px}
+.gh{padding:5px 10px;font-size:11px;color:var(--text-secondary);background:var(--bg-neutral)}
+.mu{color:var(--text-secondary);font-size:12px}
+.tl{background:var(--bg-neutral);border-radius:var(--radius);padding:8px 10px}
+.big{font-size:18px;font-weight:500}
+.ln{display:flex;gap:8px;align-items:baseline;padding:5px 0}
+.tag{font-weight:500;color:var(--text-warning);white-space:nowrap}
+.wn{border-left:3px solid var(--border-danger);padding:4px 0 4px 12px;margin-bottom:10px}
+.wl{font-size:12px;color:var(--text-danger);font-weight:500}
+.q{font-family:var(--font-voice);font-size:14px;margin:4px 0}
+mark{background:#fbe0b0;color:inherit;padding:0 1px;border-radius:2px}
+summary{cursor:pointer;font-size:12px;color:var(--text-secondary)}
+.pr{background:var(--fill-primary);color:var(--on-primary);border:none}
+.pr:hover{background:#3c3c3c}
+.lk{font-size:12px;color:var(--text-secondary);cursor:pointer;text-decoration:underline}
+.ch{font-size:12px;padding:2px 8px;border-radius:var(--radius);background:var(--bg-neutral);display:inline-block;margin:2px}
+.pn{margin-top:8px;padding:10px 12px;background:var(--bg-neutral);border-radius:var(--radius)}
+.fg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.fg label{display:flex;flex-direction:column;gap:2px;font-size:11px;color:var(--text-secondary)}
+.err{font-size:13px;color:var(--text-danger)}
+.amb{background:var(--bg-warning);color:var(--text-warning);border-radius:var(--radius);padding:8px 10px;margin:8px 0}
+.gr{display:grid;grid-template-columns:minmax(0,1.8fr) repeat(4,minmax(0,1fr));gap:6px;padding:7px 0;border-top:0.5px solid var(--border);align-items:center}
+.gr span:not(:first-child){text-align:right}
+.th{display:flex;justify-content:space-between;align-items:center;padding:3px 0}
+.pick{margin-bottom:8px;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.pick:hover{background:var(--ghost-hover)}
+</style>
+</head>
+<body>
+<h1 class="sr-only">Ledgerline renewal preparation app: design prototype</h1>
+<div id="app"><div class="mu">Loading the prototype…</div></div>
+<script>
+const mon=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const TD=new Date(2026,9,31);
+const D=s=>{const p=s.split('-').map(Number);return new Date(p[0],p[1]-1,p[2])};
+const F=d=>d.getDate()+' '+mon[d.getMonth()];
+const add=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
+const dd=a=>Math.round((D(a.r)-TD)/864e5);
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const escRe=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+const usd=n=>'$'+Math.round(n).toLocaleString('en-US');
+const usk=n=>'$'+(n/1000).toFixed(1)+'K';
+const T=(id,d,s,x,st,c,cs,o)=>Object.assign({id,d,s,x,st,c,cs},o||{});
+const U={'Nadia Sinclair':'Account manager','Maria Yardley':'Account manager','Hannah':'Account manager','Lucia Bell':'Rule owner','Marcus Bell':'Finance'};
+const CAN={'Account manager':'Queue, briefs and logging minutes','Rule owner':'Everything, plus Settings','Finance':'Everything, plus confirming held payments'};
+const AMS=['Nadia Sinclair','Maria Yardley','Hannah'];
+const ST=['Not started','Brief reviewed','Offer agreed','Terms sent','Renewed','Lost'];
+const RK={'Not started':0,'Brief reviewed':1,'Offer agreed':2,'Terms sent':3,'Renewed':4,'Lost':4};
+const LAB={leaving:'Customer cancelling',legal_threat:'Legal threat',data_leak:'Data leak'};
+const A=[
+{id:'C1464',n:'Quill & Corbin LLP',am:'Nadia Sinclair',p:'Growth',seats:25,arr:20400,r:'2026-11-10',u:'24 of 25 seats',up:96,nps:'9',nd:'21 Sep 2026',st:'Terms sent',ct:'Tomas Langford',of:'Renew 25 Growth seats at $68 a month = $20,400 a year',fb:'24 Growth seats = $19,584 a year (24 in use)',t:[
+T('T880035','5 Jul','Notice of termination - annual agreement',`Per clause 12 of our subscription terms, this letter serves as written notice that we are terminating our Ledgerline agreement effective at the end of the current billing period. Please confirm receipt in writing and set out the arrangements for exporting our full invoice and payment history before access is withdrawn.`,'solved','Billing',null,{ai:{f:'leaving',q:`Per clause 12 of our subscription terms, this letter serves as written notice that we are terminating our Ledgerline agreement effective at the end of the current billing period.`}}),
+T('T880381','13 Aug','Second attempt',`Does Ledgerline email me when a client updates their card details in the portal? if so how do I turn that off`,'solved','How-to',null),
+T('T880518','30 Aug','For the attention of support',`Is there a way for payment receipts to go to our bookkeeper instead of me?`,'solved','How-to',null),
+T('T880914','15 Oct','URGENT',`Change billing contact. Old one no longer with firm.`,'solved','Account change',null),
+T('T880966','22 Oct','Quick favour',`I removed two users who left the firm on the 9th, but the invoice still bills us for the full seat count for the month. Do removals not get prorated the same way additions do? That seems a bit one-sided.`,'solved','Billing',null)]},
+{id:'C1182',n:'Nair Strategy',am:'Hannah',p:'Growth',seats:20,arr:16320,r:'2026-11-11',u:'14 of 20 seats',up:70,nps:'8',nd:'Jun 2026',st:'Not started',ct:'Aisha Garrick',of:'Renew 20 Growth seats at $68 a month = $16,320 a year',fb:'14 Growth seats = $11,424 a year (14 in use)',t:[
+T('T880140','16 Jul','For the attention of support',`A director at our architecture practice was cc'd on a client complaint that we keep sending account statements to their former office manager. He's asked me to find out what's going on with the billing system and I genuinely don't know where to start.`,'solved','Bug',null),
+T('T880666','14 Sep','Not sure who to ask',`Following our acquisition, the parent company's IT group needs to become the account owner. They'll reach out separately to confirm. Please keep our current admin as an admin.`,'solved','Account change',null),
+T('T880701','17 Sep','Formal complaint - client data visible to another client',`Yesterday one of our clients logged into the portal and could see another client's invoices, including names and matter descriptions. As a law firm we have strict confidentiality obligations. We have notified our insurer and are assessing whether this must be reported to the data protection regulator. We require a written incident report within 48 hours.`,'solved','Billing',5,{ai:{f:'data_leak',q:`Yesterday one of our clients logged into the portal and could see another client's invoices, including names and matter descriptions.`}})]},
+{id:'C1305',n:'Sinclair Consulting',am:'Nadia Sinclair',p:'Growth',seats:29,arr:23664,r:'2026-11-13',u:'6 of 29 seats',up:21,nps:'7',nd:'Sep 2026',st:'Terms sent',ct:'Anika Delacroix',left:'Sofia Marsh',sd:'soon',of:'Renew 29 Growth seats at $68 a month = $23,664 a year',fb:'12 Growth seats = $9,792 a year (6 in use, Growth minimum 12)',t:[
+T('T880202','22 Jul','Feedback',`Quick one: we added an 'LLP' to the end of our name after converting from a general partnership. Need that reflected on the account and on any invoices issued from today onward.`,'solved','',5),
+T('T880358','10 Aug','Duplicate project button would be great',`A 'duplicate project' option would be fab. We run near-identical brand audits for different clients and setting each one up from scratch is tedious.`,'solved','How-to',null),
+T('T880546','2 Sep','query',`How many reminders can be scheduled ahead of the due date? Ideally one at 7 days and one at 1 day.`,'solved','How-to',null),
+T('T880878','10 Oct','Quick one',`Setting up a new junior. She shouldn't get payment notifications, only alerts about her own projects. How do I configure that?`,'solved','How-to',null)]},
+{id:'C1088',n:'Whitfield Consulting',am:'Nadia Sinclair',p:'Growth',seats:19,arr:15504,r:'2026-12-01',u:'2 of 19 seats',up:11,nps:'7',nd:'Sep 2026',st:'Not started',ct:'Milan Bramwell',of:'Renew 19 Growth seats at $68 a month = $15,504 a year',fb:'8 Core seats = $4,512 a year (2 in use, no Growth features used)',t:[
+T('T880355','10 Aug','Assistance required',`Contractors with the 'Collaborator' role can see everyone's billing rates when they open a project's team tab. That really should not be visible to them. Please treat as urgent, we have freelancers in the system.`,'solved','Bug',null),
+T('T880661','14 Sep','query',`Account manager forwarded me a screenshot from a client's portal and the payment deadline there doesn't match our dashboard. Thought maybe the client was overseas but no, they're in the same city as us.`,'solved','Billing',4),
+T('T880936','19 Oct','confused',`Our European office's Excel expects semicolons rather than commas. Can the CSV delimiter be changed?`,'solved','How-to',2)]},
+{id:'C1188',n:'Castellano, Crane & Co',am:'Maria Yardley',p:'Growth',seats:15,arr:12240,r:'2026-12-11',u:'12 of 15 seats',up:80,nps:'8',nd:'Jun 2026',st:'Not started',ct:'Leo Lowell',inv:{amt:'$3,672',hold:'Bank payment of $3,672 received 30 Oct, not yet matched to an invoice'},of:'Renew 15 Growth seats at $68 a month = $12,240 a year',fb:'12 Growth seats = $9,792 a year (12 in use, Growth minimum 12)',t:[
+T('T880910','14 Oct','Team chat notifications',`Any plans to post notifications into a team chat tool? Even a generic webhook would do the job for us.`,'solved','How-to',3)]},
+{id:'C1316',n:'Glover Strategy',am:'Maria Yardley',p:'Enterprise',seats:25,arr:38400,r:'2026-12-13',u:'7 of 25 seats',up:26,nps:'9',nd:'Mar 2025',ns:1,st:'Not started',ct:'Anika Abara',inv:{amt:'$9,600',no:'INV-25858',late:'18 days late'},sd:'ent',of:'Renew 25 Enterprise seats = $38,400 a year',fb:'20 Enterprise seats = $33,120 a year (7 in use, Enterprise minimum 20)',t:[
+T('T880988','26 Oct','need advice',`Need to know the sync frequency for the CRM connector. Our sales team adds new clients throughout the day and finance wants them billable same day.`,'solved','How-to',null)]},
+{id:'C1203',n:'Moreau Legal',am:'Hannah',p:'Growth',seats:29,arr:23664,r:'2027-01-23',u:'13 of 29 seats',up:45,nps:'7',nd:'Jun 2026',st:'Not started',ct:'Harriet Holloway',of:'Renew 29 Growth seats at $68 a month = $23,664 a year',fb:'13 Growth seats = $10,608 a year (13 in use)',t:[
+T('T880322','5 Aug','???',`Does tax get carried across with the invoice lines or does Xero recalculate it?`,'solved','',null),
+T('T880336','7 Aug','Enquiry',`We're setting up a separate legal entity in Ireland for EU clients. It'll need its own VAT number on invoices and its own bank details for collections, but we'd like it to sit under our existing account rather than starting from scratch. What's the process?`,'solved','Account change',null),
+T('T880366','11 Aug','Not working?',`We're chasing a balance that's now over 60 days and the client is insisting they got none of the automated reminders. Ledgerline says they were all sent. Turns out the reminders were delivered, just to a person they let go in the summer. We need the reminders to go to whoever is actually listed.`,'solved','',4),
+T('T880376','12 Aug','Re: Re: Re: Fwd:',`Our accountant noticed two identical receipts from you for the same billing period. Before we dispute anything with the card issuer I wanted to check with you first. Is this a duplicate?`,'solved','',null),
+T('T880818','1 Oct','Letter before action',`We write regarding losses arising from incorrect tax calculations on invoices issued through your platform between January and April. Unless we receive a substantive response with a proposed remedy within 14 days, counsel has been instructed to commence proceedings without further notice.`,'pending','Billing',null,{ob:22,ai:{f:'legal_threat',q:`Unless we receive a substantive response with a proposed remedy within 14 days, counsel has been instructed to commence proceedings without further notice.`}}),
+T('T880858','7 Oct','help me understand',`is there a way to keep the before-due reminders but switch off everything after the due date? we handle late follow-ups by phone`,'solved','',null)]},
+{id:'C1428',n:'Upton Stanhope Engineers',am:'Nadia Sinclair',p:'Growth',seats:31,arr:25296,r:'2027-02-03',u:'22 of 31 seats',up:71,nps:'7',nd:'Sep 2026',st:'Not started',ct:'Ian Oyelaran',of:'Renew 31 Growth seats at $68 a month = $25,296 a year',fb:'22 Growth seats = $17,952 a year (22 in use)',t:[
+T('T880183','20 Jul','Quick one',`Files we shared in the client portal give a 404 when the client tries to download them. Preview thumbnail shows fine, download fails.`,'solved','Bug',null),
+T('T880669','14 Sep','URGENT',`the invocie i sent to a new client has the wrong pay-by date on the attachment. on my end its the 22nd, attachment says 21st. how do i correct it before i send any more`,'solved','Bug',1),
+T('T880962','22 Oct','Clarification needed',`Just want confirmation of the setup order. Should I connect the CRM first and then the accounting software, or doesn't it matter?`,'solved','How-to',null),
+T('T881025','29 Oct','Fwd:',`Is there documentation on what syncs for each integration? A single table would be ideal, I need to brief our finance director on Thursday.`,'solved','How-to',4)]}
+];
+const S={tab:'r',user:null,am:'All',sel:'C1464',ai:true,
+phr:[{p:'notice of termination',t:'leaving'},{p:'terminating',t:'leaving'},{p:'do not renew',t:'leaving'},{p:'letter before action',t:'legal_threat'},{p:'counsel',t:'legal_threat'},{p:'solicitor',t:'legal_threat'},{p:'legal action',t:'legal_threat'},{p:'data protection',t:'data_leak'}],
+dis:{},holdOk:{},stat:{},fin:{},stale:false,panel:null,tk:false,flash:'',msg:{},touched:{},
+th:{win:120,open:5,low:2,age:3},
+wk:{'Nadia Sinclair':{acc:12,prep:70,res:25,upk:0,nr:1},'Maria Yardley':{acc:9,prep:55,res:10,upk:0,nr:0},'Hannah':{acc:7,prep:45,res:15,upk:0,nr:1},'Lucia Bell':{acc:0,prep:0,res:0,upk:60,nr:0}}};
+const W=u=>S.wk[u]||(S.wk[u]={acc:0,prep:0,res:0,upk:0,nr:0});
+const sents=t=>(t.x.match(/[^.!?]+[.!?]*/g)||[t.x]).map(s=>s.trim()).filter(Boolean);
+const first=t=>sents(t)[0]||t.x;
+const stt=a=>(S.stat[a.id]&&S.stat[a.id].s)||a.st;
+const req=d=>d<=45?3:d<=60?2:d<=90?1:0;
+const cur=()=>A.find(x=>x.id==S.sel);
+function warns(a){const o=[];for(const t of a.t){if(S.dis[t.id])continue;const x=(t.s+' '+t.x).toLowerCase();const m=S.phr.filter(z=>x.includes(z.p.toLowerCase()));const ai=S.ai&&t.ai;if(ai||m.length){const typ=ai?t.ai.f:m[0].t;const q=ai?t.ai.q:(sents(t).find(s=>s.toLowerCase().includes(m[0].p.toLowerCase()))||t.s);o.push({t,ai,m,q,typ,lab:LAB[typ]})}}return o}
+function hl(q,m){let h=esc(q);m.forEach(z=>{h=h.replace(new RegExp('('+escRe(esc(z.p))+')','gi'),'<mark>$1</mark>')});return h}
+function probs(a){const w=warns(a).map(x=>x.t.id),o=[];
+if(a.inv){if(a.inv.hold){if(!S.holdOk[a.id])o.push({k:'hold'})}else o.push({k:'unpaid',lab:'Unpaid',src:'Sources: invoices.csv, payments.csv',txt:`Invoice ${a.inv.no}, ${a.inv.amt}, ${a.inv.late}. No matching payment found. Bank payments can take 3 to 5 working days to post. Check with finance before chasing.`})}
+if(a.left)o.push({k:'left',lab:'Contact left',src:'Source: contacts.csv',txt:`Billing contact ${a.left} has left. Current contact: ${a.ct}.`});
+for(const t of a.t){if(w.includes(t.id))continue;if(t.ob&&t.ob>S.th.open)o.push({k:'open',ob:t.ob,lab:`Open ${t.ob} business days`,src:'Source: tickets.csv',txt:`${t.id}: "${first(t)}"`});else if(t.cs!=null&&t.cs<=S.th.low)o.push({k:'low',lab:'Low rating',src:'Source: tickets.csv',txt:`${t.id} rated ${t.cs} of 5: "${first(t)}"`})}
+return o}
+function nxt(a){const d=dd(a),R=D(a.r);if(d>90)return 'Review brief by '+F(add(R,-90));if(d>60)return 'Agree offer by '+F(add(R,-60));if(d>45)return 'Send terms by '+F(add(R,-45));return 'On schedule'}
+function reason(a){const w=warns(a);if(w.length)return {t:w[0].lab,red:1};if(a.sd=='soon')return {t:`Renews in ${dd(a)} days, low usage`};if(a.sd=='ent')return {t:'Unpaid invoice, low usage'};if(a.inv&&a.inv.hold&&!S.holdOk[a.id])return {t:'Payment may have arrived'};if(a.inv&&!a.inv.hold)return {t:'Unpaid invoice'};const p=probs(a).find(x=>x.k=='open'||x.k=='low');if(p)return {t:p.k=='low'?'Low ticket rating':`Ticket open ${p.ob} business days`};if(a.up<40)return {t:`Low usage, ${a.up}% of seats`};return {t:nxt(a)}}
+function grp(a){const r=RK[stt(a)];if(r>=4)return 'done';if(warns(a).length||a.sd)return 'sd';if(r<req(dd(a)))return 'cu';return 'ok'}
+function pl(lab,html,src,col){return `<div class="ln" title="${esc(src)}"><span class="tag"${col?` style="color:${col}"`:''}>${lab}</span><span style="flex:1">${html}</span></div>`}
+function vC(){return `<div style="max-width:520px;margin:40px auto"><div style="font-size:20px;font-weight:500">Choose who you are</div><div class="mu" style="margin:4px 0 16px">For the demo. No password needed, and you can switch at any time.</div>${Object.keys(U).map(u=>`<div class="cd cdp pick" data-pick="${u}"><span><span style="font-weight:500">${u}</span><br><span class="mu">${U[u]} · ${CAN[U[u]]}</span></span><span class="mu">Open →</span></div>`).join('')}</div>`}
+function top(){return `<div class="top"><span class="tab ${S.tab=='r'?'on':''}" data-tab="r">Renewals</span><span class="tab ${S.tab=='w'?'on':''}" data-tab="w">Weekly</span><span class="tab ${S.tab=='s'?'on':''}" data-tab="s">Settings</span><span class="ch">Design prototype</span><span style="margin-left:auto" class="mu">${S.user} · ${U[S.user]}</span><span class="lk" data-sw="1">Switch person</span></div><div class="note">Sample data. Ticket quotes are word for word from tickets.csv.</div>`}
+function queue(){const L=A.filter(a=>S.am=='All'||a.am==S.am);const g={sd:[],cu:[],ok:[],done:[]};L.forEach(a=>g[grp(a)].push(a));Object.values(g).forEach(x=>x.sort((p,q)=>dd(p)-dd(q)));const H={sd:'Act today',cu:'Behind schedule: catch up by 13 Nov',ok:'On schedule',done:'Done'};const order=[...g.sd,...g.cu,...g.ok,...g.done];if(order.length&&!order.find(a=>a.id==S.sel))S.sel=order[0].id;
+let h=`<div style="padding:8px 10px;display:flex;gap:6px;align-items:center"><select id="amf" style="flex:1;height:30px">${['All',...AMS].map(x=>`<option ${x==S.am?'selected':''}>${x}</option>`).join('')}</select><span class="mu">${L.length}</span></div>`;
+for(const k of ['sd','cu','ok','done']){if(!g[k].length)continue;h+=`<div class="gh"${k=='sd'?' style="color:var(--text-danger)"':''}>${H[k]} · ${g[k].length}</div>`;g[k].forEach(a=>{const r=k=='done'?{t:stt(a)}:reason(a);h+=`<div class="qr ${a.id==S.sel?'sel':''} ${r.red?'red':''}" data-sel="${a.id}"><div style="font-weight:500">${esc(a.n)}</div><div class="mu">${usk(a.arr)} · ${F(D(a.r))} · <span${r.red?' style="color:var(--text-danger)"':''}>${esc(r.t)}</span></div></div>`})}
+return `<div class="cd" style="overflow:hidden;align-self:start">${h}</div>`}
+function tpl(a){const ask=a.p=='Enterprise'?'Could we book a call before then to go through it?':"If you'd like to change anything before then, just reply to this email.";return `Hi ${a.ct.split(' ')[0]},\n\nYour Ledgerline ${a.p} plan renews on ${F(D(a.r))}. We'd like to renew your ${a.seats} seats on current terms at ${usd(a.arr)} a year. Your invoice will be issued on the renewal date.\n\n${ask}\n\nBest,\n${a.am}`}
+function brief(){const a=cur();if(!a)return '<div class="cd cdp mu">No renewals for this filter.</div>';const w=warns(a),P=probs(a),r=RK[stt(a)];
+let h=`<div class="cd cdp"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px"><span style="font-size:16px;font-weight:500">${esc(a.n)}</span><span class="mu">renews ${F(D(a.r))} · ${dd(a)} days</span></div>
+<div class="mu">${a.p} · ${a.seats} seats · ${S.stale?'payments data as of 26 Oct':'data as of 31 Oct'}</div>
+<div style="display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap"><span class="mu">Status</span><select id="stsel" style="height:30px">${ST.map(s=>`<option ${s==stt(a)?'selected':''}>${s}</option>`).join('')}</select><span class="mu">${S.stat[a.id]?`Set by ${S.stat[a.id].by}, 31 Oct`:''}</span></div>`;
+if(S.flash)h+=`<div class="mu" style="color:var(--text-success);margin-top:6px">${esc(S.flash)}</div>`;
+if(S.stale)h+=`<div class="amb">Payments data is 5 days old (26 Oct). Don't chase any payment until a newer export is uploaded.</div>`;
+h+=`<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0">
+<div class="tl" title="Source: customers.csv"><div class="mu">ARR</div><div class="big">${usd(a.arr)}</div></div>
+<div class="tl" title="Source: usage_monthly.csv"><div class="mu">Seat use</div><div class="big"${a.up<40?' style="color:var(--text-warning)"':''}>${a.up}%</div><div class="mu">${a.u}</div></div>
+<div class="tl" title="Source: nps_responses.csv"><div class="mu">NPS</div><div class="big">${a.nps}</div><div class="mu">${a.nd}${a.ns?' · stale':''}</div></div></div>`;
+w.forEach(x=>{const found=[x.ai?'AI':'',x.m.length?'the phrase list':''].filter(Boolean).join(' and ');const mt=x.m.length?' · matched '+x.m.map(z=>'"'+esc(z.p)+'"').join(', '):'';h+=`<div class="wn"><div class="wl">${x.lab}${mt} · ${x.t.id} · ${x.t.d}</div><div class="q">"${hl(x.q,x.m)}"</div>${r>=3?'<div class="mu">Renewal terms were already sent.</div>':''}<div style="display:flex;gap:12px;align-items:center;margin-top:6px"><button style="font-size:12px" data-nr="${x.t.id}">Not relevant</button><details><summary>Details</summary><div class="mu" style="margin-top:4px">Tagged ${x.t.c||'with no category'}, ${x.t.st}. Found by ${found}.</div></details></div></div>`});
+if(S.holdOk[a.id])h+=pl('✓',`Invoice ${a.inv.amt} paid · confirmed by ${S.holdOk[a.id].by}, 31 Oct`,'Source: payments.csv','var(--text-success)');
+if(!P.length)h+=pl('✓','Invoices, contacts and tickets: no issues','Sources: ar_aging.csv, contacts.csv, tickets.csv','var(--text-success)');
+P.forEach(p=>{if(p.k=='hold'){h+=pl('Payment may have arrived',`Invoice ${a.inv.amt} overdue. ${a.inv.hold}. `+(S.user=='Marcus Bell'?`<button style="font-size:12px" data-cf="1">Confirm payment</button>`:`<span class="mu">Waiting for Marcus Bell (finance) to confirm. Don't chase.</span>`),'Sources: ar_aging.csv, payments.csv')}else h+=pl(p.lab,esc(p.txt),p.src)});
+h+=`<div class="ln" title="Sources: contracts.csv, pricing_and_packaging.md"><span>Offer: ${esc(a.of)}</span></div><details style="margin:2px 0 0 0"><summary>If they push back: smaller renewal</summary><div class="mu" style="margin-top:4px">${esc(a.fb)}</div></details>`;
+const wid=w.map(x=>x.t.id);
+h+=`<details id="tk" style="margin:10px 0" ${S.tk?'open':''}><summary>All tickets (${a.t.length})</summary>`+a.t.map(t=>{let act='';if(S.dis[t.id])act=`<span class="mu" style="white-space:nowrap">Dismissed by ${esc(S.dis[t.id].by)}, 31 Oct · <span class="lk" data-undo="${t.id}">Undo</span></span>`;else if(wid.includes(t.id))act='<span class="mu">Flagged</span>';return `<div class="ln" style="border-top:0.5px solid var(--border)"><span style="flex:1"><span class="mu">${t.id} · ${t.d}</span> ${esc(t.s)}<br>${esc(t.x)}<br><span class="mu">${t.st}${t.cs!=null?' · rated '+t.cs:''}</span></span>${act}</div>`}).join('')+`</details>`;
+if(a.p=='Enterprise')h+=pl('Larger account','Book a call before sending terms.','Source: customers.csv','var(--text-primary)');
+h+=`<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px"><button class="pr" data-act="em">Draft email</button><button data-act="fi">Hand to finance</button><button data-act="mi">Log minutes</button></div>`;
+if(S.panel=='em')h+=`<div class="pn"><textarea id="et" rows="10" style="width:100%">${esc(tpl(a))}</textarea><div style="display:flex;gap:8px;align-items:center;margin-top:6px;flex-wrap:wrap"><button style="font-size:12px" data-cp="et">Copy</button><span class="mu">Nothing is sent from the app. Edit it, then paste it into your email.</span><span id="cpm" class="mu"></span></div></div>`;
+if(S.panel=='fi'){const f=S.fin[a.id]||(S.fin[a.id]={seats:a.seats,plan:a.p,price:usd(a.arr),ct:a.ct});h+=`<div class="pn"><div class="fg"><label>Seats<input data-fin="seats" type="number" min="1" value="${esc(f.seats)}"></label><label>Plan<select data-fin="plan">${['Core','Growth','Enterprise'].map(p=>`<option ${p==f.plan?'selected':''}>${p}</option>`).join('')}</select></label><label>Annual price<input data-fin="price" type="text" value="${esc(f.price)}"></label><label>Billing contact<input data-fin="ct" type="text" value="${esc(f.ct)}"></label></div>${a.left?`<div style="color:var(--text-warning);margin-top:6px">Check the billing contact first: ${esc(a.left)} has left.</div>`:''}<div style="margin-top:8px"><button style="font-size:12px" data-cp="fi">Copy</button> <span id="cpm" class="mu"></span></div></div>`}
+if(S.panel=='mi')h+=`<div class="pn"><div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap"><input id="mn" type="number" min="1" step="1" placeholder="Minutes" style="width:90px;height:32px"><select id="mt" style="height:32px"><option>Prep</option><option>Rescue</option><option>Rule upkeep</option></select><button style="font-size:12px" data-ml="1">Save</button></div><div id="me" class="err"></div>${S.msg.mi?`<div class="mu" style="margin-top:4px">${esc(S.msg.mi)}</div>`:''}</div>`;
+return h+'</div>'}
+function vR(){const q=queue();return `<div style="display:grid;grid-template-columns:270px minmax(0,1fr);gap:12px">${q}${brief()}</div>`}
+function vW(){const E=Object.entries(S.wk);const prep=E.reduce((s,[u,v])=>s+v.prep+v.upk,0),res=E.reduce((s,[u,v])=>s+v.res,0),using=AMS.filter(u=>W(u).acc>0).length;
+return `<div class="cd cdp"><div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font-weight:500">Week of 2 Nov</span><span class="mu">Example numbers, plus anything you log here</span></div>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0">
+<div class="tl"><div class="mu">Team prep</div><div class="big">${(prep/60).toFixed(1)} h</div><div class="mu" style="color:${prep<=240?'var(--text-success)':'var(--text-danger)'}">${prep<=240?'under':'over'} 4 h target</div></div>
+<div class="tl"><div class="mu">Rescue work</div><div class="big">${(res/60).toFixed(1)} h</div><div class="mu">tracked separately</div></div>
+<div class="tl"><div class="mu">Using the app</div><div class="big">${using} of ${AMS.length}</div><div class="mu">account managers</div></div></div>
+<div class="gr" style="border-top:none"><span class="mu">Person</span><span class="mu">Accounts</span><span class="mu">Prep min</span><span class="mu">Rescue min</span><span class="mu">Not relevant</span></div>`+
+E.map(([u,v])=>`<div class="gr"><span${U[u]!='Account manager'?' class="mu"':''}>${u}${v.upk?', rule upkeep':''}</span><span>${U[u]=='Account manager'?v.acc:'–'}</span><span>${v.prep+v.upk}</span><span>${v.res}</span><span>${v.nr}</span></div>`).join('')+'</div>'}
+function vS(){if(S.user!='Lucia Bell')return `<div class="cd cdp">Settings are for the rule owner. <span class="lk" data-pick="Lucia Bell">Switch to Lucia Bell</span> to see them.</div>`;
+const cards=[];
+cards.push(`<div class="cd cdp"><div style="font-weight:500">AI ticket reader</div><label style="display:flex;gap:6px;align-items:center;margin-top:6px"><input type="checkbox" id="ai" ${S.ai?'checked':''}> On</label><div class="mu" style="margin-top:4px">${S.ai?'Using precomputed results. No API key set. 0 tickets unread.':'Off. Only the phrase list and backstops run.'}</div></div>`);
+cards.push(`<div class="cd cdp"><div style="font-weight:500">Thresholds</div>`+[['win','Renewal window (days)'],['open','Ticket open (business days)'],['low','Low rating (at or below)'],['age','Data age warning (days)']].map(([k,l])=>`<div class="th"><span>${l}</span><input type="number" data-th="${k}" value="${S.th[k]}" min="1" step="1" style="width:64px;height:28px"></div>`).join('')+`</div>`);
+cards.push(`<div class="cd cdp"><div style="font-weight:500">Data uploads</div><div class="mu">${S.stale?'Payments as of 26 Oct, everything else 31 Oct':'All sources as of 31 Oct'}</div><button style="font-size:12px;margin-top:8px" data-up="1">Upload export</button>${S.msg.up?`<div class="mu" style="margin-top:4px">${S.msg.up}</div>`:''}<label class="mu" style="display:flex;gap:6px;align-items:center;margin-top:8px"><input type="checkbox" id="stl" ${S.stale?'checked':''}> Demo: pretend payments data is 5 days old</label></div>`);
+cards.push(`<div class="cd cdp"><div style="font-weight:500">Rules file for the Google Sheet</div><div class="mu">Rules as of 31 Oct</div><button style="font-size:12px;margin-top:8px" data-rf="1">Download</button>${S.msg.rf?`<div class="mu" style="margin-top:4px">${S.msg.rf}</div>`:''}</div>`);
+const phr=`<div class="cd cdp" style="margin-top:12px"><div style="font-weight:500">Phrase list</div><div class="mu" style="margin-bottom:6px">Tickets containing any of these get a warning, even with AI switched off.</div>${S.phr.map((z,i)=>`<span class="ch">${esc(z.p)} <span class="mu">· ${LAB[z.t]}</span> <span class="lk" data-rp="${i}" aria-label="Remove ${esc(z.p)}">×</span></span>`).join('')}<div style="display:flex;gap:6px;margin-top:8px;flex-wrap:wrap"><input id="np" type="text" placeholder="New phrase" style="flex:1;min-width:160px;height:32px"><select id="nt" style="height:32px">${Object.entries(LAB).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select><button style="font-size:12px" data-ad="1">Add</button></div><div id="ne" class="err"></div></div>`;
+return `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px">${cards.join('')}</div>${phr}`}
+const app=document.getElementById('app');
+function render(){if(!S.user){app.innerHTML=vC();return}app.innerHTML=top()+(S.tab=='r'?vR():S.tab=='w'?vW():vS())}
+function copy(txt){const m=document.getElementById('cpm');try{navigator.clipboard.writeText(txt).then(()=>{if(m)m.textContent='Copied'}).catch(()=>{if(m)m.textContent='Select the text and copy it manually'})}catch(e){if(m)m.textContent='Select the text and copy it manually'}}
+app.addEventListener('click',e=>{const el=e.target.closest('[data-pick],[data-sw],[data-tab],[data-sel],[data-nr],[data-undo],[data-cf],[data-act],[data-cp],[data-ml],[data-rp],[data-ad],[data-up],[data-rf]');if(!el)return;const d=el.dataset,a=cur();
+if(d.pick){S.user=d.pick;S.am=U[d.pick]=='Account manager'?d.pick:'All';S.panel=null;S.flash='';if(U[d.pick]=='Rule owner'&&el.classList.contains('lk'))S.tab='s';else if(!el.classList.contains('lk'))S.tab='r'}
+else if(d.sw){S.user=null}
+else if(d.tab){S.tab=d.tab}
+else if(d.sel){S.sel=d.sel;S.panel=null;S.flash='';S.msg.mi='';if(U[S.user]=='Account manager'&&!S.touched[S.user+d.sel]){S.touched[S.user+d.sel]=1;W(S.user).acc++}}
+else if(d.nr){S.dis[d.nr]={by:S.user};W(S.user).nr++;S.flash='Warning dismissed. It stays under All tickets with an Undo link.'}
+else if(d.undo){const x=S.dis[d.undo];if(x&&S.wk[x.by]&&S.wk[x.by].nr>0)S.wk[x.by].nr--;delete S.dis[d.undo];S.flash=''}
+else if(d.cf){S.holdOk[a.id]={by:S.user};S.flash='Payment confirmed. The hold is cleared.'}
+else if(d.act){S.panel=S.panel==d.act?null:d.act;S.msg.mi=''}
+else if(d.cp){if(d.cp=='et'){copy(document.getElementById('et').value)}else{const f=S.fin[a.id];copy(`Seats: ${f.seats}\nPlan: ${f.plan}\nAnnual price: ${f.price}\nBilling contact: ${f.ct}`)}return}
+else if(d.ml){const v=Math.round(+document.getElementById('mn').value);const ty=document.getElementById('mt').value;if(!v||v<1){document.getElementById('me').textContent='Enter the minutes first';return}const w=W(S.user);if(ty=='Prep')w.prep+=v;else if(ty=='Rescue')w.res+=v;else w.upk+=v;S.msg.mi=`Logged ${v} min of ${ty.toLowerCase()} for ${S.user}.`}
+else if(d.rp){S.phr.splice(+d.rp,1)}
+else if(d.ad){const v=document.getElementById('np').value.trim().toLowerCase();const ty=document.getElementById('nt').value;if(!v){document.getElementById('ne').textContent='Type a phrase first';return}if(!S.phr.find(z=>z.p==v))S.phr.push({p:v,t:ty})}
+else if(d.up){S.msg.up='Prototype: uploads are turned off here.'}
+else if(d.rf){S.msg.rf=`Prepared rules_2026-10-31.csv with ${S.phr.length} phrases and 4 thresholds. Prototype: nothing is downloaded.`}
+render()});
+app.addEventListener('input',e=>{const k=e.target.dataset&&e.target.dataset.fin;if(k&&S.fin[S.sel])S.fin[S.sel][k]=e.target.value});
+app.addEventListener('change',e=>{const t=e.target;if(t.dataset&&t.dataset.fin){if(S.fin[S.sel])S.fin[S.sel][t.dataset.fin]=t.value;return}if(t.id=='amf'){S.am=t.value}else if(t.id=='stsel'){S.stat[S.sel]={s:t.value,by:S.user};S.flash=''}else if(t.id=='ai'){S.ai=t.checked}else if(t.id=='stl'){S.stale=t.checked}else if(t.dataset&&t.dataset.th){const v=Math.round(+t.value);if(v>0)S.th[t.dataset.th]=v}else return;render()});
+app.addEventListener('toggle',e=>{if(e.target.id=='tk')S.tk=e.target.open},true);
+render();
+</script>
+</body>
+</html>

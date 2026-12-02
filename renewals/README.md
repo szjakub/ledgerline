@@ -53,7 +53,7 @@ The test of precomputed results is skipped until `ai_results.json` exists.
 
 ## 5-minute walkthrough
 
-1. **Choose Nadia Sinclair.** The queue starts on her accounts. Quill & Corbin LLP is first under Act today with a red bar: *Customer cancelling · matched "notice of termination", "terminating" · T880035 · 5 Jul*, the customer's sentence, and "Renewal terms were already sent." Everything else on the brief is one line: invoices, contacts and tickets have no issues.
+1. **Choose Nadia Sinclair.** The queue starts on her accounts. Quill & Corbin LLP is first under Act today with a red bar: a *Customer cancelling* warning that matched "notice of termination" and "terminating" in T880035 (5 Jul), the customer's sentence, and "Renewal terms were already sent." Everything else on the brief is one line: invoices, contacts and tickets have no issues.
 2. **Click Not relevant.** The warning goes and the account leaves Act today. Open *All tickets*: T880035 shows "Dismissed by Nadia Sinclair, 31 Oct · Undo". Click Undo to bring it back.
 3. **Set the filter to All.** Moreau Legal shows a legal threat (T880818); dismiss it and the open-ticket check still lists it as open 22 business days. Nair Strategy shows a data leak (T880701).
 4. **Open Castellano, Crane & Co.** "Payment may have arrived": invoice INV-25845 is overdue, but a bank payment citing it arrived on 30 Oct. It says to wait for Marcus Bell. Switch person to Marcus Bell, open the same account and click Confirm payment.

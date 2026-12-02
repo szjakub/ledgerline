@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en"{% if session.theme %} data-theme="{{ session.theme }}"{% endif %}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,7 +13,12 @@
   <a class="tab {{ 'on' if request.endpoint == 'renewals' }}" href="{{ url_for('renewals') }}">Renewals</a>
   <a class="tab {{ 'on' if request.endpoint == 'weekly' }}" href="{{ url_for('weekly') }}">Weekly</a>
   <a class="tab {{ 'on' if request.endpoint == 'settings' }}" href="{{ url_for('settings') }}">Settings</a>
-  <span style="margin-left:auto" class="mu">{{ g.person.name }} · {{ g.person.role }}</span>
+  <form method="post" action="{{ url_for('set_theme') }}" style="margin-left:auto">
+    <input type="hidden" name="next" value="{{ request.full_path }}">
+    <button class="sm to-dark" name="theme" value="dark">Dark mode</button>
+    <button class="sm to-light" name="theme" value="light">Light mode</button>
+  </form>
+  <span class="mu">{{ g.person.name }} · {{ g.person.role }}</span>
   <a class="lk" href="{{ url_for('choose') }}">Switch person</a>
 </div>
 {% endif %}
